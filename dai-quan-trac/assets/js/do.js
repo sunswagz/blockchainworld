@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_DO = {
- "generatedAt": "2026-11-30T00:30:23.976Z",
+ "generatedAt": "2026-11-30T14:00:30.045Z",
  "tuDo": [
   "nangluong",
   "laisuat",
@@ -16,11 +16,11 @@ window.DQT_DO = {
  "do": {
   "nangluong": {
    "nhan": "Dầu Brent",
-   "so": 90.73,
+   "so": 89.16,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": null,
-   "muc": "r",
+   "muc": "y",
    "lich": [
     90.49,
     94.65,
@@ -85,17 +85,17 @@ window.DQT_DO = {
     91.4,
     94.61,
     95.44,
-    90.73
+    89.16
    ],
-   "doi7": -1.3,
-   "doi30": -17.4,
+   "doi7": -3,
+   "doi30": -18.8,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "EIA dự báo Brent trung bình ~85 USD/thùng quý III/2026. Trên 90 là vượt vùng dự báo; dưới 75 là về lại mức trước xung đột."
    },
-   "luc": "2026-11-30T00:30:23.248Z"
+   "luc": "2026-11-30T14:00:29.193Z"
   },
   "laisuat": {
    "nhan": "Lợi suất TPCP Mỹ 10 năm",
@@ -105,8 +105,6 @@ window.DQT_DO = {
    "ghi": "Lực ép từ ngoài lên lãi suất trong nước, không phải lãi suất điều hành của NHNN.",
    "muc": "r",
    "lich": [
-    4.67,
-    4.72,
     4.76,
     4.8,
     4.8,
@@ -169,17 +167,18 @@ window.DQT_DO = {
     4.92,
     4.9,
     4.85,
+    4.94,
     4.94
    ],
-   "doi7": -3.1,
-   "doi30": -2.9,
+   "doi7": -2.6,
+   "doi30": -3.1,
    "nguong": {
     "g": 4,
     "r": 4.75,
     "nghich": false,
     "can": "Trên 4,75% là vùng siết mạnh dòng vốn khỏi thị trường mới nổi."
    },
-   "luc": "2026-11-30T00:30:23.305Z"
+   "luc": "2026-11-30T14:00:29.243Z"
   },
   "tygia": {
    "nhan": "USD/VND",
@@ -288,11 +287,11 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Vượt 26.500 là mức chưa từng thấy kéo dài, đủ để gây áp lực nhập khẩu và nợ ngoại tệ."
    },
-   "luc": "2026-11-30T00:30:23.591Z"
+   "luc": "2026-11-30T14:00:29.587Z"
   },
   "tq": {
    "nhan": "Giá đồng",
-   "so": 5.63,
+   "so": 5.55,
    "dv": "USD/lb",
    "nguon": "Yahoo Finance · HG=F",
    "ghi": "Chỉ báo THAY THẾ cho chi phí đầu vào công nghiệp, KHÔNG phải PPI Trung Quốc.",
@@ -361,17 +360,17 @@ window.DQT_DO = {
     5.36,
     5.33,
     5.52,
-    5.63
+    5.55
    ],
-   "doi7": -0.5,
-   "doi30": -13.8,
+   "doi7": -1.9,
+   "doi30": -15,
    "nguong": {
     "g": 5.5,
     "r": 6.5,
     "nghich": false,
     "can": "Giá đồng 1 năm: thấp nhất 4,41 · trung vị 5,77 · cao nhất 6,70. Đỏ đặt sát đỉnh năm."
    },
-   "luc": "2026-11-30T00:30:23.647Z"
+   "luc": "2026-11-30T14:00:29.637Z"
   },
   "doanhnghiep": {
    "nhan": "Quỹ ETF Việt Nam (VNM)",
@@ -454,7 +453,7 @@ window.DQT_DO = {
     "nghich": true,
     "can": "ETF Việt Nam 1 năm: thấp nhất 16,34 · trung vị 18,17 · cao nhất 19,80. Đỏ đặt sát đáy năm."
    },
-   "luc": "2026-11-30T00:30:23.717Z"
+   "luc": "2026-11-30T14:00:29.730Z"
   },
   "xuatxu": {
    "nhan": "Văn bản liên bang Mỹ nhắc VN",
@@ -563,15 +562,15 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Nền quan sát được khoảng 37–43 văn bản/30 ngày. NGƯỠNG YẾU NHẤT BẢNG — đọc như nhịp độ, không phải mức độ."
    },
-   "luc": "2026-11-30T00:30:23.771Z"
+   "luc": "2026-11-30T14:00:29.824Z"
   },
   "caphe": {
    "nhan": "Cà phê Arabica",
-   "so": 280.85,
+   "so": 270.55,
    "dv": "US cent/lb",
    "nguon": "Yahoo Finance · KC=F",
    "ghi": "ĐIỂM YẾU PHẢI GHI RÕ: Việt Nam trồng chủ yếu ROBUSTA, còn đây là ARABICA. Đã thử mã Robusta (RC=F) và Yahoo trả 404, nên tạm dùng Arabica — hai loại có tương quan nhưng KHÔNG cùng một thị trường. Giá cao là TỐT cho Việt Nam vì đây là nước xuất khẩu.",
-   "muc": "g",
+   "muc": "y",
    "lich": [
     343.9,
     342.25,
@@ -635,17 +634,18 @@ window.DQT_DO = {
     274.35,
     268.55,
     275.65,
-    280.85
+    280.85,
+    270.55
    ],
-   "doi7": -2,
-   "doi30": -4.7,
+   "doi7": -3.7,
+   "doi30": -11.5,
    "nguong": {
     "g": 280,
     "r": 250,
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 244–364. Xanh khi ≥280, đỏ khi ≤250."
    },
-   "luc": "2026-11-30T00:30:23.823Z"
+   "luc": "2026-11-30T14:00:29.876Z"
   },
   "gao": {
    "nhan": "Gạo",
@@ -727,11 +727,11 @@ window.DQT_DO = {
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 11,8–14,6. Xanh khi ≥13, đỏ khi ≤12."
    },
-   "luc": "2026-11-30T00:30:23.874Z"
+   "luc": "2026-11-30T14:00:29.927Z"
   },
   "usd": {
    "nhan": "Chỉ số USD",
-   "so": 104.08,
+   "so": 104.38,
    "dv": "điểm",
    "nguon": "Yahoo Finance · DX-Y.NYB",
    "ghi": "Đây là thứ nằm THƯỢNG NGUỒN của đồng hồ tỷ giá: USD mạnh lên thì áp lực lên VND tăng trước khi tỷ giá kịp phản ánh.",
@@ -800,21 +800,21 @@ window.DQT_DO = {
     103.81,
     103.67,
     104.01,
-    104.08
+    104.38
    ],
-   "doi7": 0.2,
-   "doi30": 2.2,
+   "doi7": 0.5,
+   "doi30": 2.5,
    "nguong": {
     "g": 100,
     "r": 103,
     "nghich": false,
     "can": "Biên độ 3 tháng quan sát được: 98,9–101,6. Đỏ đặt ở 103, tức trên hẳn vùng đang giao dịch."
    },
-   "luc": "2026-11-30T00:30:23.925Z"
+   "luc": "2026-11-30T14:00:29.992Z"
   },
   "vang": {
    "nhan": "Vàng",
-   "so": 3714.1,
+   "so": 3655.6,
    "dv": "USD/oz",
    "nguon": "Yahoo Finance · GC=F",
    "ghi": "Đọc như thước đo NGẠI RỦI RO toàn cầu, không phải giá vàng trong nước — chênh lệch vàng nội địa Việt Nam là chuyện khác hẳn và không có nguồn miễn phí.",
@@ -883,17 +883,17 @@ window.DQT_DO = {
     3561.9,
     3535.8,
     3639.6,
-    3714.1
+    3655.6
    ],
-   "doi7": -0.7,
-   "doi30": -11.2,
+   "doi7": -2.3,
+   "doi30": -12.6,
    "nguong": {
     "g": 4200,
     "r": 4800,
     "nghich": false,
     "can": "Biên độ 3 tháng quan sát được: 3.986–4.561. Vàng lập đỉnh liên tục nên ngưỡng này sẽ phải chỉnh lại; hiện neo vào biên trên quan sát được."
    },
-   "luc": "2026-11-30T00:30:23.976Z"
+   "luc": "2026-11-30T14:00:30.045Z"
   }
  }
 };
