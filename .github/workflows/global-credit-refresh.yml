@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(global-credit-os):')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
