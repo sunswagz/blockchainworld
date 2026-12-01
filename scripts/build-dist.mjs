@@ -52,7 +52,11 @@ const KHONG_GUI = new Set([
      người tải thừa ~8 KB, và đẻ ra một ⚠ "có trong dist nhưng sw.js
      không cache" không bao giờ sửa được — mà một ⚠ vĩnh viễn thì dạy
      người ta bỏ qua ⚠. */
-  "ho-bo/assets/data/de-bai-tien-hoa.json"
+  "ho-bo/assets/data/de-bai-tien-hoa.json",
+  /* Global Credit OS: chỉ ship giao diện và snapshot dữ liệu; không ship
+     mã collector chạy trên Actions hay tài liệu phát triển vào website. */
+  "global-capital-intelligence/credit-cycle/README.md",
+  "global-capital-intelligence/credit-cycle/scripts/refresh.mjs"
 ]);
 
 async function walk(dir, out = []) {
