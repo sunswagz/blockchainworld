@@ -38,7 +38,7 @@ const IDS={
  WRESBAL:{name:"Reserve Balances with Federal Reserve Banks",unit:"millions_usd",group:"liquidity"}
 };
 function parse(csv,id){
- const lines=csv.replace(/^\\uFEFF/,"").trim().split(/\\r?\\n/);
+ const lines=csv.replace(/^\uFEFF/,"").trim().split(/\r?\n/);
  if(lines.length<2)throw new Error("CSV has no observations");
  const header=lines[0].split(",").map(x=>x.replace(/^"|"$/g,"").trim());
  if(header.length<2||!["observation_date","DATE"].includes(header[0])||header[1]!==id)throw new Error("Unexpected CSV header: "+lines[0].slice(0,120));
@@ -47,7 +47,7 @@ function parse(csv,id){
   const i=line.indexOf(",");if(i<0)continue;
   const date=line.slice(0,i).replace(/^"|"$/g,"").trim();
   const raw=line.slice(i+1).replace(/^"|"$/g,"").trim();
-  if(!/^\\d{4}-\\d{2}-\\d{2}$/.test(date)||!raw||raw===".")continue;
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!raw||raw===".")continue;
   const value=Number(raw);if(Number.isFinite(value))rows.push({date,value});
  }
  if(!rows.length)throw new Error("CSV contains no numeric observations");
