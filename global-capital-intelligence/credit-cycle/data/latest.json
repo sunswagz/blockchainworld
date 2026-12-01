@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": null,
+  "provider": "Federal Reserve Economic Data (FRED) graph CSV",
+  "status": "awaiting-first-scheduled-refresh",
+  "series": {},
+  "notes": [
+    "Dữ liệu sẽ được GitHub Actions nạp định kỳ sau khi thay đổi được hợp nhất vào main.",
+    "Không có dữ liệu mẫu hoặc giá giả được hiển thị như dữ liệu thực."
+  ]
+}
