@@ -1,0 +1,29 @@
+name: Kiểm tra Global Credit OS
+on:
+  pull_request:
+    paths:
+      - "global-capital-intelligence/credit-cycle/**"
+      - ".github/workflows/global-credit-refresh.yml"
+      - ".github/workflows/check-global-credit-os.yml"
+  push:
+    branches: [main]
+    paths:
+      - "global-capital-intelligence/credit-cycle/**"
+      - ".github/workflows/global-credit-refresh.yml"
+      - ".github/workflows/check-global-credit-os.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Kiểm tra cú pháp JavaScript
+        run: |
+          node --check global-capital-intelligence/credit-cycle/assets/js/app.js
+          node --check global-capital-intelligence/credit-cycle/scripts/refresh.mjs
+      - name: Kiểm tra JSON snapshot
+        run: node -e "JSON.parse(require('fs').readFileSync('global-capital-intelligence/credit-cycle/data/latest.json','utf8')); console.log('snapshot JSON OK')"
