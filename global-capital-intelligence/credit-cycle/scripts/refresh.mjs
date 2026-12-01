@@ -5,7 +5,9 @@ const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const OUT=resolve(ROOT,"data/latest.json");
 const START="2015-01-01";
 const IDS={
- TOTLL:{name:"Loans and Leases in Bank Credit, All Commercial Banks",unit:"billions_usd",group:"credit_volume"},\n DRTSCILM:{name:"Banks tightening C&I standards, large and middle-market firms",unit:"percent_net_banks",group:"credit_supply"},\n DRTSCIS:{name:"Banks tightening C&I standards, small firms",unit:"percent_net_banks",group:"credit_supply"},\n DRALACBS:{name:"Delinquency rate on all loans, all commercial banks",unit:"percent",group:"delinquency"},\n DRBLACBS:{name:"Delinquency rate on business loans, all commercial banks",unit:"percent",group:"delinquency"},\n DGS2:{name:"US Treasury 2Y",unit:"percent",group:"treasury"},
+ TOTLL:{name:"Loans and Leases in Bank Credit, All Commercial Banks",unit:"billions_usd",group:"credit_volume"},\n DRTSCILM:{name:"Banks tightening C&I standards, large and middle-market firms",unit:"percent_net_banks",group:"credit_supply"},\n DRTSCIS:{name:"Banks tightening C&I standards, small firms",unit:"percent_net_banks",group:"credit_supply"},\n DRALACBS:{name:"Delinquency rate on all loans, all commercial banks",unit:"percent",group:"delinquency"},\n DRBLACBS:{name:"Delinquency rate on business loans, all commercial banks",unit:"percent",group:"delinquency"},
+ DRSDCILM:{name:"Banks reporting stronger C&I loan demand, large and middle-market firms",unit:"percent_net_banks",group:"credit_demand"},
+ DRSDCIS:{name:"Banks reporting stronger C&I loan demand, small firms",unit:"percent_net_banks",group:"credit_demand"},\n DGS2:{name:"US Treasury 2Y",unit:"percent",group:"treasury"},
  DGS5:{name:"US Treasury 5Y",unit:"percent",group:"treasury"},
  DGS10:{name:"US Treasury 10Y",unit:"percent",group:"treasury"},
  DGS30:{name:"US Treasury 30Y",unit:"percent",group:"treasury"},
