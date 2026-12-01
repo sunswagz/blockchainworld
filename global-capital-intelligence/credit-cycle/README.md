@@ -37,3 +37,6 @@ Then serve the repository over HTTP and open `global-capital-intelligence/credit
 3. Add historical regime backtesting and threshold calibration.
 4. Add alert delivery and daily/weekly plain-language reports.
 5. Connect risk regime to Capital Allocator as read-only risk context; never place trades automatically.
+
+## Activation
+The first data refresh runs automatically when changes land on `main` (push trigger), then every six hours. The workflow is also manually dispatchable from the repository Actions tab. A successful run replaces the empty bootstrap snapshot with provider observations. Check the per-series `status`, `lastUpdated`, and observation dates before treating the dashboard as current.
