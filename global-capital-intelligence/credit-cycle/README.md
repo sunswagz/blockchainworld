@@ -46,4 +46,4 @@ Then serve the repository over HTTP and open `global-capital-intelligence/credit
 6. Connect risk regime to Capital Allocator as read-only risk context; never place trades automatically.
 
 ## Activation
-The first data refresh runs automatically when code changes land on `main` (push trigger), then every six hours. The collector ignores its own data-only commits to prevent a redundant workflow loop. The workflow is also manually dispatchable from the repository Actions tab. A successful run replaces the empty bootstrap snapshot with provider observations. Check the per-series `status`, `lastUpdated`, and observation dates before treating the dashboard as current.
+The first data refresh runs automatically when code changes land on `main` (push trigger), then every six hours. The collector ignores its own data-only commits to prevent a redundant workflow loop. The workflow is also manually dispatchable from the repository Actions tab. A successful run refreshes the tracked snapshot with provider observations. Check the per-series `status`, `lastUpdated`, and observation dates before treating the dashboard as current.
