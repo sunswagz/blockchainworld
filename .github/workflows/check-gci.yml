@@ -24,6 +24,12 @@ jobs:
         run: node scripts/check-gci.mjs
       - name: Validate JavaScript syntax
         run: node --check global-capital-intelligence/assets/js/app.js
+      - name: Validate Global Credit OS JavaScript syntax
+        run: |
+          node --check global-capital-intelligence/credit-cycle/assets/js/app.js
+          node --check global-capital-intelligence/credit-cycle/scripts/refresh.mjs
+      - name: Validate Global Credit OS snapshot JSON
+        run: node -e "JSON.parse(require('fs').readFileSync('global-capital-intelligence/credit-cycle/data/latest.json','utf8'))"
       - name: Validate registry and engine checks syntax
         run: node --check scripts/check-gci.mjs
       - name: Verify Pages packaging
