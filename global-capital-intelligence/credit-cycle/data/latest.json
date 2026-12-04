@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T01:15:49.403Z",
+  "updatedAt": "2026-12-04T15:08:01.527Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -78746,9 +78746,13 @@
         {
           "date": "2026-10-01",
           "value": 4.1
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4
         }
       ],
-      "lastUpdated": "2026-10-01",
+      "lastUpdated": "2026-11-01",
       "status": "ok",
       "error": null
     },
@@ -121052,9 +121056,13 @@
         {
           "date": "2026-12-02",
           "value": 18.38
+        },
+        {
+          "date": "2026-12-03",
+          "value": 18.46
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -141600,9 +141608,13 @@
         {
           "date": "2026-12-02",
           "value": 3.99
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.93
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
