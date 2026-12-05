@@ -4,9 +4,9 @@
   "generatedAt": "2026-12-06T00:00:00.000Z",
   "disclaimer": "Danh sách nghiên cứu được nhập từ tài liệu nguồn; mã/sàn/cặp giao dịch và trạng thái niêm yết chưa được xác minh trực tiếp.",
   "counts": {
-    "sourceRows": 158,
-    "uniqueAssets": 156,
-    "stocks": 77,
+    "sourceRows": 159,
+    "uniqueAssets": 157,
+    "stocks": 78,
     "crypto": 57,
     "indicators": 22
   },
@@ -1728,6 +1728,17 @@
       "role": "Giá vàng giao ngay tham chiếu",
       "groups": [
         "Macro & liquidity"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NASDAQ:CRWD",
+      "name": "CrowdStrike",
+      "role": "Cybersecurity endpoint và cloud",
+      "groups": [
+        "AI – Software – Autonomous Agents"
       ],
       "source": "Focus Universe · 2026-12-06",
       "status": "unverified"
