@@ -18,5 +18,15 @@ for(const id of ["market-desk","pulse","crypto-board","stocks-panel","universe-p
 assert.ok(html.includes("terminal-nav"),"missing terminal navigation");
 for(const id of ["heatmap-widget","movers-list","movers-title","market-rows","history-chart","equity-widget","score-factors","detail-flow"])assert.ok(html.includes('id="'+id+'"'),"missing UI "+id);
 for(const marker of ["ticker/24hr","/klines?","takerBuyQuoteAssetVolume","refreshMarket","renderEquityWidget","startTickerSocket","new WebSocket","loadHeatmap","renderMovers","crypto-coins-heatmap.js","stock-heatmap.js"])assert.ok(js.includes(marker),"missing engine marker "+marker);
-assert.ok(sw.includes("gci-shell-v8"));
+const focus=JSON.parse(await readFile(new URL("global-capital-intelligence/assets/data/focus-universe.json",root),"utf8"));
+assert.equal(focus.investmentAssetCount,23);
+assert.equal(focus.referenceIndicatorCount,3);
+assert.equal(focus.items.filter(a=>a.kind==="investment").length,23);
+assert.equal(focus.items.filter(a=>a.kind==="reference").length,3);
+assert.equal(new Set(focus.items.map(a=>a.symbol)).size,26);
+assert.ok(focus.items.every(a=>d.assets.some(x=>x.symbol===a.symbol)),"Focus Universe symbols must exist in master registry");
+assert.ok(html.includes('id="focus-universe"'),"missing Focus Universe section");
+assert.ok(html.includes('id="focus-rows"'),"missing Focus Universe table");
+assert.ok(js.includes("loadFocusUniverse"),"missing Focus Universe renderer");
+assert.ok(sw.includes("gci-shell-v9"));
 console.log("GCI Market Data Engine checks OK:",d.assets.length,"assets");
