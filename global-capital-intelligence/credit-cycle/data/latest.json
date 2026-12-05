@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T15:08:01.527Z",
+  "updatedAt": "2026-12-05T01:06:08.421Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -4721,59 +4721,59 @@
         },
         {
           "date": "2026-07-01",
-          "value": 13870.2578
+          "value": 13870.2548
         },
         {
           "date": "2026-07-08",
-          "value": 13873.3122
+          "value": 13873.3121
         },
         {
           "date": "2026-07-15",
-          "value": 13915.7217
+          "value": 13915.7223
         },
         {
           "date": "2026-07-22",
-          "value": 13910.4002
+          "value": 13910.4008
         },
         {
           "date": "2026-07-29",
-          "value": 13933.2002
+          "value": 13933.2005
         },
         {
           "date": "2026-08-05",
-          "value": 13962.252
+          "value": 13962.2501
         },
         {
           "date": "2026-08-12",
-          "value": 13991.4213
+          "value": 13991.4224
         },
         {
           "date": "2026-08-19",
-          "value": 14033.5347
+          "value": 14033.5384
         },
         {
           "date": "2026-08-26",
-          "value": 14053.6262
+          "value": 14053.6277
         },
         {
           "date": "2026-09-02",
-          "value": 14048.1411
+          "value": 14048.1421
         },
         {
           "date": "2026-09-09",
-          "value": 14087.8721
+          "value": 14087.8751
         },
         {
           "date": "2026-09-16",
-          "value": 14110.7491
+          "value": 14110.7535
         },
         {
           "date": "2026-09-23",
-          "value": 14123.6874
+          "value": 14123.6918
         },
         {
           "date": "2026-09-30",
-          "value": 14150.2548
+          "value": 14150.149
         },
         {
           "date": "2026-10-07",
@@ -4781,30 +4781,34 @@
         },
         {
           "date": "2026-10-14",
-          "value": 14207.2581
+          "value": 14207.2203
         },
         {
           "date": "2026-10-21",
-          "value": 14218.7016
+          "value": 14218.6289
         },
         {
           "date": "2026-10-28",
-          "value": 14218.2121
+          "value": 14218.1027
         },
         {
           "date": "2026-11-04",
-          "value": 14227.3447
+          "value": 14227.5357
         },
         {
           "date": "2026-11-11",
-          "value": 14265.5297
+          "value": 14265.7001
         },
         {
           "date": "2026-11-18",
-          "value": 14267.2709
+          "value": 14267.3525
+        },
+        {
+          "date": "2026-11-25",
+          "value": 14289.0001
         }
       ],
-      "lastUpdated": "2026-11-18",
+      "lastUpdated": "2026-11-25",
       "status": "ok",
       "error": null
     },
@@ -17936,9 +17940,13 @@
         {
           "date": "2026-12-02",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.86
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -29866,9 +29874,13 @@
         {
           "date": "2026-12-02",
           "value": 4.91
+        },
+        {
+          "date": "2026-12-03",
+          "value": 4.92
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -41796,9 +41808,13 @@
         {
           "date": "2026-12-02",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.08
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -53726,9 +53742,13 @@
         {
           "date": "2026-12-02",
           "value": 5.42
+        },
+        {
+          "date": "2026-12-03",
+          "value": 5.42
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -65656,9 +65676,13 @@
         {
           "date": "2026-12-02",
           "value": 2.91
+        },
+        {
+          "date": "2026-12-03",
+          "value": 2.95
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -77590,9 +77614,13 @@
         {
           "date": "2026-12-03",
           "value": 2.13
+        },
+        {
+          "date": "2026-12-04",
+          "value": 2.11
         }
       ],
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-04",
       "status": "ok",
       "error": null
     },
@@ -90684,9 +90712,13 @@
         {
           "date": "2026-12-03",
           "value": 0.22
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.22
         }
       ],
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-04",
       "status": "ok",
       "error": null
     },
@@ -102618,9 +102650,13 @@
         {
           "date": "2026-12-03",
           "value": 0.74
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.67
         }
       ],
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-04",
       "status": "ok",
       "error": null
     },
@@ -102629,10 +102665,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-04",
-          "value": 3.8
-        },
         {
           "date": "2023-12-05",
           "value": 3.8
@@ -105772,9 +105804,13 @@
         {
           "date": "2026-12-02",
           "value": 3.48
+        },
+        {
+          "date": "2026-12-03",
+          "value": 3.48
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -105783,10 +105819,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-04",
-          "value": 1.1
-        },
         {
           "date": "2023-12-05",
           "value": 1.11
@@ -108922,9 +108954,13 @@
         {
           "date": "2026-12-02",
           "value": 0.94
+        },
+        {
+          "date": "2026-12-03",
+          "value": 0.93
         }
       ],
-      "lastUpdated": "2026-12-02",
+      "lastUpdated": "2026-12-03",
       "status": "ok",
       "error": null
     },
@@ -156004,9 +156040,13 @@
         {
           "date": "2026-12-03",
           "value": 0.94
+        },
+        {
+          "date": "2026-12-04",
+          "value": 0.504
         }
       ],
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-04",
       "status": "ok",
       "error": null
     },
