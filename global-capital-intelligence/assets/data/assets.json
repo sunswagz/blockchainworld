@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "generatedFrom": "Văn bản đã dán (1)(1).txt",
-  "generatedAt": "2026-11-18",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
   "disclaimer": "Danh sách nghiên cứu được nhập từ tài liệu nguồn; mã/sàn/cặp giao dịch và trạng thái niêm yết chưa được xác minh trực tiếp.",
   "counts": {
-    "sourceRows": 151,
-    "uniqueAssets": 149,
-    "stocks": 73,
-    "crypto": 56,
-    "indicators": 20
+    "sourceRows": 159,
+    "uniqueAssets": 157,
+    "stocks": 78,
+    "crypto": 57,
+    "indicators": 22
   },
   "assets": [
     {
@@ -1653,6 +1653,94 @@
         "Macro & liquidity"
       ],
       "source": "Văn bản đã dán (1)(1).txt",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NASDAQ:AAPL",
+      "name": "Apple",
+      "role": "Thiết bị, hệ sinh thái và AI on-device",
+      "groups": [
+        "Cloud – Data Center – AI Infrastructure"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NYSE:IONQ",
+      "name": "IonQ",
+      "role": "Quantum computing",
+      "groups": [
+        "Robotics – Automation – Industrial"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NASDAQ:PANW",
+      "name": "Palo Alto Networks",
+      "role": "Cybersecurity platform",
+      "groups": [
+        "AI – Software – Autonomous Agents"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NYSE:MP",
+      "name": "MP Materials",
+      "role": "Đất hiếm và chuỗi cung ứng khoáng sản chiến lược",
+      "groups": [
+        "Energy – Power – Nuclear"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "crypto",
+      "symbol": "OKX:OKBUSDT",
+      "name": "OKB",
+      "role": "Hệ sinh thái OKX",
+      "groups": [
+        "Core Crypto – Tài sản nền tảng"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "indicator",
+      "symbol": "TVC:US05Y",
+      "name": "US 5-year yield",
+      "role": "Lợi suất Kho bạc Mỹ 5 năm",
+      "groups": [
+        "Macro & liquidity"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "indicator",
+      "symbol": "OANDA:XAUUSD",
+      "name": "XAUUSD",
+      "role": "Giá vàng giao ngay tham chiếu",
+      "groups": [
+        "Macro & liquidity"
+      ],
+      "source": "Focus Universe · 2026-12-06",
+      "status": "unverified"
+    },
+    {
+      "type": "stock",
+      "symbol": "NASDAQ:CRWD",
+      "name": "CrowdStrike",
+      "role": "Cybersecurity endpoint và cloud",
+      "groups": [
+        "AI – Software – Autonomous Agents"
+      ],
+      "source": "Focus Universe · 2026-12-06",
       "status": "unverified"
     }
   ]

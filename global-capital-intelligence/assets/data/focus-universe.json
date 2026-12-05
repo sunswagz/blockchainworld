@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "title": "Capital OS · Focus Universe",
+  "investmentAssetCount": 23,
+  "referenceIndicatorCount": 3,
+  "disclaimer": "Danh mục nghiên cứu do người dùng lựa chọn. Mã TradingView được khai báo để mở chart; trạng thái dữ liệu realtime và quyền truy cập phụ thuộc nhà cung cấp/sàn, chưa được xác nhận tự động.",
+  "items": [
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:NVDA",
+      "name": "NVIDIA",
+      "role": "GPU và AI computing",
+      "group": "Semiconductor · compute",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:AMD",
+      "name": "AMD",
+      "role": "CPU, GPU, AI accelerator",
+      "group": "Semiconductor · compute",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:TSM",
+      "name": "TSMC",
+      "role": "Sản xuất chip",
+      "group": "Semiconductor · foundry",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:ASML",
+      "name": "ASML",
+      "role": "Máy quang khắc chip",
+      "group": "Semiconductor · equipment",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:MU",
+      "name": "Micron",
+      "role": "Bộ nhớ HBM, DRAM",
+      "group": "Semiconductor · memory",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:KLAC",
+      "name": "KLA",
+      "role": "Kiểm tra và đo lường chip",
+      "group": "Semiconductor · equipment",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:AMAT",
+      "name": "Applied Materials",
+      "role": "Thiết bị sản xuất chip",
+      "group": "Semiconductor · equipment",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:LRCX",
+      "name": "Lam Research",
+      "role": "Thiết bị khắc chip",
+      "group": "Semiconductor · equipment",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:MSFT",
+      "name": "Microsoft",
+      "role": "Azure, AI và nền tảng phần mềm",
+      "group": "Cloud · AI platform",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:AMZN",
+      "name": "Amazon",
+      "role": "AWS và hạ tầng cloud",
+      "group": "Cloud · AI platform",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:AAPL",
+      "name": "Apple",
+      "role": "Thiết bị, hệ sinh thái và AI on-device",
+      "group": "Cloud · AI platform",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:IBM",
+      "name": "IBM",
+      "role": "Enterprise AI, hybrid cloud và nghiên cứu quantum",
+      "group": "Quantum · computing",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:IONQ",
+      "name": "IonQ",
+      "role": "Quantum computing",
+      "group": "Quantum · computing",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:CEG",
+      "name": "Constellation Energy",
+      "role": "Điện hạt nhân",
+      "group": "Energy · power",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:VST",
+      "name": "Vistra",
+      "role": "Sản xuất điện",
+      "group": "Energy · power",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:GEV",
+      "name": "GE Vernova",
+      "role": "Turbine, lưới điện và điện khí",
+      "group": "Energy · power",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:PLTR",
+      "name": "Palantir",
+      "role": "AI enterprise và nền tảng dữ liệu",
+      "group": "AI · cybersecurity · resources",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:CRWD",
+      "name": "CrowdStrike",
+      "role": "Cybersecurity endpoint và cloud",
+      "group": "AI · cybersecurity · resources",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NASDAQ:PANW",
+      "name": "Palo Alto Networks",
+      "role": "Cybersecurity platform",
+      "group": "AI · cybersecurity · resources",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "stock",
+      "symbol": "NYSE:MP",
+      "name": "MP Materials",
+      "role": "Đất hiếm và chuỗi cung ứng khoáng sản chiến lược",
+      "group": "AI · cybersecurity · resources",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "crypto",
+      "symbol": "BINANCE:BTCUSDT",
+      "name": "Bitcoin",
+      "role": "Tài sản tiền tệ số nền tảng",
+      "group": "Core crypto",
+      "provider": "Binance / TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "crypto",
+      "symbol": "BINANCE:ETHUSDT",
+      "name": "Ethereum",
+      "role": "Hạ tầng smart contract",
+      "group": "Core crypto",
+      "provider": "Binance / TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "investment",
+      "type": "crypto",
+      "symbol": "OKX:OKBUSDT",
+      "name": "OKB",
+      "role": "Hệ sinh thái OKX",
+      "group": "Core crypto",
+      "provider": "OKX / TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "reference",
+      "type": "indicator",
+      "symbol": "TVC:US02Y",
+      "name": "US 2-year yield",
+      "role": "Lợi suất Kho bạc Mỹ kỳ hạn 2 năm",
+      "group": "Macro & market references",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "reference",
+      "type": "indicator",
+      "symbol": "TVC:US05Y",
+      "name": "US 5-year yield",
+      "role": "Lợi suất Kho bạc Mỹ kỳ hạn 5 năm",
+      "group": "Macro & market references",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    },
+    {
+      "kind": "reference",
+      "type": "indicator",
+      "symbol": "OANDA:XAUUSD",
+      "name": "XAUUSD",
+      "role": "Vàng giao ngay tính theo USD",
+      "group": "Macro & market references",
+      "provider": "TradingView",
+      "status": "declared_unverified"
+    }
+  ]
+}
