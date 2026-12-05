@@ -18,5 +18,5 @@ for(const id of ["market-desk","pulse","crypto-board","stocks-panel","universe-p
 assert.ok(html.includes("terminal-nav"),"missing terminal navigation");
 for(const id of ["heatmap-widget","movers-list","movers-title","market-rows","history-chart","equity-widget","score-factors","detail-flow"])assert.ok(html.includes('id="'+id+'"'),"missing UI "+id);
 for(const marker of ["ticker/24hr","/klines?","takerBuyQuoteAssetVolume","refreshMarket","renderEquityWidget","startTickerSocket","new WebSocket","loadHeatmap","renderMovers","crypto-coins-heatmap.js","stock-heatmap.js"])assert.ok(js.includes(marker),"missing engine marker "+marker);
-assert.ok(sw.includes("gci-shell-v7"));
+assert.ok(sw.includes("gci-shell-v8"));
 console.log("GCI Market Data Engine checks OK:",d.assets.length,"assets");
