@@ -95,8 +95,9 @@ def aggregate(reports, period):
                 if row.get("CUSIP"):item["cusips"].add(row["CUSIP"])
                 item["accessions"].append(filing["acc"])
         if by_ticker:
-            output[cik]={"managerName":manager,"positions":{t:{**v,"cusips":sorted(v["cusips"])} for t,v in by_ticker.items()},
-                         "filingDate":max(x["filed"] for x in selected),"filingUrl":"https://www.sec.gov/edgar/search/#/ciks="+cik+"&forms=13F-HR"}
+            latest=selected[-1]; accession=latest["acc"].replace("-","")
+        output[cik]={"managerName":manager,"positions":{t:{**v,"cusips":sorted(v["cusips"])} for t,v in by_ticker.items()},
+                         "filingDate":max(x["filed"] for x in selected),"filingUrl":"https://www.sec.gov/Archives/edgar/data/"+str(int(cik))+"/"+accession+"/"}
     return output
 
 def main():
