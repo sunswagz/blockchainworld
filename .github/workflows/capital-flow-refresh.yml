@@ -1,7 +1,5 @@
 name: Capital Flow Intelligence — SEC refresh
 on:
-  schedule:
-    - cron: "41 12 * * 1-5"
   workflow_dispatch:
   push:
     branches: [main]
