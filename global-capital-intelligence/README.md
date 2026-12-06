@@ -94,3 +94,9 @@ node scripts/build-dist.mjs
 - Single-source large ETF flow changes remain watch items, not confirmed strategic signals.
 - Telegram delivery requires repository Actions secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`; the system deduplicates sent signal signatures. If secrets are absent, it records `awaiting_telegram_secrets` and does not fail or send fabricated messages.
 - Thresholds are explicit in the evaluator and are meant to reduce noise, not guarantee detection of every event. No trade execution is connected.
+
+
+## Deployment propagation
+- Data collector workflows run with GitHub Actions' token, so their own data commits do not reliably trigger a second push workflow.
+- The Pages workflow therefore listens for successful completion of the SEC refresh, 13F, ETF flow and strategic alert workflows, then rebuilds and deploys the current main branch.
+- A collector's green status means its job completed; each source's own data status and as-of timestamp still determine whether fresh data was actually obtained.
