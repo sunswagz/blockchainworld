@@ -1,11 +1,42 @@
 {
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
-  "status": "watch_only",
-  "generatedAt": "2026-12-06T12:59:09.053Z",
-  "telegramStatus": "connected_no_new_alerts",
-  "signals": [],
+  "status": "cross_source_watch",
+  "generatedAt": "2026-12-06T13:03:49.577Z",
+  "telegramStatus": "delivery_error_chat_not_found",
+  "signals": [
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "headline": "305 of 305 managers increased reported shares; SOXX ETF proxy also shows net creations",
+      "confirmation": "13F quarterly shares + ETF daily fund flow; different timeframes",
+      "asOf": "2026-12-03",
+      "sourceCount": 2,
+      "managerCount": 305,
+      "consensusPct": 100,
+      "etfTicker": "SOXX",
+      "etfFlowUsd": 761877576,
+      "etfFlowPct": 2.04,
+      "level": "cross_source_watch"
+    }
+  ],
   "watchItems": [
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "headline": "35 of 50 managers reduced reported shares",
+      "confirmation": "13F only; awaiting an independent corroborating lane",
+      "asOf": "2026-06-30",
+      "source": "SEC Form 13F"
+    },
+    {
+      "ticker": "IBM",
+      "name": "IBM",
+      "headline": "6 of 8 managers increased reported shares",
+      "confirmation": "13F only; awaiting an independent corroborating lane",
+      "asOf": "2026-06-30",
+      "source": "SEC Form 13F"
+    },
     {
       "theme": "Semiconductor",
       "ticker": "SOXX",
@@ -24,9 +55,10 @@
     "minimumEtfFlowPct": 1
   },
   "dataAsOf": {
-    "sec": "2026-12-06T00:21:54.445Z",
-    "13f": null,
+    "sec": "2026-12-06T12:58:56.104Z",
+    "13f": "2026-06-30",
     "etf": "2026-12-03"
   },
-  "disclaimer": "Đây là bộ lọc nghiên cứu, không phải xác nhận ý đồ hoặc khuyến nghị giao dịch. 13F là ảnh chụp quý có độ trễ; ETF flow là net creations/redemptions cấp quỹ, không chỉ ra nhà đầu tư cuối cùng. Hai nguồn có thời điểm khác nhau. Leveraged/inverse và crypto ETF bị loại khỏi xác nhận chiến lược."
+  "disclaimer": "Đây là bộ lọc nghiên cứu, không phải xác nhận ý đồ hoặc khuyến nghị giao dịch. 13F là ảnh chụp quý có độ trễ; ETF flow là net creations/redemptions cấp quỹ, không chỉ ra nhà đầu tư cuối cùng. Hai nguồn có thời điểm khác nhau. Leveraged/inverse và crypto ETF bị loại khỏi xác nhận chiến lược.",
+  "telegramError": "Error: Bad Request: chat not found"
 }
