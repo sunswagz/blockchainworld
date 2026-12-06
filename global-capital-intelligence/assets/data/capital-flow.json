@@ -117,5 +117,5 @@
   "disclaimer": "Dữ liệu filing là bằng chứng công bố, không phải dự báo. Không suy ra ý định giao dịch, giao dịch realtime hay dòng tiền ETF từ các chỉ số không đo trực tiếp flow.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": "Thiếu GitHub Secret SEC_USER_AGENT. Hãy cấu hình User-Agent có tên ứng dụng và email liên hệ hợp lệ theo SEC fair-access policy.",
-  "updatedAt": "2026-12-06T00:05:31.312Z"
+  "updatedAt": "2026-12-06T00:06:46.141Z"
 }
