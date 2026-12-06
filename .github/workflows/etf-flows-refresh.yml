@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: capital-os-data-writes
+  group: etf-flow-refresh
   cancel-in-progress: false
 jobs:
   refresh:
@@ -35,6 +35,15 @@ jobs:
             echo "No ETF flow changes."
           else
             git commit -m "data(etf-flow): refresh daily ETF creations and redemptions"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then
+                exit 0
+              fi
+              echo "Concurrent main update; retrying push ($attempt/5)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push snapshot after five attempts."
+            exit 1
           fi

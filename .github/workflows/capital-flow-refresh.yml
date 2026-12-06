@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: capital-os-data-writes
+  group: capital-flow-refresh
   cancel-in-progress: false
 jobs:
   refresh:
@@ -36,6 +36,15 @@ jobs:
             echo "No new SEC data."
           else
             git commit -m "data(capital-flow): refresh SEC filings and fundamentals"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then
+                exit 0
+              fi
+              echo "Concurrent main update; retrying push ($attempt/5)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push snapshot after five attempts."
+            exit 1
           fi

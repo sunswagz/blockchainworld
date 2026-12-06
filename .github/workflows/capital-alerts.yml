@@ -22,7 +22,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: capital-os-data-writes
+  group: capital-os-alerts
   cancel-in-progress: false
 jobs:
   evaluate:
@@ -41,6 +41,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node global-capital-intelligence/scripts/send-telegram-alerts.mjs
       - name: Commit alert ledger and deduplication state
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -49,6 +50,15 @@ jobs:
             echo "No alert ledger changes."
           else
             git commit -m "data(alerts): evaluate strategic evidence"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then
+                exit 0
+              fi
+              echo "Concurrent main update; retrying push ($attempt/5)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to push snapshot after five attempts."
+            exit 1
           fi
