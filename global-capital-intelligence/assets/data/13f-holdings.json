@@ -15,5 +15,7 @@
   },
   "tickers": [],
   "positions": [],
-  "disclaimer": "Chưa có snapshot 13F. Cần cấu hình SEC_USER_AGENT trong GitHub Actions. 13F là dữ liệu trễ và không đại diện đầy đủ vị thế hoặc giao dịch của quỹ."
+  "disclaimer": "Chưa có snapshot 13F. Cần cấu hình SEC_USER_AGENT trong GitHub Actions. 13F là dữ liệu trễ và không đại diện đầy đủ vị thế hoặc giao dịch của quỹ.",
+  "lastAttemptAt": "2026-12-06T00:16:48.231Z",
+  "lastError": "Thiếu GitHub Secret SEC_USER_AGENT. 13F download chưa chạy."
 }
