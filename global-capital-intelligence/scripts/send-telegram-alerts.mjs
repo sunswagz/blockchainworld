@@ -11,21 +11,21 @@ const sent=new Set(state.sentSignatures||[]);
 const fresh=(alerts.signals||[]).filter(x=>!sent.has(x.ticker+":"+x.asOf+":"+x.headline));
 let failure=null;
 for(const x of fresh){
- const msg="CAPITAL OS · CROSS-SOURCE WATCH\\n"+x.ticker+" · "+x.name+"\\n"+x.headline+"\\nEvidence: "+x.confirmation+"\\n13F managers aligned: "+x.managerCount+" ("+x.consensusPct+"%)\\nETF proxy: "+x.etfTicker+" · "+x.etfFlowPct+"% of start AUM\\nAs of: "+x.asOf+"\\nResearch alert only — not a trade instruction.";
+ const msg="CAPITAL OS · CROSS-SOURCE WATCH\n"+x.ticker+" · "+x.name+"\n"+x.headline+"\nEvidence: "+x.confirmation+"\n13F managers aligned: "+x.managerCount+" ("+x.consensusPct+"%)\nETF proxy: "+x.etfTicker+" · "+x.etfFlowPct+"% of start AUM\nAs of: "+x.asOf+"\nResearch alert only — not a trade instruction.";
  try{
   const r=await fetch("https://api.telegram.org/bot"+token+"/sendMessage",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({chat_id:chat,text:msg,disable_web_page_preview:true}),signal:AbortSignal.timeout(20000)});
   const data=await r.json();
   if(!r.ok||!data.ok)throw new Error(data.description||"HTTP "+r.status);
   sent.add(x.ticker+":"+x.asOf+":"+x.headline);
   state.sentSignatures=[...sent].slice(-1000);state.updatedAt=new Date().toISOString();
-  await writeFile(STATE,JSON.stringify(state,null,2)+"\\n");
+  await writeFile(STATE,JSON.stringify(state,null,2)+"\n");
  }catch(e){failure=String(e);break}
 }
 state.sentSignatures=[...sent].slice(-1000);state.updatedAt=new Date().toISOString();
 alerts.telegramStatus=failure?(failure.toLowerCase().includes("chat not found")?"delivery_error_chat_not_found":"delivery_error"):(fresh.length?"sent_"+fresh.length:"connected_no_new_alerts");
 if(failure)alerts.telegramError=failure;
 else delete alerts.telegramError;
-await writeFile(STATE,JSON.stringify(state,null,2)+"\\n");
-await writeFile(ALERT,JSON.stringify(alerts,null,2)+"\\n");
+await writeFile(STATE,JSON.stringify(state,null,2)+"\n");
+await writeFile(ALERT,JSON.stringify(alerts,null,2)+"\n");
 console.log("Telegram",alerts.telegramStatus);
 if(failure){console.error("Telegram delivery failed. Check bot start status and TELEGRAM_CHAT_ID.");process.exitCode=1}
