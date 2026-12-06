@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "provider": "Capital OS evidence evaluator",
+  "status": "awaiting_first_evaluation",
+  "generatedAt": null,
+  "telegramStatus": "awaiting_telegram_secrets",
+  "signals": [],
+  "watchItems": [],
+  "rules": {
+    "minimumIndependentLanes": 2,
+    "minimum13FManagers": 5,
+    "minimum13FConsensus": 0.7,
+    "minimumEtfFlowUsd": 100000000,
+    "minimumEtfFlowPct": 1
+  },
+  "disclaimer": "Chưa có lượt đánh giá tự động. Chỉ xác nhận thay đổi chiến lược khi có ít nhất hai nguồn độc lập; 13F có độ trễ và ETF flows là proxy cấp quỹ."
+}
