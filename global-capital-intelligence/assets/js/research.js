@@ -32,7 +32,8 @@ function renderEtfFlows(d){
  $("etf-flow-rows").innerHTML=rows.map(x=>'<tr><td>'+esc(x.themeLabel)+'</td><td><b>'+esc(x.ticker)+'</b><span class="name">'+esc(x.name)+'</span></td><td class="'+(x.flowUsd>=0?"positive":"negative")+'">'+moneyUsd(x.flowUsd)+'</td><td>'+((Number(x.flowPctOfStartNetAssets)||0)>=0?"+":"")+(Number(x.flowPctOfStartNetAssets)||0).toFixed(2)+'%</td><td>'+moneyUsd(x.startNetAssetsUsd)+'</td><td>'+esc(x.navDate||d.asOf||"—")+'</td></tr>').join("")||'<tr><td colspan="6">Chưa có ETF flow phù hợp trong feed mới nhất.</td></tr>';
  $("etf-flow-disclaimer").textContent=(d.status==="ok"?"Nguồn ETFIQ · as of "+d.asOf+". ":"")+ (d.disclaimer||"ETF flows đo net creations/redemptions của quỹ; không xác định danh tính người mua cuối cùng và không đại diện toàn bộ thị trường.");
 }
-\nfunction renderProfile(p){
+
+function renderProfile(p){
  if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
  const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
  $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div><div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
