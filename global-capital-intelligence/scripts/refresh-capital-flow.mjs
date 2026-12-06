@@ -4,6 +4,12 @@ import { fileURLToPath } from "node:url";
 const ROOT=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const FOCUS=resolve(ROOT,"assets/data/focus-universe.json");
 const OUT=resolve(ROOT,"assets/data/capital-flow.json");
+const CIKS={
+ NVDA:"0001045810",AMD:"0000002488",TSM:"0001046179",ASML:"0000937966",MU:"0000723125",
+ KLAC:"0000319201",AMAT:"0000006951",LRCX:"0000707549",MSFT:"0000789019",AMZN:"0001018724",
+ AAPL:"0000320193",IBM:"0000051143",IONQ:"0001824920",CEG:"0001868275",VST:"0001692819",
+ GEV:"0001996810",PLTR:"0001321655",CRWD:"0001535527",PANW:"0001327567",MP:"0001801368"
+};
 const UA="CapitalOS research dashboard (https://github.com/sunswagz/blockchainworld)";
 const TIMEOUT=25000,PAUSE=130;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
@@ -25,8 +31,7 @@ function latestFact(facts,tags){
 }
 const focus=JSON.parse(await readFile(FOCUS,"utf8"));
 const prior=JSON.parse(await readFile(OUT,"utf8").catch(()=>"{\"events\":[],\"companies\":[],\"lanes\":[]}"));
-const tickerMap=await json("https://www.sec.gov/files/company_tickers.json");
-const byTicker=new Map(Object.values(tickerMap).map(x=>[String(x.ticker||"").toUpperCase(),String(x.cik_str).padStart(10,"0")]));
+const byTicker=new Map(Object.entries(CIKS));
 const stocks=focus.items.filter(x=>x.kind==="investment"&&x.type==="stock");
 const companies=[],events=[],errors=[];
 for(const asset of stocks){
