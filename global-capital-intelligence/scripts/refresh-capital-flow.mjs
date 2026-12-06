@@ -10,7 +10,7 @@ const CIKS={
  AAPL:"0000320193",IBM:"0000051143",IONQ:"0001824920",CEG:"0001868275",VST:"0001692819",
  GEV:"0001996810",PLTR:"0001321655",CRWD:"0001535527",PANW:"0001327567",MP:"0001801368"
 };
-const UA="CapitalOS research dashboard (https://github.com/sunswagz/blockchainworld)";
+const UA=String(process.env.SEC_USER_AGENT||"").trim();
 const TIMEOUT=25000,PAUSE=130;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function json(url){
