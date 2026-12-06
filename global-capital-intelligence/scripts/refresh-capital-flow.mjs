@@ -35,7 +35,7 @@ if(!UA){
  prior.status="awaiting_sec_user_agent";
  prior.lastError="Thiếu GitHub Secret SEC_USER_AGENT. Hãy cấu hình User-Agent có tên ứng dụng và email liên hệ hợp lệ theo SEC fair-access policy.";
  prior.updatedAt=new Date().toISOString();
- await writeFile(OUT,JSON.stringify(prior,null,2)+"\\n");
+ await writeFile(OUT,JSON.stringify(prior,null,2)+"\n");
  console.warn("SEC refresh skipped: SEC_USER_AGENT secret is not configured.");
  process.exit(0);
 }
