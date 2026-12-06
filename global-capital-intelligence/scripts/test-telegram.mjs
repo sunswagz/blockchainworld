@@ -11,6 +11,6 @@ const alerts=JSON.parse(await readFile(alertPath,"utf8"));
 const state=JSON.parse(await readFile(statePath,"utf8").catch(()=>"{\"schemaVersion\":1,\"sentSignatures\":[]}"));
 state.telegramVerified=true;state.verifiedAt=new Date().toISOString();state.updatedAt=state.verifiedAt;
 alerts.telegramStatus="connected_tested";delete alerts.telegramError;
-await writeFile(statePath,JSON.stringify(state,null,2)+"\\n");
-await writeFile(alertPath,JSON.stringify(alerts,null,2)+"\\n");
+await writeFile(statePath,JSON.stringify(state,null,2)+"\n");
+await writeFile(alertPath,JSON.stringify(alerts,null,2)+"\n");
 console.log("Telegram test delivered successfully; destination marked verified.");
