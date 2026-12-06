@@ -43,6 +43,14 @@ on:
       - "server.js"
   workflow_dispatch:
   workflow_call:
+  workflow_run:
+    workflows:
+      - "Capital Flow Intelligence — SEC refresh"
+      - "SEC 13F Institutional Holdings — quarterly refresh"
+      - "ETF Flow Intelligence — daily refresh"
+      - "Capital OS Strategic Alerts — evaluate and Telegram"
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -56,6 +64,7 @@ concurrency:
 
 jobs:
   build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -75,6 +84,7 @@ jobs:
           path: dist
 
   deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     needs: build
     runs-on: ubuntu-latest
     environment:
