@@ -1,0 +1,39 @@
+name: ETF Flow Intelligence — daily refresh
+on:
+  schedule:
+    - cron: "25 13 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "global-capital-intelligence/scripts/refresh-etf-flows.mjs"
+      - "global-capital-intelligence/assets/data/etf-flows.json"
+      - ".github/workflows/etf-flows-refresh.yml"
+permissions:
+  contents: write
+concurrency:
+  group: etf-flow-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(etf-flow):')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Refresh selected ETF creations and redemptions
+        run: node global-capital-intelligence/scripts/refresh-etf-flows.mjs
+      - name: Commit ETF flow snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add global-capital-intelligence/assets/data/etf-flows.json
+          if git diff --cached --quiet; then
+            echo "No ETF flow changes."
+          else
+            git commit -m "data(etf-flow): refresh daily ETF creations and redemptions"
+            git push
+          fi
