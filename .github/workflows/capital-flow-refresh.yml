@@ -36,5 +36,6 @@ jobs:
             echo "No new SEC data."
           else
             git commit -m "data(capital-flow): refresh SEC filings and fundamentals"
+            git pull --rebase origin main
             git push
           fi
