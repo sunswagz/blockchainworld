@@ -12,7 +12,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: etf-flow-refresh
+  group: capital-os-data-writes
   cancel-in-progress: false
 jobs:
   refresh:

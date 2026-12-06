@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: "10 14 * * 1-5"
   workflow_dispatch:
+  workflow_run:
+    workflows:
+      - "Capital Flow Intelligence — SEC refresh"
+      - "SEC 13F Institutional Holdings — quarterly refresh"
+      - "ETF Flow Intelligence — daily refresh"
+    types: [completed]
+    branches: [main]
   push:
     branches: [main]
     paths:
@@ -15,11 +22,11 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: capital-os-alerts
+  group: capital-os-data-writes
   cancel-in-progress: false
 jobs:
   evaluate:
-    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(alerts):')
+    if: (github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(alerts):')) && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
