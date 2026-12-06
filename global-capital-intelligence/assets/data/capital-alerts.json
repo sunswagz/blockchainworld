@@ -1,11 +1,21 @@
 {
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
-  "status": "awaiting_first_evaluation",
-  "generatedAt": null,
+  "status": "watch_only",
+  "generatedAt": "2026-12-06T00:20:13.074Z",
   "telegramStatus": "awaiting_telegram_secrets",
   "signals": [],
-  "watchItems": [],
+  "watchItems": [
+    {
+      "theme": "Semiconductor",
+      "ticker": "SOXX",
+      "name": "iShares Semiconductor ETF",
+      "headline": "Net creations $761,877,576",
+      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow",
+      "asOf": "2026-12-03",
+      "source": "ETFIQ"
+    }
+  ],
   "rules": {
     "minimumIndependentLanes": 2,
     "minimum13FManagers": 5,
@@ -13,5 +23,10 @@
     "minimumEtfFlowUsd": 100000000,
     "minimumEtfFlowPct": 1
   },
-  "disclaimer": "Chưa có lượt đánh giá tự động. Chỉ xác nhận thay đổi chiến lược khi có ít nhất hai nguồn độc lập; 13F có độ trễ và ETF flows là proxy cấp quỹ."
+  "dataAsOf": {
+    "sec": "2026-12-06T00:08:11.622Z",
+    "13f": null,
+    "etf": "2026-12-03"
+  },
+  "disclaimer": "Đây là bộ lọc nghiên cứu, không phải xác nhận ý đồ hoặc khuyến nghị giao dịch. 13F là ảnh chụp quý có độ trễ; ETF flow là net creations/redemptions cấp quỹ, không chỉ ra nhà đầu tư cuối cùng. Hai nguồn có thời điểm khác nhau. Leveraged/inverse và crypto ETF bị loại khỏi xác nhận chiến lược."
 }
