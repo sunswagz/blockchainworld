@@ -36,3 +36,25 @@ node scripts/check-gci.mjs
 node --check global-capital-intelligence/assets/js/app.js
 node scripts/build-dist.mjs
 ```
+
+## Capital Flow Intelligence (đang triển khai)
+- Daily GitHub Actions collector lấy SEC submissions và Company Facts cho 20 cổ phiếu trong Focus Universe.
+- Filing feed phát hiện 8-K, 10-Q, 10-K, Form 4, 20-F và 6-K; Form 4 mới là filing alert, chưa được diễn giải thành giao dịch insider mua/bán cho tới khi đọc transaction code và footnotes.
+- XBRL snapshot giữ tag, form, ngày nộp, kỳ kết thúc và giá trị nguồn; không gộp các kỳ YTD thành quarterly run-rate.
+- 13F: dùng bộ dữ liệu SEC công bố theo quý; đây là ảnh chụp sở hữu có độ trễ, không phải realtime. Dataset catalog đã được liên kết, parser holdings chưa bật.
+- ETF flows: chưa có provider flow đã được cấp quyền; không dùng thay đổi AUM đơn thuần làm net flow. Cần tách creations/redemptions khỏi biến động giá.
+- CFTC COT và FRED được ghi là nguồn positioning/macro riêng; không coi chúng là stock/ETF flows. Global Credit OS hiện có tiếp tục là nguồn macro.
+- Actor lens: central banks, government/regulators, institutional funds, corporations và strategic suppliers/customers. Chỉ phát tín hiệu ý đồ khi có nhiều bằng chứng độc lập theo chuỗi Narrative → Commitment → Action → Outcome.
+
+## Asset profiles & valuation
+- assets/data/asset-profiles.json chứa 23 hồ sơ cấu trúc: vai trò, phương pháp định giá phù hợp, metrics, risks, catalysts và câu hỏi bác bỏ luận điểm.
+- Đây là research checklist, không tự điền dữ liệu tài chính chưa xác minh.
+- Valuation/DCA Engine nhận giá và fair-value scenarios do người dùng nhập, tính weighted fair value, upside/downside, margin of safety, entry threshold và lịch chia ngân sách.
+- Crypto là OBSERVATION ONLY; không được đưa vào kế hoạch DCA.
+- Các giả định định giá được lưu trong localStorage của trình duyệt hiện tại, không đồng bộ lên server.
+
+## SEC data limitations
+- SEC submissions và Company Facts được lấy server-side qua GitHub Actions; SEC data.sec.gov không hỗ trợ CORS cho truy cập browser trực tiếp.
+- Form 4 cần parse transaction code/footnotes trước khi gắn nhãn giao dịch. 13F dataset được công bố hàng quý và có độ trễ; chưa thể suy ra thời điểm giao dịch/hedges.
+- ETF net flow chưa được tích hợp do chưa chọn provider có dữ liệu creations/redemptions đáng tin cậy và quyền sử dụng phù hợp.
+- Không phát cảnh báo chiến lược chỉ từ một filing hoặc một chỉ báo đơn lẻ.
