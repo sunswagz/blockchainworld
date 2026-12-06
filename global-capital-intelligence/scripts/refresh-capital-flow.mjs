@@ -95,6 +95,8 @@ const base=prior.lanes?.length?prior:{
 };
 base.schemaVersion=1;base.generatedAt=new Date().toISOString();base.updatedAt=base.generatedAt;base.provider="SEC EDGAR submissions + Company Facts XBRL";
 base.status=companies.length===stocks.length?"ok":companies.length?"partial":"unavailable";
+base.lastAttemptAt=base.updatedAt;
+base.lastError=errors.length?errors.map(x=>x.ticker+": "+x.error).join("; "):null;
 base.coverage={targetCompanies:stocks.length,companiesRetrieved:companies.length,filings:events.length,errors,companyFactsAvailable:companies.filter(x=>x.factsStatus==="ok").length};
 base.companies=companies;base.events=events.slice(0,250);base.signals=[];
 base.disclaimer="SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.";
