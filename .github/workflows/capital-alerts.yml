@@ -42,5 +42,6 @@ jobs:
             echo "No alert ledger changes."
           else
             git commit -m "data(alerts): evaluate strategic evidence"
+            git pull --rebase origin main
             git push
           fi
