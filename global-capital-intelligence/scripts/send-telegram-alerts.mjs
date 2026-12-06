@@ -17,12 +17,13 @@ for(const x of fresh){
   const data=await r.json();
   if(!r.ok||!data.ok)throw new Error(data.description||"HTTP "+r.status);
   sent.add(x.ticker+":"+x.asOf+":"+x.headline);
+  state.telegramVerified=true;
   state.sentSignatures=[...sent].slice(-1000);state.updatedAt=new Date().toISOString();
   await writeFile(STATE,JSON.stringify(state,null,2)+"\n");
  }catch(e){failure=String(e);break}
 }
 state.sentSignatures=[...sent].slice(-1000);state.updatedAt=new Date().toISOString();
-alerts.telegramStatus=failure?(failure.toLowerCase().includes("chat not found")?"delivery_error_chat_not_found":"delivery_error"):(fresh.length?"sent_"+fresh.length:"connected_no_new_alerts");
+alerts.telegramStatus=failure?(failure.toLowerCase().includes("chat not found")?"delivery_error_chat_not_found":"delivery_error"):(fresh.length?"sent_"+fresh.length:(state.telegramVerified?"connected_no_new_alerts":(alerts.telegramStatus==="delivery_error_chat_not_found"?"delivery_error_chat_not_found":"configured_not_tested")));
 if(failure)alerts.telegramError=failure;
 else delete alerts.telegramError;
 await writeFile(STATE,JSON.stringify(state,null,2)+"\n");

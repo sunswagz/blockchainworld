@@ -100,6 +100,21 @@ def aggregate(reports, period):
                          "filingDate":max(x["filed"] for x in selected),"filingUrl":"https://www.sec.gov/Archives/edgar/data/"+str(int(cik))+"/"+accession+"/"}
     return output
 
+SPLITS = [
+    {"ticker":"KLAC","effectiveDate":"2026-06-12","ratio":10.0,
+     "source":"https://www.sec.gov/Archives/edgar/data/319201/000119312526212093/d116682dex991.htm",
+     "note":"KLA ten-for-one forward split; prior-quarter shares normalized to current-quarter basis."}
+]
+
+def split_factor(ticker, prior_period, current_period):
+    factor=1.0
+    applied=[]
+    for action in SPLITS:
+        if action["ticker"]==ticker and prior_period < action["effectiveDate"] <= current_period:
+            factor*=action["ratio"]
+            applied.append(action)
+    return factor, applied
+
 def main():
     if len(sys.argv)!=4: raise SystemExit("usage: parse-13f.py latest.zip prior.zip output.json")
     latest=parse_zip(sys.argv[1]);prior=parse_zip(sys.argv[2])
@@ -107,32 +122,45 @@ def main():
     if len(periods)<2: raise ValueError("Need at least two distinct 13F report periods; found "+repr(periods))
     current,previous=periods[-1],periods[-2]
     now=aggregate(latest,current);old=aggregate(prior,previous)
-    positions=[];covered=set();latest_filing=None;managers=set()
+    positions=[];covered=set();latest_filing=None;managers=set();adjustments=[]
     for cik,entry in now.items():
         managers.add(cik)
         old_entry=old.get(cik,{})
-        for ticker,pos in entry["positions"].items():
+        tickers=sorted(set(entry["positions"])|set(old_entry.get("positions",{})))
+        for ticker in tickers:
+            pos=entry["positions"].get(ticker)
             prev=old_entry.get("positions",{}).get(ticker)
+            current_shares=round(pos["shares"],4) if pos else 0.0
+            current_value=round(pos["value"],2) if pos else 0.0
+            prior_raw=round(prev["shares"],4) if prev else None
+            factor,actions=split_factor(ticker,previous,current)
+            prior_adjusted=round(prior_raw*factor,4) if prev else None
             if prev is None:
                 delta=None;label="NO PRIOR COMPARABLE POSITION"
             else:
-                delta=pos["shares"]-prev["shares"]
-                label="INCREASED" if delta>0 else "REDUCED" if delta<0 else "UNCHANGED"
+                delta=round(current_shares-prior_adjusted,4)
+                label="EXITED_REPORTED_POSITION" if pos is None else ("INCREASED" if delta>0 else "REDUCED" if delta<0 else "UNCHANGED")
+            for action in actions:
+                if action not in adjustments: adjustments.append(action)
             positions.append({"managerCik":cik,"managerName":entry["managerName"],"ticker":ticker,"companyName":NAMES[ticker],
-                "currentShares":round(pos["shares"],4),"priorShares":round(prev["shares"],4) if prev else None,
-                "deltaShares":round(delta,4) if delta is not None else None,"currentValueUsd":round(pos["value"],2),
+                "currentShares":current_shares,"priorShares":prior_adjusted,"priorSharesRaw":prior_raw,
+                "shareAdjustmentFactor":factor,"corporateActionAdjustments":[{"effectiveDate":a["effectiveDate"],"ratio":a["ratio"],"source":a["source"],"note":a["note"]} for a in actions],
+                "deltaShares":delta,"currentValueUsd":current_value,
                 "priorValueUsd":round(prev["value"],2) if prev else None,
-                "deltaValueUsd":round(pos["value"]-prev["value"],2) if prev else None,
+                "deltaValueUsd":round(current_value-prev["value"],2) if prev and pos else (round(-prev["value"],2) if prev and not pos else None),
                 "changeLabel":label,"filingDate":entry["filingDate"],"filingUrl":entry["filingUrl"],
-                "cusips":pos["cusips"],"matchedRows":pos["rows"],"basis":"13F reported shares; options excluded"})
-            covered.add(ticker);latest_filing=max(latest_filing or entry["filingDate"],entry["filingDate"])
+                "cusips":pos["cusips"] if pos else prev["cusips"],"matchedRows":pos["rows"] if pos else 0,
+                "basis":"13F reported shares; options excluded; prior shares adjusted for disclosed splits"})
+            covered.add(ticker)
+            latest_filing=max(latest_filing or entry["filingDate"],entry["filingDate"])
     positions.sort(key=lambda x:(x["ticker"],-(abs(x["deltaShares"]) if x["deltaShares"] is not None else 0)))
     output={"schemaVersion":1,"provider":"SEC Form 13F Data Sets","sourceUrl":"https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets",
       "status":"ok","updatedAt":datetime.utcnow().isoformat(timespec="seconds")+"Z","currentPeriod":current,"priorPeriod":previous,
       "latestFilingDate":latest_filing,"managerCount":len(managers),"coverage":{"stockTickersTarget":20,"stockTickersCovered":len(covered),"reportCount":len(now)},
+      "corporateActionAdjustments":adjustments,
       "tickers":[{"ticker":t,"name":NAMES[t]} for t in ALIASES],
       "positions":positions,
-      "disclaimer":"SEC 13F is a delayed quarterly snapshot, not real-time transactions. Shares are compared separately from reported market value. A new report with no prior comparable holding is not labelled a new purchase. Options are excluded from common-share position changes; short positions, hedges and non-13F assets are not fully shown. Amendments and filer aliases may still require review against the original filing."}
+      "disclaimer":"SEC 13F is a delayed quarterly snapshot, not real-time transactions. Shares are compared separately from reported market value. Prior-quarter share counts are normalized for disclosed splits effective between report periods; see corporateActionAdjustments. A new report with no prior comparable holding is not labelled a new purchase. Exited reported positions are included as zero current shares when the manager filed in the current period. Options are excluded from common-share position changes; short positions, hedges and non-13F assets are not fully shown. Amendments and filer aliases may still require review against the original filing."}
     with open(sys.argv[3],"w",encoding="utf-8") as f:json.dump(output,f,ensure_ascii=False,indent=2);f.write("\n")
 
 if __name__=="__main__":main()

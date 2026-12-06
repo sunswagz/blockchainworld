@@ -100,3 +100,10 @@ node scripts/build-dist.mjs
 - Data collector workflows run with GitHub Actions' token, so their own data commits do not reliably trigger a second push workflow.
 - The Pages workflow therefore listens for successful completion of the SEC refresh, 13F, ETF flow and strategic alert workflows, then rebuilds and deploys the current main branch.
 - A collector's green status means its job completed; each source's own data status and as-of timestamp still determine whether fresh data was actually obtained.
+
+
+## Corporate-action normalization and alert policy
+- 13F quarter-to-quarter share comparisons normalize disclosed stock splits effective between report dates. KLA (KLAC)'s 10-for-1 split effective 2026-06-12 is recorded with its SEC filing source; prior-quarter shares are adjusted to the current-quarter basis.
+- Managers who held a Focus Universe stock in the prior report but no longer report it in the current filing are represented as exited reported positions, rather than silently omitted.
+- Sector ETF flows are contextual theme evidence only. They do not confirm a particular company's institutional accumulation and cannot alone trigger Telegram.
+- Telegram delivery errors are persisted in the alert snapshot. A separate manual Telegram connection-test workflow validates the destination without waiting for an investment signal.
