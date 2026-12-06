@@ -35,5 +35,6 @@ jobs:
             echo "No ETF flow changes."
           else
             git commit -m "data(etf-flow): refresh daily ETF creations and redemptions"
+            git pull --rebase origin main
             git push
           fi
