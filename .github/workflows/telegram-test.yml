@@ -2,7 +2,7 @@ name: Telegram connection test
 on:
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -16,3 +16,22 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node global-capital-intelligence/scripts/test-telegram.mjs
+      - name: Commit Telegram verification status
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add global-capital-intelligence/assets/data/capital-alerts.json global-capital-intelligence/assets/data/telegram-state.json
+          if git diff --cached --quiet; then
+            echo "No Telegram verification changes."
+          else
+            git commit -m "data(telegram): verify alert destination"
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push; then exit 0; fi
+              echo "Concurrent main update; retrying ($attempt/5)."
+              sleep $((attempt * 2))
+            done
+            echo "Unable to persist Telegram verification."
+            exit 1
+          fi

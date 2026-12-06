@@ -49,6 +49,7 @@ on:
       - "SEC 13F Institutional Holdings — quarterly refresh"
       - "ETF Flow Intelligence — daily refresh"
       - "Capital OS Strategic Alerts — evaluate and Telegram"
+      - "Telegram connection test"
     types: [completed]
     branches: [main]
 

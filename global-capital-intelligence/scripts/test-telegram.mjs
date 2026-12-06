@@ -4,4 +4,13 @@ if(!token||!chat)throw new Error("Missing TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID
 const response=await fetch("https://api.telegram.org/bot"+token+"/sendMessage",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({chat_id:chat,text:"Capital OS: Telegram connection test successful. This is a one-time test message.",disable_web_page_preview:true}),signal:AbortSignal.timeout(20000)});
 const data=await response.json();
 if(!response.ok||!data.ok)throw new Error("Telegram test failed: "+(data.description||response.status)+". Check that you started the correct bot and that TELEGRAM_CHAT_ID is the private chat ID returned by getUpdates.");
-console.log("Telegram test delivered successfully to the chat configured in repository secrets.");
+const ROOT=new URL("../assets/data/",import.meta.url);
+const {readFile,writeFile}=await import("node:fs/promises");
+const alertPath=new URL("capital-alerts.json",ROOT),statePath=new URL("telegram-state.json",ROOT);
+const alerts=JSON.parse(await readFile(alertPath,"utf8"));
+const state=JSON.parse(await readFile(statePath,"utf8").catch(()=>"{\"schemaVersion\":1,\"sentSignatures\":[]}"));
+state.telegramVerified=true;state.verifiedAt=new Date().toISOString();state.updatedAt=state.verifiedAt;
+alerts.telegramStatus="connected_tested";delete alerts.telegramError;
+await writeFile(statePath,JSON.stringify(state,null,2)+"\n");
+await writeFile(alertPath,JSON.stringify(alerts,null,2)+"\n");
+console.log("Telegram test delivered successfully; destination marked verified.");

@@ -3,7 +3,7 @@
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
   "generatedAt": "2026-12-06T13:08:32.309Z",
-  "telegramStatus": "configured_not_tested",
+  "telegramStatus": "delivery_error_chat_not_found",
   "signals": [],
   "watchItems": [
     {
@@ -81,5 +81,6 @@
     "13f": "2026-06-30",
     "etf": "2026-12-03"
   },
-  "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions."
+  "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions.",
+  "telegramError": "Telegram API returned Bad Request: chat not found. Verify the bot was started and TELEGRAM_CHAT_ID belongs to that exact bot conversation."
 }
