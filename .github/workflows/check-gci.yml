@@ -30,6 +30,8 @@ jobs:
           node --check global-capital-intelligence/credit-cycle/scripts/refresh.mjs
       - name: Validate Global Credit OS snapshot JSON
         run: node -e "JSON.parse(require('fs').readFileSync('global-capital-intelligence/credit-cycle/data/latest.json','utf8'))"
+      - name: Validate Capital Flow collector syntax
+        run: node --check global-capital-intelligence/scripts/refresh-capital-flow.mjs
       - name: Validate registry and engine checks syntax
         run: node --check scripts/check-gci.mjs
       - name: Verify Pages packaging
