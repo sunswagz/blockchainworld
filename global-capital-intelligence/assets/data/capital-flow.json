@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "title": "Capital Flow Intelligence",
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "status": "awaiting_first_refresh",
+  "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
+  "signalFramework": [
+    "NARRATIVE",
+    "COMMITMENT",
+    "ACTION",
+    "OUTCOME"
+  ],
+  "corroborationRule": "Chỉ nâng một giả thuyết thành tín hiệu chiến lược khi có ít nhất hai bằng chứng độc lập, trong đó tối thiểu một bằng chứng là hành động hoặc kết quả có thể kiểm chứng.",
+  "lanes": [
+    {
+      "id": "company-filings",
+      "name": "SEC company filings",
+      "status": "pipeline_on_merge",
+      "frequency": "Trong ngày / mỗi ngày",
+      "lag": "Theo thời điểm công bố hồ sơ",
+      "what": "8-K, 10-Q, 10-K và Form 4 của 20 doanh nghiệp trong Focus Universe.",
+      "interpretation": "Form 4 là hồ sơ giao dịch nội bộ cần đọc mã giao dịch, loại quyền sở hữu và footnote; filing alert không tự động đồng nghĩa insider mua/bán.",
+      "url": "https://www.sec.gov/edgar/search/",
+      "source": "SEC EDGAR"
+    },
+    {
+      "id": "company-fundamentals",
+      "name": "CAPEX · R&D · Cash flow",
+      "status": "pipeline_on_merge",
+      "frequency": "Theo kỳ báo cáo",
+      "lag": "Theo lịch nộp 10-Q / 10-K",
+      "what": "SEC Company Facts XBRL: doanh thu, chi đầu tư tài sản, dòng tiền hoạt động, R&D và nợ khi công ty công bố taxonomy tương ứng.",
+      "interpretation": "Giữ nguyên kỳ báo cáo và tag nguồn; không tự coi số YTD là số quý hoặc so sánh các tag không đồng nhất.",
+      "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+      "source": "SEC Company Facts"
+    },
+    {
+      "id": "institutional-13f",
+      "name": "13F · Institutional holdings",
+      "status": "quarterly_dataset_catalog",
+      "frequency": "Hàng quý",
+      "lag": "Trễ tối đa khoảng 45 ngày sau cuối quý; không phải dữ liệu giao dịch realtime",
+      "what": "Dữ liệu holdings do các nhà quản lý đầu tư tổ chức báo cáo; dùng để đọc thay đổi sở hữu giữa các kỳ.",
+      "interpretation": "13F là ảnh chụp vị thế được báo cáo, có độ trễ; không cho biết đầy đủ short, hedges, thời điểm mua hay ý định của quỹ.",
+      "url": "https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets",
+      "source": "SEC Form 13F datasets"
+    },
+    {
+      "id": "etf-flows",
+      "name": "ETF · fund flows",
+      "status": "provider_selection_required",
+      "frequency": "Hàng ngày / theo nhà phát hành",
+      "lag": "Phụ thuộc issuer/provider",
+      "what": "Cần NAV, shares outstanding, creations/redemptions và holdings theo từng ETF liên quan tới các ngành trong Focus Universe.",
+      "interpretation": "Thay đổi AUM do giá tăng không đồng nghĩa có dòng tiền vào; chỉ tính flow khi tách được hiệu ứng giá và tạo/rút chứng chỉ.",
+      "url": "https://www.sec.gov/edgar/search/",
+      "source": "Issuer factsheets + N-PORT/SEC"
+    },
+    {
+      "id": "macro-positioning",
+      "name": "CFTC COT · positioning",
+      "status": "public_weekly_source",
+      "frequency": "Hàng tuần",
+      "lag": "Vị thế thứ Ba, thường công bố thứ Sáu",
+      "what": "Bối cảnh positioning của nhóm trader trong futures; hữu ích với lãi suất, USD, năng lượng và kim loại.",
+      "interpretation": "Phân loại trader theo mục đích kinh doanh khai báo; không xác định được lý do cụ thể của từng vị thế.",
+      "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+      "source": "CFTC COT"
+    },
+    {
+      "id": "macro-liquidity",
+      "name": "Fed · FRED · macro liquidity",
+      "status": "existing_pipeline",
+      "frequency": "Theo tần suất từng chuỗi",
+      "lag": "Ngày / tuần / tháng tùy chuỗi",
+      "what": "Kết nối với Global Credit OS hiện có: lợi suất, credit spreads, thanh khoản, reverse repo, dự trữ ngân hàng và điều kiện tín dụng.",
+      "interpretation": "Không gộp chuỗi ngày, tuần, tháng thành cùng tần suất; hiển thị ngày quan sát cuối của từng chuỗi.",
+      "url": "https://fred.stlouisfed.org/docs/api/fred/",
+      "source": "FRED / Federal Reserve"
+    }
+  ],
+  "actorLens": [
+    {
+      "actor": "Federal Reserve & central banks",
+      "goal": "Ổn định giá cả, việc làm và điều kiện thanh khoản",
+      "watch": "Lãi suất, bảng cân đối, dự trữ, repo, credit conditions",
+      "question": "Thanh khoản đang nới hay bị hút khỏi hệ thống?"
+    },
+    {
+      "actor": "US government & regulators",
+      "goal": "An ninh chuỗi cung ứng, năng lực công nghiệp và vị thế công nghệ",
+      "watch": "Ngân sách, trợ cấp, export controls, procurement, permits",
+      "question": "Nhà nước đang ưu tiên ngành/công nghệ nào và bằng công cụ gì?"
+    },
+    {
+      "actor": "Institutional funds",
+      "goal": "Phân bổ vốn theo lợi suất/rủi ro và mandate",
+      "watch": "13F, N-PORT, ETF creations/redemptions, concentration",
+      "question": "Tỷ trọng thay đổi có lặp lại qua nhiều kỳ hay chỉ là nhiễu?"
+    },
+    {
+      "actor": "Corporations",
+      "goal": "Mở rộng năng lực, bảo vệ biên lợi nhuận và vị thế cạnh tranh",
+      "watch": "CAPEX, R&D, backlog, RPO, hiring, supply agreements",
+      "question": "Lời nói đã chuyển thành hợp đồng, tài sản và dòng tiền chưa?"
+    },
+    {
+      "actor": "Strategic suppliers & customers",
+      "goal": "Đảm bảo công suất, nguồn cung và đầu ra",
+      "watch": "Long-term contracts, customer concentration, lead times",
+      "question": "Ai đang khóa công suất và ai đang trả tiền cho công suất đó?"
+    }
+  ],
+  "events": [],
+  "companies": [],
+  "signals": [],
+  "disclaimer": "Dữ liệu filing là bằng chứng công bố, không phải dự báo. Không suy ra ý định giao dịch, giao dịch realtime hay dòng tiền ETF từ các chỉ số không đo trực tiếp flow."
+}

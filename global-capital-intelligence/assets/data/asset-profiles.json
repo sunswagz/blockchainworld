@@ -1,0 +1,835 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-06T00:00:00.000Z",
+  "profileCount": 23,
+  "profiles": [
+    {
+      "symbol": "NASDAQ:NVDA",
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "type": "stock",
+      "group": "Semiconductor · compute",
+      "role": "GPU và AI computing",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AMD",
+      "ticker": "AMD",
+      "name": "AMD",
+      "type": "stock",
+      "group": "Semiconductor · compute",
+      "role": "CPU, GPU, AI accelerator",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:TSM",
+      "ticker": "TSM",
+      "name": "TSMC",
+      "type": "stock",
+      "group": "Semiconductor · foundry",
+      "role": "Sản xuất chip",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:ASML",
+      "ticker": "ASML",
+      "name": "ASML",
+      "type": "stock",
+      "group": "Semiconductor · equipment",
+      "role": "Máy quang khắc chip",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MU",
+      "ticker": "MU",
+      "name": "Micron",
+      "type": "stock",
+      "group": "Semiconductor · memory",
+      "role": "Bộ nhớ HBM, DRAM",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:KLAC",
+      "ticker": "KLAC",
+      "name": "KLA",
+      "type": "stock",
+      "group": "Semiconductor · equipment",
+      "role": "Kiểm tra và đo lường chip",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AMAT",
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "type": "stock",
+      "group": "Semiconductor · equipment",
+      "role": "Thiết bị sản xuất chip",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:LRCX",
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "type": "stock",
+      "group": "Semiconductor · equipment",
+      "role": "Thiết bị khắc chip",
+      "family": "semiconductor",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "EV/EBITDA + normalized FCF + cycle-adjusted P/E",
+      "metricsToTrack": [
+        "Revenue by segment",
+        "Gross margin and operating margin",
+        "CapEx / depreciation",
+        "Inventory and backlog",
+        "HBM / advanced-node / packaging exposure"
+      ],
+      "risks": [
+        "Chu kỳ bán dẫn và dư cung",
+        "Kiểm soát xuất khẩu và địa chính trị",
+        "Khách hàng tập trung và capex của hyperscalers"
+      ],
+      "catalysts": [
+        "Kết quả quý và guidance",
+        "Đơn hàng/backlog và công suất mới",
+        "Sản phẩm/quy trình mới được khách hàng xác nhận"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:MSFT",
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "type": "stock",
+      "group": "Cloud · AI platform",
+      "role": "Azure, AI và nền tảng phần mềm",
+      "family": "cloud",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF + EV/FCF; EV/Sales as cross-check",
+      "metricsToTrack": [
+        "Cloud revenue growth",
+        "RPO / backlog",
+        "CapEx and depreciation",
+        "Operating margin",
+        "AI monetization and customer concentration"
+      ],
+      "risks": [
+        "CapEx tăng nhanh hơn doanh thu/FCF",
+        "Áp lực cạnh tranh và tự phát triển chip",
+        "Quy định, chống độc quyền và bảo mật"
+      ],
+      "catalysts": [
+        "Cloud backlog/RPO",
+        "AI product adoption and paid workloads",
+        "CapEx guidance and FCF conversion"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AMZN",
+      "ticker": "AMZN",
+      "name": "Amazon",
+      "type": "stock",
+      "group": "Cloud · AI platform",
+      "role": "AWS và hạ tầng cloud",
+      "family": "cloud",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF + EV/FCF; EV/Sales as cross-check",
+      "metricsToTrack": [
+        "Cloud revenue growth",
+        "RPO / backlog",
+        "CapEx and depreciation",
+        "Operating margin",
+        "AI monetization and customer concentration"
+      ],
+      "risks": [
+        "CapEx tăng nhanh hơn doanh thu/FCF",
+        "Áp lực cạnh tranh và tự phát triển chip",
+        "Quy định, chống độc quyền và bảo mật"
+      ],
+      "catalysts": [
+        "Cloud backlog/RPO",
+        "AI product adoption and paid workloads",
+        "CapEx guidance and FCF conversion"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:AAPL",
+      "ticker": "AAPL",
+      "name": "Apple",
+      "type": "stock",
+      "group": "Cloud · AI platform",
+      "role": "Thiết bị, hệ sinh thái và AI on-device",
+      "family": "cloud",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF + EV/FCF; EV/Sales as cross-check",
+      "metricsToTrack": [
+        "Cloud revenue growth",
+        "RPO / backlog",
+        "CapEx and depreciation",
+        "Operating margin",
+        "AI monetization and customer concentration"
+      ],
+      "risks": [
+        "CapEx tăng nhanh hơn doanh thu/FCF",
+        "Áp lực cạnh tranh và tự phát triển chip",
+        "Quy định, chống độc quyền và bảo mật"
+      ],
+      "catalysts": [
+        "Cloud backlog/RPO",
+        "AI product adoption and paid workloads",
+        "CapEx guidance and FCF conversion"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:IBM",
+      "ticker": "IBM",
+      "name": "IBM",
+      "type": "stock",
+      "group": "Quantum · computing",
+      "role": "Enterprise AI, hybrid cloud và nghiên cứu quantum",
+      "family": "quantum",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Scenario DCF only when revenue matures; EV/Sales and cash runway today",
+      "metricsToTrack": [
+        "Bookings and revenue quality",
+        "Cash burn and runway",
+        "System performance milestones",
+        "Commercial customer deployments",
+        "Partnerships and government contracts"
+      ],
+      "risks": [
+        "Thương mại hóa chậm",
+        "Pha loãng vốn và tiêu hao tiền mặt",
+        "Khoảng cách giữa benchmark và nhu cầu thực tế"
+      ],
+      "catalysts": [
+        "Hợp đồng thương mại có giá trị",
+        "Milestone kỹ thuật được kiểm chứng độc lập",
+        "Doanh thu lặp lại và backlog chuyển thành tiền"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:IONQ",
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "type": "stock",
+      "group": "Quantum · computing",
+      "role": "Quantum computing",
+      "family": "quantum",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Scenario DCF only when revenue matures; EV/Sales and cash runway today",
+      "metricsToTrack": [
+        "Bookings and revenue quality",
+        "Cash burn and runway",
+        "System performance milestones",
+        "Commercial customer deployments",
+        "Partnerships and government contracts"
+      ],
+      "risks": [
+        "Thương mại hóa chậm",
+        "Pha loãng vốn và tiêu hao tiền mặt",
+        "Khoảng cách giữa benchmark và nhu cầu thực tế"
+      ],
+      "catalysts": [
+        "Hợp đồng thương mại có giá trị",
+        "Milestone kỹ thuật được kiểm chứng độc lập",
+        "Doanh thu lặp lại và backlog chuyển thành tiền"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:CEG",
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "type": "stock",
+      "group": "Energy · power",
+      "role": "Điện hạt nhân",
+      "family": "energy",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF / EV-EBITDA with asset-level power prices, capacity and debt",
+      "metricsToTrack": [
+        "MW online and under construction",
+        "PPA / contracted revenue",
+        "Fuel and power price exposure",
+        "Net debt and interest coverage",
+        "Grid interconnection and permitting"
+      ],
+      "risks": [
+        "Giá điện và nhiên liệu",
+        "Lãi suất, nợ và nhu cầu vốn",
+        "Chậm kết nối lưới, cấp phép và xây dựng"
+      ],
+      "catalysts": [
+        "PPA / data-center power agreements",
+        "Capacity additions and commissioning",
+        "Regulatory approvals and project financing"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:VST",
+      "ticker": "VST",
+      "name": "Vistra",
+      "type": "stock",
+      "group": "Energy · power",
+      "role": "Sản xuất điện",
+      "family": "energy",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF / EV-EBITDA with asset-level power prices, capacity and debt",
+      "metricsToTrack": [
+        "MW online and under construction",
+        "PPA / contracted revenue",
+        "Fuel and power price exposure",
+        "Net debt and interest coverage",
+        "Grid interconnection and permitting"
+      ],
+      "risks": [
+        "Giá điện và nhiên liệu",
+        "Lãi suất, nợ và nhu cầu vốn",
+        "Chậm kết nối lưới, cấp phép và xây dựng"
+      ],
+      "catalysts": [
+        "PPA / data-center power agreements",
+        "Capacity additions and commissioning",
+        "Regulatory approvals and project financing"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:GEV",
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "type": "stock",
+      "group": "Energy · power",
+      "role": "Turbine, lưới điện và điện khí",
+      "family": "energy",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "DCF / EV-EBITDA with asset-level power prices, capacity and debt",
+      "metricsToTrack": [
+        "MW online and under construction",
+        "PPA / contracted revenue",
+        "Fuel and power price exposure",
+        "Net debt and interest coverage",
+        "Grid interconnection and permitting"
+      ],
+      "risks": [
+        "Giá điện và nhiên liệu",
+        "Lãi suất, nợ và nhu cầu vốn",
+        "Chậm kết nối lưới, cấp phép và xây dựng"
+      ],
+      "catalysts": [
+        "PPA / data-center power agreements",
+        "Capacity additions and commissioning",
+        "Regulatory approvals and project financing"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:PLTR",
+      "ticker": "PLTR",
+      "name": "Palantir",
+      "type": "stock",
+      "group": "AI · cybersecurity · resources",
+      "role": "AI enterprise và nền tảng dữ liệu",
+      "family": "software_security_resources",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Software: EV/FCF + Rule of 40; resources: NAV / cycle-adjusted EBITDA",
+      "metricsToTrack": [
+        "ARR / recurring revenue and retention",
+        "Net new customers / platform adoption",
+        "FCF margin and SBC dilution",
+        "For resources: capacity, offtake and realized prices",
+        "Customer concentration and backlog"
+      ],
+      "risks": [
+        "Định giá cao so với FCF",
+        "Cạnh tranh, churn và chi phí bán hàng",
+        "Với tài nguyên: giá hàng hóa, vốn đầu tư và cấp phép"
+      ],
+      "catalysts": [
+        "Large customer wins and expansion",
+        "Recurring revenue / FCF inflection",
+        "Strategic supply agreements and project milestones"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:CRWD",
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "type": "stock",
+      "group": "AI · cybersecurity · resources",
+      "role": "Cybersecurity endpoint và cloud",
+      "family": "software_security_resources",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Software: EV/FCF + Rule of 40; resources: NAV / cycle-adjusted EBITDA",
+      "metricsToTrack": [
+        "ARR / recurring revenue and retention",
+        "Net new customers / platform adoption",
+        "FCF margin and SBC dilution",
+        "For resources: capacity, offtake and realized prices",
+        "Customer concentration and backlog"
+      ],
+      "risks": [
+        "Định giá cao so với FCF",
+        "Cạnh tranh, churn và chi phí bán hàng",
+        "Với tài nguyên: giá hàng hóa, vốn đầu tư và cấp phép"
+      ],
+      "catalysts": [
+        "Large customer wins and expansion",
+        "Recurring revenue / FCF inflection",
+        "Strategic supply agreements and project milestones"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NASDAQ:PANW",
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "type": "stock",
+      "group": "AI · cybersecurity · resources",
+      "role": "Cybersecurity platform",
+      "family": "software_security_resources",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Software: EV/FCF + Rule of 40; resources: NAV / cycle-adjusted EBITDA",
+      "metricsToTrack": [
+        "ARR / recurring revenue and retention",
+        "Net new customers / platform adoption",
+        "FCF margin and SBC dilution",
+        "For resources: capacity, offtake and realized prices",
+        "Customer concentration and backlog"
+      ],
+      "risks": [
+        "Định giá cao so với FCF",
+        "Cạnh tranh, churn và chi phí bán hàng",
+        "Với tài nguyên: giá hàng hóa, vốn đầu tư và cấp phép"
+      ],
+      "catalysts": [
+        "Large customer wins and expansion",
+        "Recurring revenue / FCF inflection",
+        "Strategic supply agreements and project milestones"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "NYSE:MP",
+      "ticker": "MP",
+      "name": "MP Materials",
+      "type": "stock",
+      "group": "AI · cybersecurity · resources",
+      "role": "Đất hiếm và chuỗi cung ứng khoáng sản chiến lược",
+      "family": "software_security_resources",
+      "allocationEligible": true,
+      "investmentMode": "RESEARCH_AND_VALUATION",
+      "valuationMethod": "Software: EV/FCF + Rule of 40; resources: NAV / cycle-adjusted EBITDA",
+      "metricsToTrack": [
+        "ARR / recurring revenue and retention",
+        "Net new customers / platform adoption",
+        "FCF margin and SBC dilution",
+        "For resources: capacity, offtake and realized prices",
+        "Customer concentration and backlog"
+      ],
+      "risks": [
+        "Định giá cao so với FCF",
+        "Cạnh tranh, churn và chi phí bán hàng",
+        "Với tài nguyên: giá hàng hóa, vốn đầu tư và cấp phép"
+      ],
+      "catalysts": [
+        "Large customer wins and expansion",
+        "Recurring revenue / FCF inflection",
+        "Strategic supply agreements and project milestones"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "BINANCE:BTCUSDT",
+      "ticker": "BTCUSDT",
+      "name": "Bitcoin",
+      "type": "crypto",
+      "group": "Core crypto",
+      "role": "Tài sản tiền tệ số nền tảng",
+      "family": "crypto",
+      "allocationEligible": false,
+      "investmentMode": "OBSERVATION_ONLY",
+      "valuationMethod": "Network activity, fees, security and token value capture; no conventional DCF",
+      "metricsToTrack": [
+        "Network usage and fees",
+        "Token supply / unlocks",
+        "Security and decentralization",
+        "Protocol revenue capture",
+        "Regulatory and exchange access"
+      ],
+      "risks": [
+        "Token supply and dilution",
+        "Protocol/security failure",
+        "Regulatory, custody and liquidity"
+      ],
+      "catalysts": [
+        "Sustained usage and fee growth",
+        "Protocol upgrades with measurable adoption",
+        "Institutional access and infrastructure maturity"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "BINANCE:ETHUSDT",
+      "ticker": "ETHUSDT",
+      "name": "Ethereum",
+      "type": "crypto",
+      "group": "Core crypto",
+      "role": "Hạ tầng smart contract",
+      "family": "crypto",
+      "allocationEligible": false,
+      "investmentMode": "OBSERVATION_ONLY",
+      "valuationMethod": "Network activity, fees, security and token value capture; no conventional DCF",
+      "metricsToTrack": [
+        "Network usage and fees",
+        "Token supply / unlocks",
+        "Security and decentralization",
+        "Protocol revenue capture",
+        "Regulatory and exchange access"
+      ],
+      "risks": [
+        "Token supply and dilution",
+        "Protocol/security failure",
+        "Regulatory, custody and liquidity"
+      ],
+      "catalysts": [
+        "Sustained usage and fee growth",
+        "Protocol upgrades with measurable adoption",
+        "Institutional access and infrastructure maturity"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    },
+    {
+      "symbol": "OKX:OKBUSDT",
+      "ticker": "OKBUSDT",
+      "name": "OKB",
+      "type": "crypto",
+      "group": "Core crypto",
+      "role": "Hệ sinh thái OKX",
+      "family": "crypto",
+      "allocationEligible": false,
+      "investmentMode": "OBSERVATION_ONLY",
+      "valuationMethod": "Network activity, fees, security and token value capture; no conventional DCF",
+      "metricsToTrack": [
+        "Network usage and fees",
+        "Token supply / unlocks",
+        "Security and decentralization",
+        "Protocol revenue capture",
+        "Regulatory and exchange access"
+      ],
+      "risks": [
+        "Token supply and dilution",
+        "Protocol/security failure",
+        "Regulatory, custody and liquidity"
+      ],
+      "catalysts": [
+        "Sustained usage and fee growth",
+        "Protocol upgrades with measurable adoption",
+        "Institutional access and infrastructure maturity"
+      ],
+      "questions": [
+        "Ai là người mua cuối cùng và ngân sách đến từ đâu?",
+        "Doanh thu/backlog có chuyển thành dòng tiền thật không?",
+        "Năng lực/công suất có đang mở rộng nhanh hơn nhu cầu không?",
+        "Định giá hiện tại đã phản ánh bao nhiêu năm tăng trưởng?",
+        "Bằng chứng nào sẽ bác bỏ luận điểm đầu tư?"
+      ]
+    }
+  ]
+}

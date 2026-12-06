@@ -2,7 +2,7 @@
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b0f1a"><meta name="description" content="Global Capital Intelligence — market data, capital flows and asset scoring."><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="assets/css/app.css"><title>Global Capital Intelligence · SUNSWaGz</title></head>
 <body><div class="app">
 <header class="top"><a class="brand" href="../">SUNSWaGz <span>/ GLOBAL CAPITAL INTELLIGENCE</span></a><div class="top-right"><span class="status-dot"></span> MARKET DATA ENGINE <a href="https://github.com/sunswagz/blockchainworld">SOURCE ↗</a></div></header>
-<nav class="terminal-nav"><a href="#market-desk">MARKET MAP</a><a href="#pulse">MARKET PULSE</a><a href="#crypto-board">CRYPTO LIVE</a><a href="#stocks-panel">STOCKS</a><a href="#focus-universe">FOCUS 23</a><a href="#universe-panel">UNIVERSE</a><a href="./credit-cycle/">GLOBAL CREDIT OS ↗</a><span class="nav-hint">ONE-SCREEN MARKET DESK</span></nav>
+<nav class="terminal-nav"><a href="#market-desk">MARKET MAP</a><a href="#pulse">MARKET PULSE</a><a href="#crypto-board">CRYPTO LIVE</a><a href="#stocks-panel">STOCKS</a><a href="#focus-universe">FOCUS 23</a><a href="#capital-flow">CAPITAL FLOW</a><a href="#asset-profiles">PROFILES</a><a href="#valuation-engine">VALUATION / DCA</a><a href="#universe-panel">UNIVERSE</a><a href="./credit-cycle/">GLOBAL CREDIT OS ↗</a><span class="nav-hint">ONE-SCREEN MARKET DESK</span></nav>
 <section class="market-desk" id="market-desk">
  <div class="desk-heading"><div><div class="eyebrow">GLOBAL MARKET HEATMAP</div><h1>Market <em>Overview</em></h1><p>Nhìn nhanh dòng tiền đang tập trung ở ngành nào, nhóm tài sản nào đang mạnh hoặc yếu.</p></div><div class="desk-live"><span class="pulse-dot online"></span><span id="desk-clock">MARKET DESK</span></div></div>
  <div class="desk-toolbar"><div class="desk-tabs"><button class="active" data-heatmap="stocks">US STOCKS</button><button data-heatmap="crypto">CRYPTO</button></div><div class="desk-legend"><span><i class="down"></i> Giảm</span><span><i class="flat"></i> Trung tính</span><span><i class="up"></i> Tăng</span><span class="desk-provider">VISUAL DATA · TRADINGVIEW</span></div></div>
@@ -45,6 +45,46 @@
 <div class="focus-table-wrap"><table class="focus-table"><thead><tr><th>NHÓM</th><th>TÀI SẢN</th><th>VAI TRÒ TRONG CHUỖI GIÁ TRỊ</th><th>NGUỒN / TRẠNG THÁI</th><th>CHART</th></tr></thead><tbody id="focus-rows"><tr><td colspan="5">Đang tải Focus Universe…</td></tr></tbody></table></div>
 <p class="focus-disclaimer" id="focus-disclaimer">Mã chart được khai báo theo TradingView; feed realtime và quyền dữ liệu phụ thuộc sàn/nhà cung cấp.</p>
 </section>
+<section class="capital-flow-section" id="capital-flow">
+ <div class="panel-head"><div><div class="eyebrow">CAPITAL FLOW INTELLIGENCE · EVIDENCE LEDGER</div><h2>Đọc dòng vốn và hành động của các tác nhân</h2><p>Phân biệt lời nói, cam kết, hành động và kết quả. Không biến một filing thành kết luận về ý đồ.</p></div><span class="source-tag">SEC · FRED · CFTC</span></div>
+ <div class="flow-stats">
+  <article><small>COMPANIES COVERED</small><b id="flow-company-count">—</b><span id="flow-company-sub">SEC mapping</span></article>
+  <article><small>RECENT FILINGS</small><b id="flow-event-count">—</b><span>8-K · 10-Q · 10-K · Form 4</span></article>
+  <article><small>COMPANY FACTS</small><b id="flow-facts-count">—</b><span>Companies with XBRL facts</span></article>
+  <article><small>ALERT STATE</small><b id="flow-alert-state">EVIDENCE ONLY</b><span>Chưa có tín hiệu đa nguồn được xác nhận</span></article>
+ </div>
+ <div class="flow-framework"><b>NARRATIVE</b><span>→</span><b>COMMITMENT</b><span>→</span><b>ACTION</b><span>→</span><b>OUTCOME</b></div>
+ <div class="flow-lanes" id="flow-lanes"><div class="chart-empty">Đang tải nguồn dữ liệu…</div></div>
+ <div class="flow-actors"><div class="eyebrow">WHO MOVES CAPITAL?</div><div id="actor-lens" class="actor-grid"></div></div>
+ <div class="flow-companies"><div class="eyebrow">COMPANY FUNDAMENTALS · SEC XBRL</div><div class="table-wrap"><table class="focus-table"><thead><tr><th>COMPANY</th><th>REVENUE</th><th>CAPEX</th><th>OPERATING CASH FLOW</th><th>R&D</th><th>FACT DATE</th></tr></thead><tbody id="flow-company-rows"><tr><td colspan="6">Chờ lượt SEC refresh đầu tiên…</td></tr></tbody></table></div></div>
+ <div class="flow-events"><div class="eyebrow">LATEST COMPANY FILINGS</div><div class="table-wrap"><table class="focus-table"><thead><tr><th>DATE</th><th>COMPANY</th><th>FORM</th><th>TYPE</th><th>REPORT PERIOD</th><th>SOURCE</th></tr></thead><tbody id="flow-event-rows"><tr><td colspan="6">Chờ lượt SEC refresh đầu tiên…</td></tr></tbody></table></div></div>
+ <p class="focus-disclaimer" id="flow-disclaimer">SEC filings are evidence, not real-time trading signals. ETF flow and 13F data are not yet ingested.</p>
+</section>
+<section class="asset-profiles-section" id="asset-profiles">
+ <div class="panel-head"><div><div class="eyebrow">23 ASSET INTELLIGENCE DOSSIERS</div><h2>Hồ sơ doanh nghiệp và tài sản</h2><p>Vai trò trong chuỗi giá trị, mô hình định giá phù hợp, chỉ số cần theo dõi, rủi ro, catalyst và điều kiện bác bỏ luận điểm.</p></div><span class="source-tag">FIXED UNIVERSE · 23</span></div>
+ <div class="profile-toolbar"><select id="profile-select" aria-label="Chọn hồ sơ tài sản"><option value="">Chọn tài sản…</option></select><span id="profile-count" class="data-pending">23 hồ sơ nghiên cứu</span></div>
+ <div id="profile-content" class="profile-content"><div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div></div>
+ <div id="profile-chips" class="profile-chips"></div>
+ <p class="focus-disclaimer">Hồ sơ này là khung nghiên cứu có cấu trúc, không phải dữ liệu tài chính mới nhất hay khuyến nghị mua bán. Các câu hỏi cần được đối chiếu với filing và kết quả kinh doanh.</p>
+</section>
+<section class="valuation-section" id="valuation-engine">
+ <div class="panel-head"><div><div class="eyebrow">VALUATION & DCA ENGINE</div><h2>Định giá theo kịch bản và kế hoạch tích lũy</h2><p>Nhập giá và giả định của chính bạn. Engine không tự bịa giá realtime hoặc fair value.</p></div><span class="source-tag">USER-INPUT MODEL</span></div>
+ <div class="valuation-grid">
+  <div class="valuation-inputs">
+   <label>Tài sản<select id="valuation-asset"><option value="">Chọn tài sản…</option></select></label>
+   <label>Giá hiện tại (USD)<input id="valuation-price" type="number" min="0" step="any" placeholder="Nhập giá tham chiếu"></label>
+   <label>Bear fair value (USD)<input id="valuation-bear" type="number" min="0" step="any" placeholder="Kịch bản thận trọng"></label>
+   <label>Base fair value (USD)<input id="valuation-base" type="number" min="0" step="any" placeholder="Kịch bản cơ sở"></label>
+   <label>Bull fair value (USD)<input id="valuation-bull" type="number" min="0" step="any" placeholder="Kịch bản tích cực"></label>
+   <label>Biên an toàn mục tiêu (%)<input id="valuation-mos" type="number" min="0" max="90" step="1" value="25"></label>
+   <label>Ngân sách dự kiến (USD)<input id="valuation-budget" type="number" min="0" step="any" placeholder="Tổng vốn dự kiến"></label>
+   <label>Thời gian tích lũy (tháng)<input id="valuation-months" type="number" min="1" max="120" step="1" value="12"></label>
+   <div class="valuation-actions"><button id="valuation-calc" class="action">CALCULATE</button><button id="valuation-save" class="action">SAVE ASSUMPTIONS</button></div>
+  </div>
+  <div class="valuation-output" id="valuation-results"><div class="chart-empty">Nhập giả định để tính biên an toàn, upside/downside và lịch vốn theo tháng.</div></div>
+ </div>
+ <p class="focus-disclaimer">Crypto luôn ở chế độ OBSERVATION ONLY: không đưa vào phân bổ DCA. Kết quả phụ thuộc giả định người dùng nhập; không phải dự báo chắc chắn hay khuyến nghị đầu tư.</p>
+</section>
 <section class="market-head" id="universe-panel"><div><div class="eyebrow">RESEARCH UNIVERSE</div><h2>Toàn bộ danh mục theo dõi</h2><p>Danh mục gốc 149 tài sản, phân loại theo nhóm chủ đề.</p></div></section>
 <section class="stats"><article><small>STOCKS</small><b id="stocks">—</b><span>Doanh nghiệp niêm yết</span></article><article><small>CRYPTO</small><b id="crypto">—</b><span>Tài sản blockchain</span></article><article><small>INDICATORS</small><b id="indicators">—</b><span>Chỉ báo thị trường</span></article><article><small>MY WATCHLIST</small><b id="watch-count">0</b><span>Lưu trên trình duyệt này</span></article></section>
 <section class="control-panel"><div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Tìm mã, tên, vai trò, ngành…" autocomplete="off"></label><select id="type" aria-label="Loại tài sản"><option value="all">Tất cả loại tài sản</option><option value="stock">Stocks</option><option value="crypto">Crypto</option><option value="indicator">Indicators</option></select><select id="group" aria-label="Nhóm ngành"><option value="all">Tất cả nhóm ngành</option></select></div>
@@ -52,4 +92,4 @@
 <section class="table-wrap"><table><thead><tr><th class="fav-col">★</th><th>ASSET / SYMBOL</th><th>CLASSIFICATION</th><th>RESEARCH ROLE</th><th>DATA STATUS</th><th>CHART</th></tr></thead><tbody id="rows"><tr><td colspan="6">Đang tải danh mục…</td></tr></tbody></table></section>
 <section class="integrity"><div><b>DATA INTEGRITY</b><span class="integrity-pill">SOURCE-AWARE</span></div><p>Crypto: Binance Spot public market data, refresh 60 giây; không đại diện toàn bộ thị trường. Stocks: TradingView widget và chart; độ trễ phụ thuộc sàn/quyền dữ liệu. Volume và buyer pressure là proxy giao dịch trên Binance, không phải dòng vốn ròng toàn thị trường. GCI Score là điểm quan sát kỹ thuật có giải thích, không phải khuyến nghị đầu tư. Lịch sử crypto lấy khi chọn mã. Watchlist lưu trên trình duyệt hiện tại.</p></section>
 <footer>GLOBAL CAPITAL INTELLIGENCE <span>·</span> MARKET DATA ENGINE <span>·</span> <a href="../">Back to Cổng Thành</a></footer><div id="toast" class="toast" role="status" aria-live="polite"></div>
-</div><script src="assets/js/app.js"></script></body></html>
+</div><script src="assets/js/app.js"></script><script src="assets/js/research.js"></script></body></html>
