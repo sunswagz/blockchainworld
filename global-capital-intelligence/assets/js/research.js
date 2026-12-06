@@ -1,0 +1,74 @@
+(()=>{"use strict";
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const VAL_KEY="capital-os-valuation-v1";
+let profiles=null;
+async function getJson(path){const r=await fetch(path,{cache:"no-store",signal:AbortSignal.timeout(15000)});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
+function moneyFact(x){if(!x)return "—";const n=Math.abs(Number(x.value));const v=n>=1e9?(n/1e9).toFixed(2)+"B":n>=1e6?(n/1e6).toFixed(1)+"M":n.toLocaleString("en-US");return (x.value<0?"−":"")+"$"+v}
+function renderFlow(d){
+ const c=d.coverage||{};
+ $("flow-company-count").textContent=(c.companiesRetrieved??d.companies?.length??0)+"/"+(c.targetCompanies??20);
+ $("flow-company-sub").textContent="SEC issuer coverage";
+ $("flow-event-count").textContent=c.filings??d.events?.length??0;
+ $("flow-facts-count").textContent=c.companyFactsAvailable??d.companies?.filter(x=>x.factsStatus==="ok").length??0;
+ $("flow-alert-state").textContent=(d.signals||[]).length?"REVIEW":"EVIDENCE ONLY";
+ $("flow-disclaimer").textContent=d.disclaimer||"";
+ $("flow-lanes").innerHTML=(d.lanes||[]).map(x=>'<article class="flow-lane"><div class="flow-lane-top"><b>'+esc(x.name)+'</b><span class="lane-status">'+esc(x.status)+'</span></div><p>'+esc(x.what)+'</p><small>FREQUENCY · '+esc(x.frequency)+' · LAG · '+esc(x.lag)+'</small><p class="lane-interpretation">'+esc(x.interpretation)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.source)+' ↗</a></article>').join("");
+ $("actor-lens").innerHTML=(d.actorLens||[]).map(x=>'<article class="actor-card"><b>'+esc(x.actor)+'</b><p>'+esc(x.goal)+'</p><small>WHAT TO WATCH</small><p>'+esc(x.watch)+'</p><strong>'+esc(x.question)+'</strong></article>').join("");
+ const val=moneyFact;
+ $("flow-company-rows").innerHTML=(d.companies||[]).map(x=>'<tr><td><b>'+esc(x.name)+'</b><span class="name">'+esc(x.ticker)+'</span></td><td>'+val(x.metrics?.revenue)+'</td><td>'+val(x.metrics?.capex)+'</td><td>'+val(x.metrics?.operatingCashFlow)+'</td><td>'+val(x.metrics?.researchAndDevelopment)+'</td><td>'+esc(x.metrics?.revenue?.periodEnd||x.latestFiled||"—")+'</td></tr>').join("")||'<tr><td colspan="6">Chưa có dữ liệu. SEC collector sẽ chạy sau khi merge hoặc chạy thủ công.</td></tr>';
+ $("flow-event-rows").innerHTML=(d.events||[]).slice(0,50).map(x=>'<tr><td>'+esc(x.filingDate)+'</td><td><b>'+esc(x.name)+'</b><span class="name">'+esc(x.ticker)+'</span></td><td>'+esc(x.form)+'</td><td>'+esc(x.kind)+'</td><td>'+esc(x.reportDate||"—")+'</td><td><a class="chart" target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">OPEN SEC ↗</a></td></tr>').join("")||'<tr><td colspan="6">Chưa có filing mới trong cửa sổ theo dõi.</td></tr>';
+}
+function renderProfile(p){
+ if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
+ const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
+ $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div><div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
+}
+function renderProfiles(d){
+ profiles=d;
+ const options=d.profiles.map(p=>'<option value="'+esc(p.symbol)+'">'+esc(p.name)+' · '+esc(p.ticker)+'</option>').join("");
+ $("profile-select").innerHTML='<option value="">Chọn tài sản…</option>'+options;
+ $("valuation-asset").innerHTML='<option value="">Chọn tài sản…</option>'+options;
+ $("profile-count").textContent=d.profiles.length+" hồ sơ nghiên cứu";
+ $("profile-chips").innerHTML=d.profiles.map(p=>'<button class="profile-chip" data-profile="'+esc(p.symbol)+'">'+esc(p.ticker)+'</button>').join("");
+ if(d.profiles.length){$("profile-select").value=d.profiles[0].symbol;renderProfile(d.profiles[0])}
+}
+function loadValuation(symbol){
+ if(!symbol||!profiles)return;
+ const p=profiles.profiles.find(x=>x.symbol===symbol);if(!p)return;
+ $("valuation-asset").value=symbol;
+ let saved={};try{saved=JSON.parse(localStorage.getItem(VAL_KEY)||"{}")[symbol]||{}}catch{}
+ const defaults={price:"",bear:"",base:"",bull:"",mos:"25",budget:"",months:"12"};
+ for(const [key,value] of Object.entries(defaults))$("valuation-"+key).value=saved[key]??value;
+ calculate();
+}
+function calculate(){
+ const symbol=$("valuation-asset").value,p=profiles?.profiles.find(x=>x.symbol===symbol);
+ if(!p){$("valuation-results").innerHTML='<div class="chart-empty">Chọn tài sản trước khi tính.</div>';return}
+ if(p.type==="crypto"){$("valuation-results").innerHTML='<div class="valuation-state observation">OBSERVATION ONLY</div><h3>'+esc(p.name)+'</h3><p>Crypto chỉ theo dõi hoạt động mạng lưới, token supply, phí và bảo mật. Engine không tạo kế hoạch DCA cho crypto.</p>';return}
+ const n=id=>Number($("valuation-"+id).value);
+ const price=n("price"),bear=n("bear"),base=n("base"),bull=n("bull"),mos=n("mos"),budget=n("budget"),months=n("months");
+ if(!(price>0&&bear>0&&base>0&&bull>0&&months>0)||!(bear<=base&&base<=bull)||mos<0||mos>90){$("valuation-results").innerHTML='<div class="chart-empty">Nhập giá và ba fair value hợp lệ (Bear ≤ Base ≤ Bull), biên an toàn từ 0–90%.</div>';return}
+ const expected=bear*.25+base*.5+bull*.25,upside=(expected/price-1)*100,downside=(bear/price-1)*100,margin=(1-price/base)*100,entry=base*(1-mos/100),monthly=budget>0?budget/months:0;
+ const state=price<=entry?"ACCUMULATION ZONE":price<=base?"WATCH / FAIR VALUE BELOW BASE":"WAIT / ABOVE BASE VALUE";
+ $("valuation-results").innerHTML='<div class="valuation-state '+(price<=entry?"accumulate":price<=base?"watch":"wait")+'">'+state+'</div><div class="valuation-kpis"><article><small>WEIGHTED FAIR VALUE</small><b>$'+expected.toFixed(2)+'</b></article><article><small>UPSIDE / DOWNSIDE</small><b class="'+(upside>=0?"positive":"negative")+'">'+upside.toFixed(2)+'%</b></article><article><small>MARGIN OF SAFETY</small><b>'+margin.toFixed(2)+'%</b></article><article><small>ENTRY THRESHOLD</small><b>$'+entry.toFixed(2)+'</b></article></div><div class="scenario-row"><span>Bear <b>$'+bear.toFixed(2)+'</b><small>'+downside.toFixed(2)+'%</small></span><span>Base <b>$'+base.toFixed(2)+'</b></span><span>Bull <b>$'+bull.toFixed(2)+'</b></span></div><div class="dca-plan"><small>PLANNED CAPITAL SCHEDULE · USER BUDGET</small><b>'+(budget>0?"$"+monthly.toFixed(2)+" / month":"Chưa nhập ngân sách")+'</b><p>'+(budget>0?"$"+budget.toFixed(2)+" chia đều trong "+months+" tháng. Đây là phép chia kế hoạch, không phải lệnh mua.":"Nhập tổng ngân sách và thời gian để tính lịch vốn.")+'</p></div><p class="focus-disclaimer">Kết quả là phép tính trên giả định do người dùng nhập. Base fair value không phải giá mục tiêu đã được xác minh.</p>';
+}
+function save(){
+ const symbol=$("valuation-asset").value;if(!symbol)return;
+ let all={};try{all=JSON.parse(localStorage.getItem(VAL_KEY)||"{}")}catch{}
+ all[symbol]={price:$("valuation-price").value,bear:$("valuation-bear").value,base:$("valuation-base").value,bull:$("valuation-bull").value,mos:$("valuation-mos").value,budget:$("valuation-budget").value,months:$("valuation-months").value};
+ localStorage.setItem(VAL_KEY,JSON.stringify(all));
+ $("valuation-save").textContent="SAVED";
+ setTimeout(()=>$("valuation-save").textContent="SAVE ASSUMPTIONS",1400);
+}
+async function start(){
+ try{const [flow,profile]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json")]);renderFlow(flow);renderProfiles(profile)}
+ catch(e){$("flow-disclaimer").textContent="Không tải được dữ liệu nghiên cứu: "+e.message;$("profile-content").textContent="Không tải được hồ sơ: "+e.message}
+ $("profile-select").addEventListener("change",e=>renderProfile(profiles?.profiles.find(p=>p.symbol===e.target.value)));
+ $("profile-chips").addEventListener("click",e=>{const b=e.target.closest("[data-profile]");if(!b)return;$("profile-select").value=b.dataset.profile;renderProfile(profiles?.profiles.find(p=>p.symbol===b.dataset.profile))});
+ $("valuation-asset").addEventListener("change",e=>loadValuation(e.target.value));
+ $("valuation-calc").addEventListener("click",calculate);
+ $("valuation-save").addEventListener("click",save);
+}
+start();
+})();
