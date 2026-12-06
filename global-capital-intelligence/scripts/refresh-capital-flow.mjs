@@ -10,7 +10,7 @@ const CIKS={
  AAPL:"0000320193",IBM:"0000051143",IONQ:"0001824920",CEG:"0001868275",VST:"0001692819",
  GEV:"0001996810",PLTR:"0001321655",CRWD:"0001535527",PANW:"0001327567",MP:"0001801368"
 };
-const UA="CapitalOS research dashboard (https://github.com/sunswagz/blockchainworld)";
+const UA=String(process.env.SEC_USER_AGENT||"").trim();
 const TIMEOUT=25000,PAUSE=130;
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 async function json(url){
@@ -31,6 +31,14 @@ function latestFact(facts,tags){
 }
 const focus=JSON.parse(await readFile(FOCUS,"utf8"));
 const prior=JSON.parse(await readFile(OUT,"utf8").catch(()=>"{\"events\":[],\"companies\":[],\"lanes\":[]}"));
+if(!UA){
+ prior.status="awaiting_sec_user_agent";
+ prior.lastError="Thiếu GitHub Secret SEC_USER_AGENT. Hãy cấu hình User-Agent có tên ứng dụng và email liên hệ hợp lệ theo SEC fair-access policy.";
+ prior.updatedAt=new Date().toISOString();
+ await writeFile(OUT,JSON.stringify(prior,null,2)+"\\n");
+ console.warn("SEC refresh skipped: SEC_USER_AGENT secret is not configured.");
+ process.exit(0);
+}
 const byTicker=new Map(Object.entries(CIKS));
 const stocks=focus.items.filter(x=>x.kind==="investment"&&x.type==="stock");
 const companies=[],events=[],errors=[];

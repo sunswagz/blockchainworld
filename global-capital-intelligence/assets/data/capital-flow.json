@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
   "generatedAt": "2026-12-06T00:00:00.000Z",
-  "status": "awaiting_first_refresh",
+  "status": "awaiting_sec_user_agent",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
     "NARRATIVE",
@@ -114,5 +114,6 @@
   "events": [],
   "companies": [],
   "signals": [],
-  "disclaimer": "Dữ liệu filing là bằng chứng công bố, không phải dự báo. Không suy ra ý định giao dịch, giao dịch realtime hay dòng tiền ETF từ các chỉ số không đo trực tiếp flow."
+  "disclaimer": "Dữ liệu filing là bằng chứng công bố, không phải dự báo. Không suy ra ý định giao dịch, giao dịch realtime hay dòng tiền ETF từ các chỉ số không đo trực tiếp flow.",
+  "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings."
 }

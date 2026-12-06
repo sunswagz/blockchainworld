@@ -11,8 +11,8 @@ function renderFlow(d){
  $("flow-company-sub").textContent="SEC issuer coverage";
  $("flow-event-count").textContent=c.filings??d.events?.length??0;
  $("flow-facts-count").textContent=c.companyFactsAvailable??d.companies?.filter(x=>x.factsStatus==="ok").length??0;
- $("flow-alert-state").textContent=(d.signals||[]).length?"REVIEW":"EVIDENCE ONLY";
- $("flow-disclaimer").textContent=d.disclaimer||"";
+ $("flow-alert-state").textContent=d.status==="awaiting_sec_user_agent"?"SEC USER-AGENT REQUIRED":(d.signals||[]).length?"REVIEW":"EVIDENCE ONLY";
+ $("flow-disclaimer").textContent=(d.lastError||d.refreshRequirement||"")+" "+(d.disclaimer||"");
  $("flow-lanes").innerHTML=(d.lanes||[]).map(x=>'<article class="flow-lane"><div class="flow-lane-top"><b>'+esc(x.name)+'</b><span class="lane-status">'+esc(x.status)+'</span></div><p>'+esc(x.what)+'</p><small>FREQUENCY · '+esc(x.frequency)+' · LAG · '+esc(x.lag)+'</small><p class="lane-interpretation">'+esc(x.interpretation)+'</p><a href="'+esc(x.url)+'" target="_blank" rel="noopener noreferrer">'+esc(x.source)+' ↗</a></article>').join("");
  $("actor-lens").innerHTML=(d.actorLens||[]).map(x=>'<article class="actor-card"><b>'+esc(x.actor)+'</b><p>'+esc(x.goal)+'</p><small>WHAT TO WATCH</small><p>'+esc(x.watch)+'</p><strong>'+esc(x.question)+'</strong></article>').join("");
  const val=moneyFact;

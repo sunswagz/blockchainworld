@@ -40,7 +40,7 @@ assert.ok(profiles.profiles.filter(p=>p.type==="crypto").every(p=>p.allocationEl
 assert.ok(flow.lanes.some(x=>x.id==="institutional-13f"));
 assert.ok(flow.lanes.some(x=>x.id==="etf-flows"));
 assert.ok(flow.lanes.some(x=>x.id==="macro-liquidity"));
-assert.ok(refresh.includes("companyfacts")&&refresh.includes("submissions")&&refresh.includes("Form 4"));
+assert.ok(refresh.includes("companyfacts")&&refresh.includes("submissions")&&refresh.includes("insider_filing")&&refresh.includes("SEC_USER_AGENT"));
 for(const id of ["capital-flow","asset-profiles","valuation-engine","flow-lanes","profile-select","valuation-results"])assert.ok(html.includes('id="'+id+'"'),"missing research UI "+id);
 for(const marker of ["renderFlow","renderProfiles","calculate","save","ACCUMULATION ZONE","OBSERVATION ONLY"])assert.ok(research.includes(marker),"missing research engine "+marker);
 assert.ok(sw.includes("gci-shell-v10"));

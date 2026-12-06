@@ -17,6 +17,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   refresh:
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
     if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(capital-flow):')
     runs-on: ubuntu-latest
     timeout-minutes: 15
