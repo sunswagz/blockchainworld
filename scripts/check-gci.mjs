@@ -51,3 +51,8 @@ const etf=JSON.parse(await readFile(new URL("global-capital-intelligence/assets/
 assert.equal(etf.schemaVersion,1);
 assert.ok(Array.isArray(etf.funds));
 assert.ok(etf.provider);
+
+const holdings=JSON.parse(await readFile(new URL("global-capital-intelligence/assets/data/13f-holdings.json",root),"utf8"));
+assert.equal(holdings.schemaVersion,1);
+assert.ok(Array.isArray(holdings.positions));
+assert.ok(Array.isArray(holdings.tickers));

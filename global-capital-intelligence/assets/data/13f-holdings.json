@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "provider": "SEC Form 13F Data Sets",
+  "sourceUrl": "https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets",
+  "status": "awaiting_sec_user_agent",
+  "updatedAt": null,
+  "currentPeriod": null,
+  "priorPeriod": null,
+  "latestFilingDate": null,
+  "managerCount": 0,
+  "coverage": {
+    "stockTickersTarget": 20,
+    "stockTickersCovered": 0,
+    "reportCount": 0
+  },
+  "tickers": [],
+  "positions": [],
+  "disclaimer": "Chưa có snapshot 13F. Cần cấu hình SEC_USER_AGENT trong GitHub Actions. 13F là dữ liệu trễ và không đại diện đầy đủ vị thế hoặc giao dịch của quỹ."
+}

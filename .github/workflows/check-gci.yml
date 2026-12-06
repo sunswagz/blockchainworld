@@ -31,7 +31,12 @@ jobs:
       - name: Validate Global Credit OS snapshot JSON
         run: node -e "JSON.parse(require('fs').readFileSync('global-capital-intelligence/credit-cycle/data/latest.json','utf8'))"
       - name: Validate Capital Flow collector syntax
-        run: node --check global-capital-intelligence/scripts/refresh-capital-flow.mjs
+        run: |
+          node --check global-capital-intelligence/scripts/refresh-capital-flow.mjs
+          node --check global-capital-intelligence/scripts/refresh-etf-flows.mjs
+          node --check global-capital-intelligence/scripts/refresh-13f.mjs
+      - name: Validate 13F parser syntax
+        run: python3 -m py_compile global-capital-intelligence/scripts/parse-13f.py
       - name: Validate research UI syntax
         run: node --check global-capital-intelligence/assets/js/research.js
       - name: Validate registry and engine checks syntax

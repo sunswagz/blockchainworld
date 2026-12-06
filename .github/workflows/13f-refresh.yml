@@ -1,0 +1,42 @@
+name: SEC 13F Institutional Holdings — quarterly refresh
+on:
+  schedule:
+    - cron: "15 12 20 2,5,8,11 *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "global-capital-intelligence/scripts/refresh-13f.mjs"
+      - "global-capital-intelligence/scripts/parse-13f.py"
+      - "global-capital-intelligence/assets/data/13f-holdings.json"
+      - ".github/workflows/13f-refresh.yml"
+permissions:
+  contents: write
+concurrency:
+  group: sec-13f-refresh
+  cancel-in-progress: false
+jobs:
+  refresh:
+    env:
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(13f):')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Download latest two official SEC quarterly datasets and compare holdings
+        run: node global-capital-intelligence/scripts/refresh-13f.mjs
+      - name: Commit 13F position changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add global-capital-intelligence/assets/data/13f-holdings.json
+          if git diff --cached --quiet; then
+            echo "No 13F snapshot changes."
+          else
+            git commit -m "data(13f): refresh institutional holdings"
+            git push
+          fi
