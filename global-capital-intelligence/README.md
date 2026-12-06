@@ -76,3 +76,13 @@ node scripts/build-dist.mjs
 - Coverage is partial: daily-flow funds only; funds with monthly-only reporting or no daily share-count feed are not included in the daily total.
 - Refresh is independent of SEC_USER_AGENT and runs via a separate GitHub Actions workflow. Snapshots carry provider, as-of date, coverage and attribution.
 - Source/method: https://etfiq.com/data/ and https://etfiq.com/methodology/flows
+
+
+## Institutional holdings — SEC Form 13F
+- A quarterly collector reads the SEC's official flattened Form 13F datasets (SUBMISSION, COVERPAGE, INFOTABLE) and compares the latest two available report periods for the fixed 20-stock universe.
+- Position changes are computed from reported share counts, while reported market value is displayed separately because market-price movement changes value without a change in shares.
+- The parser handles restatement amendments as replacements and new-holdings amendments as additions; notice-only filings are not treated as full holdings.
+- Issuer-name aliases are curated for the 20 stock tickers. Ambiguous or unmatched names are not silently guessed. The CUSIP and original filing URL remain available for audit.
+- 13F is a delayed snapshot, generally due within 45 days after quarter end; it excludes short positions and does not reveal the manager's full hedges or exact trade dates. Review the original SEC filing before interpreting a position.
+- SEC User-Agent secret is required to download the official datasets from GitHub Actions. Workflow supports manual dispatch and quarterly refresh.
+- Source: https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets and https://www.sec.gov/files/form_13f_readme.pdf
