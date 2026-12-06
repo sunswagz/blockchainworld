@@ -41,6 +41,11 @@ jobs:
         run: python3 -m py_compile global-capital-intelligence/scripts/parse-13f.py
       - name: Validate research UI syntax
         run: node --check global-capital-intelligence/assets/js/research.js
+      - name: Dry-run strategic alert evaluator and Telegram guard
+        run: |
+          node global-capital-intelligence/scripts/build-capital-alerts.mjs
+          node global-capital-intelligence/scripts/send-telegram-alerts.mjs
+          node -e "JSON.parse(require('fs').readFileSync('global-capital-intelligence/assets/data/capital-alerts.json','utf8'))"
       - name: Validate registry and engine checks syntax
         run: node --check scripts/check-gci.mjs
       - name: Verify Pages packaging
