@@ -38,5 +38,6 @@ jobs:
             echo "No 13F snapshot changes."
           else
             git commit -m "data(13f): refresh institutional holdings"
+            git pull --rebase origin main
             git push
           fi
