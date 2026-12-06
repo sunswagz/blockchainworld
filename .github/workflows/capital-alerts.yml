@@ -1,0 +1,46 @@
+name: Capital OS Strategic Alerts — evaluate and Telegram
+on:
+  schedule:
+    - cron: "10 13 * * 1-5"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "global-capital-intelligence/assets/data/capital-flow.json"
+      - "global-capital-intelligence/assets/data/13f-holdings.json"
+      - "global-capital-intelligence/assets/data/etf-flows.json"
+      - "global-capital-intelligence/scripts/build-capital-alerts.mjs"
+      - "global-capital-intelligence/scripts/send-telegram-alerts.mjs"
+      - ".github/workflows/capital-alerts.yml"
+permissions:
+  contents: write
+concurrency:
+  group: capital-os-alerts
+  cancel-in-progress: false
+jobs:
+  evaluate:
+    if: github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'data(alerts):')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: "20"
+      - name: Evaluate multi-source evidence
+        run: node global-capital-intelligence/scripts/build-capital-alerts.mjs
+      - name: Send deduplicated Telegram alerts when configured
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node global-capital-intelligence/scripts/send-telegram-alerts.mjs
+      - name: Commit alert ledger and deduplication state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add global-capital-intelligence/assets/data/capital-alerts.json global-capital-intelligence/assets/data/telegram-state.json
+          if git diff --cached --quiet; then
+            echo "No alert ledger changes."
+          else
+            git commit -m "data(alerts): evaluate strategic evidence"
+            git push
+          fi
