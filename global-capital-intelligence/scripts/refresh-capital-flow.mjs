@@ -39,6 +39,12 @@ if(!UA){
  console.warn("SEC refresh skipped: SEC_USER_AGENT secret is not configured.");
  process.exit(0);
 }
+if(!UA){
+ const blocked={...prior,status:"blocked_missing_sec_user_agent",lastAttemptAt:new Date().toISOString(),provider:"SEC EDGAR submissions + Company Facts XBRL",refreshError:"Thiếu GitHub Actions secret SEC_USER_AGENT (tên ứng dụng + email liên hệ). Snapshot cũ được giữ nguyên; không có dữ liệu mới được giả lập.",coverage:{...(prior.coverage||{}),targetCompanies:focus.items.filter(x=>x.kind==="investment"&&x.type==="stock").length,companiesRetrieved:prior.companies?.length||0,filings:prior.events?.length||0,errors:[{error:"SEC_USER_AGENT secret is not configured"}],companyFactsAvailable:prior.companies?.filter(x=>x.factsStatus==="ok").length||0}};
+ await writeFile(OUT,JSON.stringify(blocked,null,2)+"\\n");
+ console.log("SEC refresh paused: configure repository Actions secret SEC_USER_AGENT to enable requests. Existing snapshot preserved.");
+ process.exit(0);
+}
 const byTicker=new Map(Object.entries(CIKS));
 const stocks=focus.items.filter(x=>x.kind==="investment"&&x.type==="stock");
 const companies=[],events=[],errors=[];
