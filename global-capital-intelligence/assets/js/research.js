@@ -33,6 +33,26 @@ function renderEtfFlows(d){
  $("etf-flow-disclaimer").textContent=(d.status==="ok"?"Nguồn ETFIQ · as of "+d.asOf+". ":"")+ (d.disclaimer||"ETF flows đo net creations/redemptions của quỹ; không xác định danh tính người mua cuối cùng và không đại diện toàn bộ thị trường.");
 }
 
+
+function money13f(v){const n=Number(v)||0,a=Math.abs(n);return (n<0?"−":"+")+"$"+(a>=1e9?(a/1e9).toFixed(2)+"B":a>=1e6?(a/1e6).toFixed(1)+"M":a>=1e3?(a/1e3).toFixed(0)+"K":a.toFixed(0))}
+function render13F(d){
+ const positions=d.positions||[];
+ $("13f-current-period").textContent=d.currentPeriod||"—";
+ $("13f-prior-period").textContent=d.priorPeriod||"—";
+ $("13f-filing-date").textContent="Latest filing "+(d.latestFilingDate||"—");
+ $("13f-manager-count").textContent=d.managerCount??"—";
+ $("13f-position-count").textContent=positions.length+" matched manager positions";
+ $("13f-status").textContent=d.status==="ok"?"DATA LOADED":d.status==="awaiting_sec_user_agent"?"NEEDS SEC SECRET":"NOT READY";
+ $("13f-coverage").textContent=(d.coverage?.stockTickersCovered??0)+"/20 stocks · "+(d.coverage?.reportCount??0)+" reports";
+ const sel=$("13f-asset-select"),old=sel.value;
+ sel.innerHTML='<option value="">Tất cả cổ phiếu trong Focus Universe</option>'+(d.tickers||[]).map(t=>'<option value="'+esc(t.ticker)+'">'+esc(t.ticker)+' · '+esc(t.name)+'</option>').join("");
+ if(old)sel.value=old;
+ const draw=()=>{const ticker=sel.value,rows=positions.filter(x=>!ticker||x.ticker===ticker).slice().sort((a,b)=>Math.abs(Number(b.deltaShares)||0)-Math.abs(Number(a.deltaShares)||0)).slice(0,100);
+ $("13f-rows").innerHTML=rows.map(x=>'<tr><td><b>'+esc(x.managerName)+'</b><span class="name">CIK '+esc(x.managerCik)+'</span><a class="chart" href="'+esc(x.filingUrl)+'" target="_blank" rel="noopener noreferrer">SEC filing ↗</a></td><td><b>'+esc(x.ticker)+'</b><span class="name">'+esc(x.companyName)+'</span></td><td class="'+(x.deltaShares>0?"positive":x.deltaShares<0?"negative":"")+'">'+(x.deltaShares>0?"+":"")+Number(x.deltaShares||0).toLocaleString("en-US")+'</td><td>'+Number(x.currentShares||0).toLocaleString("en-US")+'</td><td>'+money13f(x.currentValueUsd)+'</td><td>'+esc(x.changeLabel)+'</td></tr>').join("")||'<tr><td colspan="6">Không có vị thế phù hợp trong kỳ đã công bố.</td></tr>'};
+ sel.onchange=draw;draw();
+ $("13f-disclaimer").textContent=d.disclaimer||"13F là ảnh chụp vị thế có độ trễ; không cho biết đầy đủ short, hedges hoặc thời điểm giao dịch.";
+}
+
 function renderProfile(p){
  if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
  const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
@@ -76,7 +96,7 @@ function save(){
  setTimeout(()=>$("valuation-save").textContent="SAVE ASSUMPTIONS",1400);
 }
 async function start(){
- try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf)}
+ try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."})),getJson("assets/data/13f-holdings.json").catch(()=>({status:"unavailable",positions:[],tickers:[],disclaimer:"13F snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf);render13F(holdings)}
  catch(e){$("flow-disclaimer").textContent="Không tải được dữ liệu nghiên cứu: "+e.message;$("profile-content").textContent="Không tải được hồ sơ: "+e.message}
  $("profile-select").addEventListener("change",e=>renderProfile(profiles?.profiles.find(p=>p.symbol===e.target.value)));
  $("profile-chips").addEventListener("click",e=>{const b=e.target.closest("[data-profile]");if(!b)return;$("profile-select").value=b.dataset.profile;renderProfile(profiles?.profiles.find(p=>p.symbol===b.dataset.profile))});
