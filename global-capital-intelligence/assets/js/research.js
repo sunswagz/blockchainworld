@@ -34,6 +34,18 @@ function renderEtfFlows(d){
 }
 
 
+
+function renderCapitalAlerts(d){
+ const signals=d.signals||[],watch=d.watchItems||[];
+ $("capital-alert-count").textContent=signals.length;
+ $("capital-watch-count").textContent=watch.length;
+ $("capital-telegram-state").textContent=d.telegramStatus||"NOT CONFIGURED";
+ $("capital-alert-date").textContent=(d.generatedAt||"—").slice(0,10);
+ const rows=[...signals.map(x=>({...x,level:"CONFIRMED"})),...watch.map(x=>({...x,level:"WATCH"}))].slice(0,40);
+ $("capital-alert-rows").innerHTML=rows.map(x=>'<tr><td><b>'+esc(x.level)+'</b></td><td><b>'+esc(x.ticker||x.theme||"Market")+'</b><span class="name">'+esc(x.name||"")+'</span></td><td>'+esc(x.headline||x.reason||"")+'</td><td>'+esc(x.confirmation||x.source||"")+'</td><td>'+esc(x.asOf||d.generatedAt||"—")+'</td></tr>').join("")||'<tr><td colspan="5">Không có tín hiệu nào vượt ngưỡng. Hệ thống không gửi cảnh báo chỉ để lấp chỗ trống.</td></tr>';
+ $("capital-alert-disclaimer").textContent=d.disclaimer||"Tín hiệu chỉ là cảnh báo nghiên cứu, không phải lệnh giao dịch.";
+}
+
 function money13f(v){const n=Number(v)||0,a=Math.abs(n);return (n<0?"−":"+")+"$"+(a>=1e9?(a/1e9).toFixed(2)+"B":a>=1e6?(a/1e6).toFixed(1)+"M":a>=1e3?(a/1e3).toFixed(0)+"K":a.toFixed(0))}
 function render13F(d){
  const positions=d.positions||[];
@@ -96,7 +108,7 @@ function save(){
  setTimeout(()=>$("valuation-save").textContent="SAVE ASSUMPTIONS",1400);
 }
 async function start(){
- try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."})),getJson("assets/data/13f-holdings.json").catch(()=>({status:"unavailable",positions:[],tickers:[],disclaimer:"13F snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf);render13F(holdings)}
+ try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."})),getJson("assets/data/13f-holdings.json").catch(()=>({status:"unavailable",positions:[],tickers:[],disclaimer:"13F snapshot unavailable."})),getJson("assets/data/capital-alerts.json").catch(()=>({status:"unavailable",signals:[],watchItems:[],disclaimer:"Alert snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf);render13F(holdings);renderCapitalAlerts(alerts)}
  catch(e){$("flow-disclaimer").textContent="Không tải được dữ liệu nghiên cứu: "+e.message;$("profile-content").textContent="Không tải được hồ sơ: "+e.message}
  $("profile-select").addEventListener("change",e=>renderProfile(profiles?.profiles.find(p=>p.symbol===e.target.value)));
  $("profile-chips").addEventListener("click",e=>{const b=e.target.closest("[data-profile]");if(!b)return;$("profile-select").value=b.dataset.profile;renderProfile(profiles?.profiles.find(p=>p.symbol===b.dataset.profile))});
