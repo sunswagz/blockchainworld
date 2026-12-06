@@ -2,10 +2,11 @@
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VAL_KEY="capital-os-valuation-v1";
-let profiles=null;
+let profiles=null,flowData=null;
 async function getJson(path){const r=await fetch(path,{cache:"no-store",signal:AbortSignal.timeout(15000)});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
 function moneyFact(x){if(!x)return "—";const n=Math.abs(Number(x.value));const v=n>=1e9?(n/1e9).toFixed(2)+"B":n>=1e6?(n/1e6).toFixed(1)+"M":n.toLocaleString("en-US");return (x.value<0?"−":"")+"$"+v}
 function renderFlow(d){
+ flowData=d;
  const c=d.coverage||{};
  $("flow-company-count").textContent=(c.companiesRetrieved??d.companies?.length??0)+"/"+(c.targetCompanies??20);
  $("flow-company-sub").textContent="SEC issuer coverage";
@@ -34,6 +35,18 @@ function renderEtfFlows(d){
 }
 
 
+
+function renderCapitalAlerts(d){
+ const signals=d.signals||[],watch=d.watchItems||[];
+ $("capital-alert-count").textContent=signals.length;
+ $("capital-watch-count").textContent=watch.length;
+ $("capital-telegram-state").textContent=d.telegramStatus||"NOT CONFIGURED";
+ $("capital-alert-date").textContent=(d.generatedAt||"—").slice(0,10);
+ const rows=[...signals.map(x=>({...x,level:"MULTI-SOURCE"})),...watch.map(x=>({...x,level:"WATCH"}))].slice(0,40);
+ $("capital-alert-rows").innerHTML=rows.map(x=>'<tr><td><b>'+esc(x.level)+'</b></td><td><b>'+esc(x.ticker||x.theme||"Market")+'</b><span class="name">'+esc(x.name||"")+'</span></td><td>'+esc(x.headline||x.reason||"")+'</td><td>'+esc(x.confirmation||x.source||"")+'</td><td>'+esc(x.asOf||d.generatedAt||"—")+'</td></tr>').join("")||'<tr><td colspan="5">Không có tín hiệu nào vượt ngưỡng. Hệ thống không gửi cảnh báo chỉ để lấp chỗ trống.</td></tr>';
+ $("capital-alert-disclaimer").textContent=d.disclaimer||"Tín hiệu chỉ là cảnh báo nghiên cứu, không phải lệnh giao dịch.";
+}
+
 function money13f(v){const n=Number(v)||0,a=Math.abs(n);return (n<0?"−":"+")+"$"+(a>=1e9?(a/1e9).toFixed(2)+"B":a>=1e6?(a/1e6).toFixed(1)+"M":a>=1e3?(a/1e3).toFixed(0)+"K":a.toFixed(0))}
 function render13F(d){
  const positions=d.positions||[];
@@ -56,7 +69,13 @@ function render13F(d){
 function renderProfile(p){
  if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
  const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
- $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div><div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
+ const f=flowData?.companies?.find(x=>x.ticker===p.ticker);
+ const facts=f?.factsStatus==="ok"?[
+  ["Revenue",f.metrics?.revenue],["CAPEX",f.metrics?.capex],["Operating cash flow",f.metrics?.operatingCashFlow],
+  ["R&D",f.metrics?.researchAndDevelopment],["Cash",f.metrics?.cash],["Long-term debt",f.metrics?.longTermDebt]
+ ].map(([label,x])=>'<article><small>'+esc(label)+'</small><b>'+moneyFact(x)+'</b><span>'+esc(x?.periodEnd||"Not reported")+' · '+esc(x?.form||"")+'</span></article>').join(""):'<p>Chưa có SEC Company Facts hợp lệ cho mã này. Dữ liệu sẽ xuất hiện sau khi SEC access được cấu hình và công ty có công bố tag tương ứng.</p>';
+ const factPanel='<div class="profile-method"><small>VERIFIED FUNDAMENTALS · SEC COMPANY FACTS</small><div class="profile-fund-grid">'+facts+'</div></div>';
+ $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div>'+factPanel+'<div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
 }
 function renderProfiles(d){
  profiles=d;
@@ -85,7 +104,9 @@ function calculate(){
  if(!(price>0&&bear>0&&base>0&&bull>0&&months>0)||!(bear<=base&&base<=bull)||mos<0||mos>90){$("valuation-results").innerHTML='<div class="chart-empty">Nhập giá và ba fair value hợp lệ (Bear ≤ Base ≤ Bull), biên an toàn từ 0–90%.</div>';return}
  const expected=bear*.25+base*.5+bull*.25,upside=(expected/price-1)*100,downside=(bear/price-1)*100,margin=(1-price/base)*100,entry=base*(1-mos/100),monthly=budget>0?budget/months:0;
  const state=price<=entry?"ACCUMULATION ZONE":price<=base?"WATCH / FAIR VALUE BELOW BASE":"WAIT / ABOVE BASE VALUE";
- $("valuation-results").innerHTML='<div class="valuation-state '+(price<=entry?"accumulate":price<=base?"watch":"wait")+'">'+state+'</div><div class="valuation-kpis"><article><small>WEIGHTED FAIR VALUE</small><b>$'+expected.toFixed(2)+'</b></article><article><small>UPSIDE / DOWNSIDE</small><b class="'+(upside>=0?"positive":"negative")+'">'+upside.toFixed(2)+'%</b></article><article><small>MARGIN OF SAFETY</small><b>'+margin.toFixed(2)+'%</b></article><article><small>ENTRY THRESHOLD</small><b>$'+entry.toFixed(2)+'</b></article></div><div class="scenario-row"><span>Bear <b>$'+bear.toFixed(2)+'</b><small>'+downside.toFixed(2)+'%</small></span><span>Base <b>$'+base.toFixed(2)+'</b></span><span>Bull <b>$'+bull.toFixed(2)+'</b></span></div><div class="dca-plan"><small>PLANNED CAPITAL SCHEDULE · USER BUDGET</small><b>'+(budget>0?"$"+monthly.toFixed(2)+" / month":"Chưa nhập ngân sách")+'</b><p>'+(budget>0?"$"+budget.toFixed(2)+" chia đều trong "+months+" tháng. Đây là phép chia kế hoạch, không phải lệnh mua.":"Nhập tổng ngân sách và thời gian để tính lịch vốn.")+'</p></div><p class="focus-disclaimer">Kết quả là phép tính trên giả định do người dùng nhập. Base fair value không phải giá mục tiêu đã được xác minh.</p>';
+ const releaseRatio=price<=entry?1:price<=base?.5:0,release=monthly*releaseRatio,reserve=monthly-release,totalRelease=release*months,totalReserve=reserve*months;
+ const dcaNote=budget>0?"Mỗi tháng: giải ngân "+(releaseRatio*100).toFixed(0)+"% ngân sách tháng ("+release.toFixed(2)+" USD), giữ dự phòng "+reserve.toFixed(2)+" USD. Nếu giá đổi vùng, tính lại trước kỳ tiếp theo.":"Nhập tổng ngân sách và thời gian để lập lịch vốn.";
+ $("valuation-results").innerHTML='<div class="valuation-state '+(price<=entry?"accumulate":price<=base?"watch":"wait")+'">'+state+'</div><div class="valuation-kpis"><article><small>WEIGHTED FAIR VALUE</small><b>$'+expected.toFixed(2)+'</b></article><article><small>UPSIDE / DOWNSIDE</small><b class="'+(upside>=0?"positive":"negative")+'">'+upside.toFixed(2)+'%</b></article><article><small>MARGIN OF SAFETY</small><b>'+margin.toFixed(2)+'%</b></article><article><small>ENTRY THRESHOLD</small><b>$'+entry.toFixed(2)+'</b></article></div><div class="scenario-row"><span>Bear <b>$'+bear.toFixed(2)+'</b><small>'+downside.toFixed(2)+'%</small></span><span>Base <b>$'+base.toFixed(2)+'</b></span><span>Bull <b>$'+bull.toFixed(2)+'</b></span></div><div class="dca-plan"><small>VALUATION-GATED DCA · '+months+' MONTHS</small><b>'+(budget>0?"$"+release.toFixed(2)+" / month released":"Chưa nhập ngân sách")+'</b><p>'+(budget>0?"Ngân sách tháng: $"+monthly.toFixed(2)+". Giải ngân dự kiến: $"+totalRelease.toFixed(2)+". Dự phòng: $"+totalReserve.toFixed(2)+". "+dcaNote:"Nhập ngân sách và thời gian để tính lịch vốn.")+'</p><p>Quy tắc: dưới ngưỡng Entry giải ngân 100%; từ Entry đến Base giải ngân 50%; trên Base giữ tiền chờ. Đây là quy tắc mô phỏng có thể thay đổi, không phải lệnh mua.</p></div><p class="focus-disclaimer">Kết quả là phép tính trên giả định do người dùng nhập. Giá hiện tại và fair value chưa tự động xác minh; Base fair value không phải giá mục tiêu đã được xác minh.</p>';
 }
 function save(){
  const symbol=$("valuation-asset").value;if(!symbol)return;
@@ -96,7 +117,7 @@ function save(){
  setTimeout(()=>$("valuation-save").textContent="SAVE ASSUMPTIONS",1400);
 }
 async function start(){
- try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."})),getJson("assets/data/13f-holdings.json").catch(()=>({status:"unavailable",positions:[],tickers:[],disclaimer:"13F snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf);render13F(holdings)}
+ try{const [flow,profile,etf,holdings,alerts]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."})),getJson("assets/data/13f-holdings.json").catch(()=>({status:"unavailable",positions:[],tickers:[],disclaimer:"13F snapshot unavailable."})),getJson("assets/data/capital-alerts.json").catch(()=>({status:"unavailable",signals:[],watchItems:[],disclaimer:"Alert snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf);render13F(holdings);renderCapitalAlerts(alerts)}
  catch(e){$("flow-disclaimer").textContent="Không tải được dữ liệu nghiên cứu: "+e.message;$("profile-content").textContent="Không tải được hồ sơ: "+e.message}
  $("profile-select").addEventListener("change",e=>renderProfile(profiles?.profiles.find(p=>p.symbol===e.target.value)));
  $("profile-chips").addEventListener("click",e=>{const b=e.target.closest("[data-profile]");if(!b)return;$("profile-select").value=b.dataset.profile;renderProfile(profiles?.profiles.find(p=>p.symbol===b.dataset.profile))});

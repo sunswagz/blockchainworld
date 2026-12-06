@@ -56,3 +56,8 @@ const holdings=JSON.parse(await readFile(new URL("global-capital-intelligence/as
 assert.equal(holdings.schemaVersion,1);
 assert.ok(Array.isArray(holdings.positions));
 assert.ok(Array.isArray(holdings.tickers));
+
+const alerts=JSON.parse(await readFile(new URL("global-capital-intelligence/assets/data/capital-alerts.json",root),"utf8"));
+assert.equal(alerts.schemaVersion,1);
+assert.ok(Array.isArray(alerts.signals));
+assert.ok(Array.isArray(alerts.watchItems));
