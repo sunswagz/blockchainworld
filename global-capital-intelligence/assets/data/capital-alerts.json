@@ -2,34 +2,21 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-06T13:07:43.678Z",
+  "generatedAt": "2026-12-06T13:08:32.309Z",
   "telegramStatus": "configured_not_tested",
   "signals": [],
   "watchItems": [
     {
       "ticker": "AMAT",
       "name": "Applied Materials",
-      "headline": "35 of 50 comparable managers reduced reported shares; 1 unchanged",
+      "headline": "38 of 53 comparable managers reduced reported shares; 1 unchanged",
       "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net creations, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
-      "managerCount": 35,
-      "comparableManagers": 50,
-      "consensusPct": 70,
-      "splitAdjusted": false
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
-      "headline": "69 of 115 comparable managers increased reported shares; 3 unchanged",
-      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
-      "asOf": "2026-06-30",
-      "priorPeriod": "2026-03-31",
-      "source": "SEC Form 13F",
-      "managerCount": 69,
-      "comparableManagers": 115,
-      "consensusPct": 60,
+      "managerCount": 38,
+      "comparableManagers": 53,
+      "consensusPct": 71.7,
       "splitAdjusted": false
     },
     {
@@ -43,19 +30,6 @@
       "managerCount": 6,
       "comparableManagers": 8,
       "consensusPct": 75,
-      "splitAdjusted": false
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "headline": "308 of 309 comparable managers increased reported shares",
-      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net creations, not company-specific confirmation. No intent inferred.",
-      "asOf": "2026-06-30",
-      "priorPeriod": "2026-03-31",
-      "source": "SEC Form 13F",
-      "managerCount": 308,
-      "comparableManagers": 309,
-      "consensusPct": 99.7,
       "splitAdjusted": false
     },
     {
@@ -74,14 +48,14 @@
     {
       "ticker": "VST",
       "name": "Vistra",
-      "headline": "74 of 114 comparable managers increased reported shares",
+      "headline": "74 of 116 comparable managers increased reported shares",
       "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
       "managerCount": 74,
-      "comparableManagers": 114,
-      "consensusPct": 64.9,
+      "comparableManagers": 116,
+      "consensusPct": 63.8,
       "splitAdjusted": false
     },
     {
