@@ -58,3 +58,10 @@ node scripts/build-dist.mjs
 - Form 4 cần parse transaction code/footnotes trước khi gắn nhãn giao dịch. 13F dataset được công bố hàng quý và có độ trễ; chưa thể suy ra thời điểm giao dịch/hedges.
 - ETF net flow chưa được tích hợp do chưa chọn provider có dữ liệu creations/redemptions đáng tin cậy và quyền sử dụng phù hợp.
 - Không phát cảnh báo chiến lược chỉ từ một filing hoặc một chỉ báo đơn lẻ.
+
+
+## SEC collector access gate
+- SEC API requests from the GitHub Actions runner returned HTTP 403 for the submissions endpoint across the tracked issuers. Pinning CIKs fixed issuer mapping but did not bypass SEC access restrictions.
+- To avoid publishing fabricated data or repeatedly failing a scheduled job, the automatic weekday schedule is paused. The workflow remains manually runnable.
+- Before manual refresh, configure the repository Actions secret `SEC_USER_AGENT` with an identifying application name and a monitored contact email, consistent with SEC fair-access guidance. The collector will preserve the previous snapshot and mark the refresh blocked if this secret is absent.
+- A successful syntax/Pages build does not mean the SEC data feed has refreshed. The dashboard must show the last successful data timestamp and refresh status.
