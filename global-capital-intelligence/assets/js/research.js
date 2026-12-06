@@ -19,6 +19,20 @@ function renderFlow(d){
  $("flow-company-rows").innerHTML=(d.companies||[]).map(x=>'<tr><td><b>'+esc(x.name)+'</b><span class="name">'+esc(x.ticker)+'</span></td><td>'+val(x.metrics?.revenue)+'</td><td>'+val(x.metrics?.capex)+'</td><td>'+val(x.metrics?.operatingCashFlow)+'</td><td>'+val(x.metrics?.researchAndDevelopment)+'</td><td>'+esc(x.metrics?.revenue?.periodEnd||x.latestFiled||"—")+'</td></tr>').join("")||'<tr><td colspan="6">Chưa có dữ liệu. SEC collector sẽ chạy sau khi merge hoặc chạy thủ công.</td></tr>';
  $("flow-event-rows").innerHTML=(d.events||[]).slice(0,50).map(x=>'<tr><td>'+esc(x.filingDate)+'</td><td><b>'+esc(x.name)+'</b><span class="name">'+esc(x.ticker)+'</span></td><td>'+esc(x.form)+'</td><td>'+esc(x.kind)+'</td><td>'+esc(x.reportDate||"—")+'</td><td><a class="chart" target="_blank" rel="noopener noreferrer" href="'+esc(x.url)+'">OPEN SEC ↗</a></td></tr>').join("")||'<tr><td colspan="6">Chưa có filing mới trong cửa sổ theo dõi.</td></tr>';
 }
+
+function moneyUsd(v){const n=Number(v)||0;const a=Math.abs(n);return (n<0?"−":"+")+"$"+(a>=1e9?(a/1e9).toFixed(2)+"B":a>=1e6?(a/1e6).toFixed(1)+"M":a>=1e3?(a/1e3).toFixed(0)+"K":a.toFixed(0))}
+function renderEtfFlows(d){
+ const rows=d.funds||[],t=d.total||{};
+ $("etf-flow-date").textContent=d.asOf||"—";
+ $("etf-flow-source").textContent=d.provider||"ETFIQ";
+ $("etf-flow-count").textContent=rows.length;
+ $("etf-flow-total").textContent=moneyUsd(rows.reduce((a,x)=>a+(Number(x.flowUsd)||0),0));
+ $("etf-flow-coverage").textContent=(t.funds??"—").toLocaleString?.("en-US")??"—";
+ $("etf-flow-coverage-note").textContent=(t.fundsIn??0)+" inflows · "+(t.fundsOut??0)+" outflows · "+(t.heldFunds??0)+" held";
+ $("etf-flow-rows").innerHTML=rows.map(x=>'<tr><td>'+esc(x.themeLabel)+'</td><td><b>'+esc(x.ticker)+'</b><span class="name">'+esc(x.name)+'</span></td><td class="'+(x.flowUsd>=0?"positive":"negative")+'">'+moneyUsd(x.flowUsd)+'</td><td>'+((Number(x.flowPctOfStartNetAssets)||0)>=0?"+":"")+(Number(x.flowPctOfStartNetAssets)||0).toFixed(2)+'%</td><td>'+moneyUsd(x.startNetAssetsUsd)+'</td><td>'+esc(x.navDate||d.asOf||"—")+'</td></tr>').join("")||'<tr><td colspan="6">Chưa có ETF flow phù hợp trong feed mới nhất.</td></tr>';
+ $("etf-flow-disclaimer").textContent=(d.status==="ok"?"Nguồn ETFIQ · as of "+d.asOf+". ":"")+ (d.disclaimer||"ETF flows đo net creations/redemptions của quỹ; không xác định danh tính người mua cuối cùng và không đại diện toàn bộ thị trường.");
+}
+
 function renderProfile(p){
  if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
  const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
@@ -62,7 +76,7 @@ function save(){
  setTimeout(()=>$("valuation-save").textContent="SAVE ASSUMPTIONS",1400);
 }
 async function start(){
- try{const [flow,profile]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json")]);renderFlow(flow);renderProfiles(profile)}
+ try{const [flow,profile,etf]=await Promise.all([getJson("assets/data/capital-flow.json"),getJson("assets/data/asset-profiles.json"),getJson("assets/data/etf-flows.json").catch(()=>({status:"unavailable",funds:[],disclaimer:"ETF flow snapshot unavailable."}))]);renderFlow(flow);renderProfiles(profile);renderEtfFlows(etf)}
  catch(e){$("flow-disclaimer").textContent="Không tải được dữ liệu nghiên cứu: "+e.message;$("profile-content").textContent="Không tải được hồ sơ: "+e.message}
  $("profile-select").addEventListener("change",e=>renderProfile(profiles?.profiles.find(p=>p.symbol===e.target.value)));
  $("profile-chips").addEventListener("click",e=>{const b=e.target.closest("[data-profile]");if(!b)return;$("profile-select").value=b.dataset.profile;renderProfile(profiles?.profiles.find(p=>p.symbol===b.dataset.profile))});

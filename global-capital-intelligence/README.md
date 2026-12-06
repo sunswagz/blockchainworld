@@ -67,3 +67,12 @@ node scripts/build-dist.mjs
 - To enable a real refresh, add a repository Actions secret named `SEC_USER_AGENT` containing an identifying application name and a monitored contact email, then run the workflow manually. SEC access may still need to be verified from the runner after this is configured.
 - The collector preserves the existing snapshot when the secret is absent. A successful CI or Pages deployment is not evidence of a successful SEC data refresh.
 - Form 4 interpretation, 13F holdings ingestion and ETF creations/redemptions remain separate unfinished data tasks; their source references and limitations are shown rather than synthetic numbers.
+
+
+## ETF flow intelligence
+- Daily ETF fund-level net creations/redemptions are sourced from ETFIQ's open JSON feed. The computed flow fields are free to use with attribution to ETFIQ and an as-of date; issuer-owned source data remains subject to its owner's terms.
+- The collector stores only a curated set of sector/theme proxies relevant to the fixed Focus Universe. It does not add ETFs to the 23-asset investment universe.
+- A selected ETF's flow is not a direct flow into every stock it holds and does not identify the ultimate investor. Leveraged/inverse ETFs are labelled tactical instruments and must not be read as long-term institutional conviction.
+- Coverage is partial: daily-flow funds only; funds with monthly-only reporting or no daily share-count feed are not included in the daily total.
+- Refresh is independent of SEC_USER_AGENT and runs via a separate GitHub Actions workflow. Snapshots carry provider, as-of date, coverage and attribution.
+- Source/method: https://etfiq.com/data/ and https://etfiq.com/methodology/flows

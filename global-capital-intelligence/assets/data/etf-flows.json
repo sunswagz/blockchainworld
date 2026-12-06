@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "provider": "ETFIQ",
+  "sourceUrl": "https://etfiq.com/data/flows/daily/latest.json",
+  "methodologyUrl": "https://etfiq.com/methodology/flows",
+  "attribution": "ETFIQ, Daily ETF flows; use with attribution and as-of date.",
+  "license": "ETFIQ-computed data free to use with attribution; issuer-owned data remains under its owner’s terms.",
+  "asOf": null,
+  "updatedAt": null,
+  "status": "pending_first_refresh",
+  "total": {
+    "funds": null,
+    "fundsIn": null,
+    "fundsOut": null,
+    "heldFunds": null,
+    "fundsNotRead": null
+  },
+  "funds": [],
+  "disclaimer": "Chưa có snapshot ETF flows. Khi có dữ liệu, chỉ các quỹ trong danh sách theo dõi có daily share-count mới được tính; không đại diện toàn bộ thị trường và không cho biết người mua cuối cùng."
+}
