@@ -1,56 +1,104 @@
 {
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
-  "status": "cross_source_watch",
-  "generatedAt": "2026-12-06T13:05:08.557Z",
-  "telegramStatus": "delivery_error",
-  "signals": [
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "headline": "305 of 305 managers increased reported shares; SOXX ETF proxy also shows net creations",
-      "confirmation": "13F quarterly shares + ETF daily fund flow; different timeframes",
-      "asOf": "2026-12-03",
-      "sourceCount": 2,
-      "managerCount": 305,
-      "consensusPct": 100,
-      "etfTicker": "SOXX",
-      "etfFlowUsd": 761877576,
-      "etfFlowPct": 2.04,
-      "level": "cross_source_watch"
-    }
-  ],
+  "status": "watch_only",
+  "generatedAt": "2026-12-06T13:07:23.352Z",
+  "telegramStatus": "configured_not_tested",
+  "signals": [],
   "watchItems": [
     {
       "ticker": "AMAT",
       "name": "Applied Materials",
-      "headline": "35 of 50 managers reduced reported shares",
-      "confirmation": "13F only; awaiting an independent corroborating lane",
+      "headline": "35 of 50 comparable managers reduced reported shares; 1 unchanged",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net creations, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
-      "source": "SEC Form 13F"
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 35,
+      "comparableManagers": 50,
+      "consensusPct": 70,
+      "splitAdjusted": false
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "headline": "69 of 115 comparable managers increased reported shares; 3 unchanged",
+      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "asOf": "2026-06-30",
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 69,
+      "comparableManagers": 115,
+      "consensusPct": 60,
+      "splitAdjusted": false
     },
     {
       "ticker": "IBM",
       "name": "IBM",
-      "headline": "6 of 8 managers increased reported shares",
-      "confirmation": "13F only; awaiting an independent corroborating lane",
+      "headline": "6 of 8 comparable managers increased reported shares",
+      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
       "asOf": "2026-06-30",
-      "source": "SEC Form 13F"
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 6,
+      "comparableManagers": 8,
+      "consensusPct": 75,
+      "splitAdjusted": false
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "headline": "308 of 309 comparable managers increased reported shares",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net creations, not company-specific confirmation. No intent inferred.",
+      "asOf": "2026-06-30",
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 308,
+      "comparableManagers": 309,
+      "consensusPct": 99.7,
+      "splitAdjusted": false
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "headline": "14 of 23 comparable managers increased reported shares; 2 unchanged",
+      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "asOf": "2026-06-30",
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 14,
+      "comparableManagers": 23,
+      "consensusPct": 60.9,
+      "splitAdjusted": false
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra",
+      "headline": "74 of 114 comparable managers increased reported shares",
+      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "asOf": "2026-06-30",
+      "priorPeriod": "2026-03-31",
+      "source": "SEC Form 13F",
+      "managerCount": 74,
+      "comparableManagers": 114,
+      "consensusPct": 64.9,
+      "splitAdjusted": false
     },
     {
       "theme": "Semiconductor",
       "ticker": "SOXX",
       "name": "iShares Semiconductor ETF",
       "headline": "Net creations $761,877,576",
-      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow",
+      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
       "asOf": "2026-12-03",
       "source": "ETFIQ"
     }
   ],
   "rules": {
-    "minimumIndependentLanes": 2,
-    "minimum13FManagers": 5,
-    "minimum13FConsensus": 0.7,
+    "minimumIndependentLanesForTelegram": 2,
+    "telegramRequiresCompanySpecificCorroboration": true,
+    "minimum13FManagersForWatch": 3,
+    "minimum13FConsensusForWatch": 0.6,
     "minimumEtfFlowUsd": 100000000,
     "minimumEtfFlowPct": 1
   },
@@ -59,6 +107,5 @@
     "13f": "2026-06-30",
     "etf": "2026-12-03"
   },
-  "disclaimer": "Đây là bộ lọc nghiên cứu, không phải xác nhận ý đồ hoặc khuyến nghị giao dịch. 13F là ảnh chụp quý có độ trễ; ETF flow là net creations/redemptions cấp quỹ, không chỉ ra nhà đầu tư cuối cùng. Hai nguồn có thời điểm khác nhau. Leveraged/inverse và crypto ETF bị loại khỏi xác nhận chiến lược.",
-  "telegramError": "TypeError: fetch failed"
+  "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions."
 }
