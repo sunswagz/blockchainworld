@@ -3,7 +3,7 @@
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
   "generatedAt": "2026-12-06T13:10:33.182Z",
-  "telegramStatus": "delivery_error_chat_not_found",
+  "telegramStatus": "connected_tested",
   "signals": [],
   "watchItems": [
     {
