@@ -11,7 +11,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: capital-flow-refresh
+  group: capital-os-data-writes
   cancel-in-progress: false
 jobs:
   refresh:
