@@ -86,3 +86,11 @@ node scripts/build-dist.mjs
 - 13F is a delayed snapshot, generally due within 45 days after quarter end; it excludes short positions and does not reveal the manager's full hedges or exact trade dates. Review the original SEC filing before interpreting a position.
 - SEC User-Agent secret is required to download the official datasets from GitHub Actions. Workflow supports manual dispatch and quarterly refresh.
 - Source: https://www.sec.gov/data-research/sec-markets-data/form-13f-data-sets and https://www.sec.gov/files/form_13f_readme.pdf
+
+
+## Strategic alert engine and Telegram
+- The alert evaluator reads SEC company filings/fundamentals, 13F share-count changes and ETFIQ daily flows.
+- A cross-source alert requires at least two independent lanes. 13F position changes are delayed quarterly snapshots; ETF flows are daily fund-level proxies. Their different time bases are shown in every alert and do not prove a manager's intention.
+- Single-source large ETF flow changes remain watch items, not confirmed strategic signals.
+- Telegram delivery requires repository Actions secrets `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`; the system deduplicates sent signal signatures. If secrets are absent, it records `awaiting_telegram_secrets` and does not fail or send fabricated messages.
+- Thresholds are explicit in the evaluator and are meant to reduce noise, not guarantee detection of every event. No trade execution is connected.
