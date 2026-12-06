@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : anthropics/claude-plugins-official (49.175 sao)
+     Kho    : anthropics/claude-plugins-official (49.284 sao)
      Đường  : plugins/claude-security/skills/attack-surface-analysis
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/anthropics/claude-plugins-official/main/plugins/claude-security/skills/attack-surface-analysis/SKILL.md
-     sha256 : bda08bdfedd6383c · nhập 2026-12-05T08:09:58.508Z
+     sha256 : bda08bdfedd6383c · nhập 2026-12-06T18:04:21.571Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 

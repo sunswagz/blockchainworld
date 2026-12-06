@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T08:11:16.384Z",
+  "generatedAt": "2026-12-06T18:05:39.975Z",
   "ghiChu": "SINH TỰ ĐỘNG bởi scripts/phieu-toan-thanh.mjs. Đừng sửa tay.",
   "tongDat": 277,
   "tongThuoc": 287,
@@ -91,7 +91,7 @@
       "truotVi": [
         {
           "thuoc": "ve",
-          "vi": "1 phòng · nhỏ nhất 103 ký tự"
+          "vi": "1 phòng · nhỏ nhất 220 ký tự"
         },
         {
           "thuoc": "giam-chuyen-dong",
@@ -99,7 +99,7 @@
         },
         {
           "thuoc": "mau-token",
-          "vi": "103 mã màu hex nằm ngoài mọi khối :root"
+          "vi": "174 mã màu hex nằm ngoài mọi khối :root"
         },
         {
           "thuoc": "thang-chu",
@@ -107,11 +107,11 @@
         },
         {
           "thuoc": "so-cot",
-          "vi": "12/12 mặt số thiếu tabular-nums — số nhảy ngang mỗi lượt đổi"
+          "vi": "15/15 mặt số thiếu tabular-nums — số nhảy ngang mỗi lượt đổi"
         },
         {
           "thuoc": "thang-cach",
-          "vi": "26 giá trị khác nhau (26 px thẳng + 0 nấc) — nhiều hơn một thang thật có"
+          "vi": "27 giá trị khác nhau (27 px thẳng + 0 nấc) — nhiều hơn một thang thật có"
         },
         {
           "thuoc": "bo-qua",
@@ -127,7 +127,7 @@
         },
         {
           "thuoc": "o-nhap",
-          "vi": "3/6 ô nhập chỉ có placeholder — nó biến mất ngay khi gõ"
+          "vi": "11/16 ô nhập chỉ có placeholder — nó biến mất ngay khi gõ"
         }
       ]
     },
