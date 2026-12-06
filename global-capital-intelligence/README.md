@@ -58,3 +58,12 @@ node scripts/build-dist.mjs
 - Form 4 cần parse transaction code/footnotes trước khi gắn nhãn giao dịch. 13F dataset được công bố hàng quý và có độ trễ; chưa thể suy ra thời điểm giao dịch/hedges.
 - ETF net flow chưa được tích hợp do chưa chọn provider có dữ liệu creations/redemptions đáng tin cậy và quyền sử dụng phù hợp.
 - Không phát cảnh báo chiến lược chỉ từ một filing hoặc một chỉ báo đơn lẻ.
+
+
+## SEC collector access gate (current operational status)
+- GitHub Actions received HTTP 403 from `data.sec.gov` when attempting submissions for the 20 tracked issuers. Pinning CIKs resolved ticker mapping but did not resolve SEC access.
+- The current snapshot is explicitly marked `awaiting_sec_user_agent`; no company filings or XBRL facts are claimed as freshly retrieved.
+- The weekday schedule is paused to prevent repeated empty refresh attempts. Manual `workflow_dispatch` remains available.
+- To enable a real refresh, add a repository Actions secret named `SEC_USER_AGENT` containing an identifying application name and a monitored contact email, then run the workflow manually. SEC access may still need to be verified from the runner after this is configured.
+- The collector preserves the existing snapshot when the secret is absent. A successful CI or Pages deployment is not evidence of a successful SEC data refresh.
+- Form 4 interpretation, 13F holdings ingestion and ETF creations/redemptions remain separate unfinished data tasks; their source references and limitations are shown rather than synthetic numbers.
