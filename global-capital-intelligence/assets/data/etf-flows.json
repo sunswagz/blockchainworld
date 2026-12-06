@@ -6,7 +6,7 @@
   "attribution": "ETFIQ, Daily ETF flows, latest edition, data as of 2026-12-03, https://etfiq.com/flows/",
   "license": "ETFIQ-computed flow data is free to use with attribution; issuer-owned source data remains under its owner’s terms.",
   "asOf": "2026-12-03",
-  "updatedAt": "2026-12-06T00:14:57.904Z",
+  "updatedAt": "2026-12-06T00:21:48.515Z",
   "status": "ok",
   "total": {
     "funds": 2519,
