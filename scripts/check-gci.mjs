@@ -46,3 +46,8 @@ for(const marker of ["renderFlow","renderProfiles","calculate","save","ACCUMULAT
 assert.ok(sw.includes("gci-shell-v10"));
 assert.ok(sw.includes("asset-profiles.json")&&sw.includes("capital-flow.json")&&sw.includes("research.js"));
 console.log("GCI Market Data Engine checks OK:",d.assets.length,"assets");
+
+const etf=JSON.parse(await readFile(new URL("global-capital-intelligence/assets/data/etf-flows.json",root),"utf8"));
+assert.equal(etf.schemaVersion,1);
+assert.ok(Array.isArray(etf.funds));
+assert.ok(etf.provider);
