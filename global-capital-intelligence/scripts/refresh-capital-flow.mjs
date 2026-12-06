@@ -31,6 +31,14 @@ function latestFact(facts,tags){
 }
 const focus=JSON.parse(await readFile(FOCUS,"utf8"));
 const prior=JSON.parse(await readFile(OUT,"utf8").catch(()=>"{\"events\":[],\"companies\":[],\"lanes\":[]}"));
+if(!UA){
+ prior.status="awaiting_sec_user_agent";
+ prior.lastError="Thiếu GitHub Secret SEC_USER_AGENT. Hãy cấu hình User-Agent có tên ứng dụng và email liên hệ hợp lệ theo SEC fair-access policy.";
+ prior.updatedAt=new Date().toISOString();
+ await writeFile(OUT,JSON.stringify(prior,null,2)+"\\n");
+ console.warn("SEC refresh skipped: SEC_USER_AGENT secret is not configured.");
+ process.exit(0);
+}
 const byTicker=new Map(Object.entries(CIKS));
 const stocks=focus.items.filter(x=>x.kind==="investment"&&x.type==="stock");
 const companies=[],events=[],errors=[];
