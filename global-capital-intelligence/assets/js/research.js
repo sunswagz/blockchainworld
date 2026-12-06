@@ -2,10 +2,11 @@
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const VAL_KEY="capital-os-valuation-v1";
-let profiles=null;
+let profiles=null,flowData=null;
 async function getJson(path){const r=await fetch(path,{cache:"no-store",signal:AbortSignal.timeout(15000)});if(!r.ok)throw new Error("HTTP "+r.status);return r.json()}
 function moneyFact(x){if(!x)return "—";const n=Math.abs(Number(x.value));const v=n>=1e9?(n/1e9).toFixed(2)+"B":n>=1e6?(n/1e6).toFixed(1)+"M":n.toLocaleString("en-US");return (x.value<0?"−":"")+"$"+v}
 function renderFlow(d){
+ flowData=d;
  const c=d.coverage||{};
  $("flow-company-count").textContent=(c.companiesRetrieved??d.companies?.length??0)+"/"+(c.targetCompanies??20);
  $("flow-company-sub").textContent="SEC issuer coverage";
@@ -68,7 +69,13 @@ function render13F(d){
 function renderProfile(p){
  if(!p){$("profile-content").innerHTML='<div class="chart-empty">Chọn một tài sản để mở hồ sơ.</div>';return}
  const list=(title,items)=>'<div class="profile-list"><b>'+title+'</b><ul>'+items.map(x=>'<li>'+esc(x)+'</li>').join("")+'</ul></div>';
- $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div><div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
+ const f=flowData?.companies?.find(x=>x.ticker===p.ticker);
+ const facts=f?.factsStatus==="ok"?[
+  ["Revenue",f.metrics?.revenue],["CAPEX",f.metrics?.capex],["Operating cash flow",f.metrics?.operatingCashFlow],
+  ["R&D",f.metrics?.researchAndDevelopment],["Cash",f.metrics?.cash],["Long-term debt",f.metrics?.longTermDebt]
+ ].map(([label,x])=>'<article><small>'+esc(label)+'</small><b>'+moneyFact(x)+'</b><span>'+esc(x?.periodEnd||"Not reported")+' · '+esc(x?.form||"")+'</span></article>').join(""):'<p>Chưa có SEC Company Facts hợp lệ cho mã này. Dữ liệu sẽ xuất hiện sau khi SEC access được cấu hình và công ty có công bố tag tương ứng.</p>';
+ const factPanel='<div class="profile-method"><small>VERIFIED FUNDAMENTALS · SEC COMPANY FACTS</small><div class="profile-fund-grid">'+facts+'</div></div>';
+ $("profile-content").innerHTML='<div class="profile-heading"><div><div class="eyebrow">'+esc(p.group)+'</div><h3>'+esc(p.name)+' <span>'+esc(p.ticker)+'</span></h3><p>'+esc(p.role)+'</p></div><span class="profile-mode">'+esc(p.investmentMode)+'</span></div><div class="profile-method"><small>VALUATION FRAMEWORK</small><b>'+esc(p.valuationMethod)+'</b></div>'+factPanel+'<div class="profile-columns">'+list("METRICS TO TRACK",p.metricsToTrack)+list("RISK REGISTER",p.risks)+list("CATALYSTS",p.catalysts)+list("QUESTIONS THAT CAN INVALIDATE THE THESIS",p.questions)+'</div>';
 }
 function renderProfiles(d){
  profiles=d;
