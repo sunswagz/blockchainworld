@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "cross_source_watch",
-  "generatedAt": "2026-12-06T13:04:14.468Z",
-  "telegramStatus": "delivery_error_chat_not_found",
+  "generatedAt": "2026-12-06T13:05:08.557Z",
+  "telegramStatus": "delivery_error",
   "signals": [
     {
       "ticker": "KLAC",
@@ -60,5 +60,5 @@
     "etf": "2026-12-03"
   },
   "disclaimer": "Đây là bộ lọc nghiên cứu, không phải xác nhận ý đồ hoặc khuyến nghị giao dịch. 13F là ảnh chụp quý có độ trễ; ETF flow là net creations/redemptions cấp quỹ, không chỉ ra nhà đầu tư cuối cùng. Hai nguồn có thời điểm khác nhau. Leveraged/inverse và crypto ETF bị loại khỏi xác nhận chiến lược.",
-  "telegramError": "Error: Bad Request: chat not found"
+  "telegramError": "TypeError: fetch failed"
 }
