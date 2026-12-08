@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-06T13:07:24.399Z",
+  "generatedAt": "2026-12-08T02:55:51.240Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -3755,7 +3755,7 @@
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "latestFiled": "2026-11-25",
-      "filingCount": 206,
+      "filingCount": 175,
       "metrics": {
         "revenue": null,
         "capex": null,
@@ -4176,7 +4176,7 @@
       "exchange": "NASDAQ",
       "companyName": "AMAZON COM INC",
       "latestFiled": "2026-12-04",
-      "filingCount": 40,
+      "filingCount": 39,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4672,7 +4672,7 @@
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
       "latestFiled": "2026-12-04",
-      "filingCount": 89,
+      "filingCount": 88,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-06T13:07:24.399Z",
+  "updatedAt": "2026-12-08T02:55:51.240Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 784,
+    "filings": 751,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-06T13:07:24.399Z"
+  "lastAttemptAt": "2026-12-08T02:55:51.240Z"
 }
