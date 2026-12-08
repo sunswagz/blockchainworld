@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-08T02:56:11.007Z",
+  "generatedAt": "2026-12-08T03:03:47.350Z",
   "telegramStatus": "connected_no_new_alerts",
   "signals": [],
   "watchItems": [
@@ -10,7 +10,7 @@
       "ticker": "AMAT",
       "name": "Applied Materials",
       "headline": "38 of 53 comparable managers reduced reported shares; 1 unchanged",
-      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net creations, not company-specific confirmation. No intent inferred.",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net redemptions, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
@@ -23,7 +23,7 @@
       "ticker": "IBM",
       "name": "IBM",
       "headline": "6 of 8 comparable managers increased reported shares",
-      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: IGV net creations, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
@@ -62,9 +62,18 @@
       "theme": "Semiconductor",
       "ticker": "SOXX",
       "name": "iShares Semiconductor ETF",
-      "headline": "Net creations $761,877,576",
+      "headline": "Net redemptions $1,031,032,044",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-03",
+      "asOf": "2026-12-04",
+      "source": "ETFIQ"
+    },
+    {
+      "theme": "Software",
+      "ticker": "IGV",
+      "name": "iShares Expanded Tech-Software Sector ETF",
+      "headline": "Net creations $179,055,130",
+      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
+      "asOf": "2026-12-04",
       "source": "ETFIQ"
     }
   ],
@@ -79,7 +88,7 @@
   "dataAsOf": {
     "sec": "2026-12-08T02:55:51.240Z",
     "13f": "2026-06-30",
-    "etf": "2026-12-03"
+    "etf": "2026-12-04"
   },
   "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions."
 }
