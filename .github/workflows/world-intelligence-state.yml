@@ -53,6 +53,7 @@ jobs:
           node --check world-intelligence/scripts/build-event-index.mjs
           node --check world-intelligence/scripts/build-intelligence-packets.mjs
           node --check world-intelligence/scripts/build-world-brief.mjs
+          node --check world-intelligence/scripts/build-capital-os-bridge.mjs
 
       - name: Ingest normalized events
         run: node world-intelligence/scripts/ingest-events.mjs
@@ -68,6 +69,9 @@ jobs:
 
       - name: Build World State
         run: node world-intelligence/scripts/build-world-state.mjs
+
+      - name: Export Capital OS Research Bridge
+        run: node world-intelligence/scripts/build-capital-os-bridge.mjs
 
       - name: Commit snapshot
         if: github.event_name != 'pull_request'
