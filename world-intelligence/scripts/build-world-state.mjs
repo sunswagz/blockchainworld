@@ -15,6 +15,21 @@ const alerts = readJson("global-capital-intelligence/assets/data/capital-alerts.
 const assetProfiles = readJson("global-capital-intelligence/assets/data/asset-profiles.json");
 const gciReadme = readText("global-capital-intelligence/README.md");
 const now = new Date().toISOString();
+const eventLedgerPath = path.join(ROOT, "world-intelligence/state/events.jsonl");
+const eventLedger = fs.existsSync(eventLedgerPath)
+  ? fs.readFileSync(eventLedgerPath, "utf8").split(/\r?\n/).filter(Boolean).map((line, index) => {
+      try { return JSON.parse(line); }
+      catch { throw new Error(`Event ledger contains invalid JSON on line ${index + 1}`); }
+    })
+  : [];
+const latestEventRevisions = new Map();
+for (const record of eventLedger) {
+  if (!record.event_id || !Number.isInteger(record.revision) || !record.payload_hash || !record.event) {
+    throw new Error("Event ledger contains an invalid revision envelope");
+  }
+  const previous = latestEventRevisions.get(record.event_id);
+  if (!previous || record.revision > previous.revision) latestEventRevisions.set(record.event_id, record);
+}
 
 const normalize = (symbol) => symbol.split(":").at(-1).replace(/USDT$/, "");
 const expected = focus.assets.map((item) => item.symbol).sort();
@@ -88,6 +103,12 @@ const result = {
     symbols: focus.assets.map((item) => item.symbol),
     referenceIndicators: focus.reference_indicators.map((item) => item.symbol),
     matchesExistingGciUniverse: true
+  },
+  eventLedger: {
+    revisionCount: eventLedger.length,
+    uniqueEventCount: latestEventRevisions.size,
+    latestRevisionCount: [...latestEventRevisions.values()].filter((record) => record.revision > 1).length,
+    lastIngestedAt: eventLedger.at(-1)?.ingested_at ?? null
   },
   sourceSnapshots: {
     gciFocusUniverse: { generatedAt: gciFocus.generatedAt, assetCount: gciFocus.investmentAssetCount, referenceIndicatorCount: gciFocus.referenceIndicatorCount },
