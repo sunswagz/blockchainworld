@@ -51,6 +51,10 @@ Sau ingestion, workflow tạo entity index, contradiction candidate queue và ev
 
 Workflow tạo `world-intelligence/state/briefs/latest.json` và bản lưu theo ngày. Daily brief giới hạn tối đa 5 event trong 24 giờ; weekly brief tổng hợp 7 ngày và impact map cho 23 tài sản. Xếp hạng theo materiality, confidence và publication time; không suy ra xác suất giá. Nếu ledger không có event đủ điều kiện, báo cáo nói rõ chưa có bằng chứng mới từ dữ liệu đã ingest, không kết luận thế giới không có thay đổi.
 
+### Capital OS Bridge V1
+
+Workflow xuất `world-intelligence/state/capital-os-bridge.json`. Chỉ event có evidence, chất lượng verified/partially_verified, freshness fresh/delayed, materiality từ 3 và confidence từ 0.6 mới được đưa vào `researchCandidates`. Output có `riskContext` và `dataHealth`; schema khóa `executionAllowed=false` và `portfolioMutationAllowed=false`. Đây là adapter contract/exporter, chưa tự nhận là đã nối consumer vào các module Capital OS hiện hữu.
+
 ### Lệnh tạo World State
 
 ```bash
