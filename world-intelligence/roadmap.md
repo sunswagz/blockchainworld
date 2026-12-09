@@ -43,14 +43,15 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 
 ## Phase 3 — Intelligence Synthesis
 
-- [ ] Tạo evidence packet có giới hạn theo chủ đề/tài sản.
-- [ ] Sinh impact chain: macro -> industry -> company -> asset.
-- [ ] Tách FACT / INTERPRETATION / HYPOTHESIS.
-- [ ] Bắt buộc có counter-evidence và invalidation conditions.
-- [ ] Chấm materiality/confidence/relevance riêng biệt, không gộp thành xác suất giá.
-- [ ] Kiểm tra citation và ngày dữ liệu trước khi xuất báo cáo.
+- [x] Tạo evidence packet theo từng tài sản trong Focus Universe; asset không có event được ghi rõ là chưa có event đủ điều kiện, không phải không có rủi ro.
+- [x] Event contract hỗ trợ causal_chain với stance riêng cho từng cạnh; packet giữ quan hệ entity và cơ chế được khai báo.
+- [x] Tách FACT / INTERPRETATION / HYPOTHESIS trong event và packet.
+- [x] Hỗ trợ counter_evidence và invalidation_conditions; packet đánh dấu thiếu thay vì tự bịa.
+- [x] Giữ materiality và confidence thành hai trường riêng; không suy ra xác suất giá.
+- [x] Giữ citation, published_at, observed_at, retrieved_at và quality trong evidence packet.
+- [ ] Xây synthesis/LLM reviewer để đánh giá quan hệ nhân quả đa sự kiện, không chỉ gom sự kiện được khai báo.
 
-**Cổng nghiệm thu:** không có con số/nguồn không truy xuất; mọi kết luận trọng yếu có bằng chứng; suy luận thiếu căn cứ được gắn nhãn hypothesis.
+**Cổng nghiệm thu:** evidence packet và causal edges có schema; mọi event giữ citation và stance; causal synthesis đa sự kiện và kiểm định độc lập vẫn là phần còn lại.
 
 ## Phase 4 — Daily & Weekly Brief
 
