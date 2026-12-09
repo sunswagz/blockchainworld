@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sunswagz.github.io/blockchainworld/world-intelligence/schemas/event.schema.json",
+  "title": "World Intelligence Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "event_id",
+    "event_type",
+    "title",
+    "published_at",
+    "observed_at",
+    "domain",
+    "stance",
+    "summary",
+    "entities",
+    "evidence",
+    "quality"
+  ],
+  "properties": {
+    "event_id": {"type":"string","minLength":1},
+    "event_type": {"type":"string","enum":["filing","macro_release","company_update","capex","supply_chain","policy","energy","market_structure","onchain","geopolitical","other"]},
+    "title": {"type":"string","minLength":1},
+    "published_at": {"type":"string","format":"date-time"},
+    "occurred_at": {"type":["string","null"],"format":"date-time"},
+    "observed_at": {"type":"string","format":"date-time"},
+    "domain": {"type":"array","minItems":1,"uniqueItems":true,"items":{"enum":["macro","technology","energy","semiconductor","financial","crypto","geopolitics"]}},
+    "stance": {"type":"string","enum":["fact","interpretation","hypothesis"]},
+    "summary": {"type":"string","minLength":1},
+    "entities": {
+      "type":"array",
+      "items":{
+        "type":"object",
+        "additionalProperties":false,
+        "required":["entity_id","entity_type","relationship"],
+        "properties":{
+          "entity_id":{"type":"string"},
+          "entity_type":{"type":"string","enum":["asset","company","industry","technology","macro_driver","institution","protocol","chain","government","supplier","customer"]},
+          "relationship":{"type":"string"}
+        }
+      }
+    },
+    "impact": {
+      "type":["object","null"],
+      "additionalProperties":false,
+      "properties":{
+        "direction":{"enum":["positive","negative","mixed","unknown"]},
+        "horizon":{"enum":["days_weeks","quarters","years","unknown"]},
+        "mechanism":{"type":"string"},
+        "materiality":{"type":"integer","minimum":0,"maximum":5},
+        "confidence":{"type":"number","minimum":0,"maximum":1}
+      }
+    },
+    "evidence": {
+      "type":"array",
+      "minItems":1,
+      "items":{
+        "type":"object",
+        "additionalProperties":false,
+        "required":["source_id","url","source_type","retrieved_at"],
+        "properties":{
+          "source_id":{"type":"string"},
+          "url":{"type":"string","format":"uri"},
+          "source_type":{"type":"string","enum":["primary","licensed_data","secondary","social_lead"]},
+          "published_at":{"type":["string","null"],"format":"date-time"},
+          "retrieved_at":{"type":"string","format":"date-time"},
+          "raw_hash":{"type":["string","null"]},
+          "locator":{"type":["string","null"]}
+        }
+      }
+    },
+    "counter_evidence": {"type":"array","items":{"type":"string"}},
+    "quality": {
+      "type":"object",
+      "additionalProperties":false,
+      "required":["status","freshness"],
+      "properties":{
+        "status":{"enum":["verified","partially_verified","unverified","conflicted","stale"]},
+        "freshness":{"enum":["fresh","delayed","stale","unknown"]},
+        "coverage_note":{"type":["string","null"]}
+      }
+    },
+    "baseline_ref": {"type":["string","null"]},
+    "thesis_refs": {"type":"array","items":{"type":"string"}},
+    "created_by": {"type":"string","enum":["collector","analyst","human"]}
+  }
+}
