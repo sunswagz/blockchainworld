@@ -43,7 +43,9 @@ node world-intelligence/scripts/ingest-events.mjs
 
 Engine kiểm tra provenance, stance, entity, evidence và freshness; lưu revision vào append-only ledger `world-intelligence/state/events.jsonl`. Cùng một `event_id` và payload không bị ghi lặp; payload thay đổi tạo revision mới có `supersedes_hash`, không ghi đè lịch sử. Không có inbox thì engine không làm thay đổi ledger.
 
-Sau ingestion, chạy `node world-intelligence/scripts/build-event-index.mjs` để tạo entity index và contradiction candidate queue. Ticker Focus Universe được canonicalize; các đánh giá impact trái chiều chỉ được đưa vào hàng đợi kiểm tra, không tự động kết luận nguồn nào sai. Workflow CI chạy regression tests cho dedup, revision, entity resolution và contradiction triage.
+
+
+Sau ingestion, workflow tạo entity index, contradiction candidate queue và evidence packets cho toàn bộ 23 tài sản. Các đánh giá impact trái chiều chỉ được đưa vào hàng đợi kiểm tra, không tự động kết luận nguồn nào sai. Evidence packet giữ nguyên citation, stance, freshness, phản chứng và điều kiện vô hiệu nếu nguồn cung cấp; phần thiếu được ghi rõ.
 
 ### Lệnh tạo World State
 
