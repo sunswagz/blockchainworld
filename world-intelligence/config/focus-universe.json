@@ -8,34 +8,138 @@
     "reference_indicators_are_assets": false
   },
   "assets": [
-    {"symbol":"NVDA","category":"semiconductor","priority":"deep"},
-    {"symbol":"AMD","category":"semiconductor","priority":"deep"},
-    {"symbol":"TSM","category":"semiconductor","priority":"deep"},
-    {"symbol":"ASML","category":"semiconductor","priority":"deep"},
-    {"symbol":"MU","category":"semiconductor","priority":"deep"},
-    {"symbol":"KLAC","category":"semiconductor_equipment","priority":"deep"},
-    {"symbol":"AMAT","category":"semiconductor_equipment","priority":"deep"},
-    {"symbol":"LRCX","category":"semiconductor_equipment","priority":"deep"},
-    {"symbol":"MSFT","category":"big_tech_cloud","priority":"deep"},
-    {"symbol":"AMZN","category":"big_tech_cloud","priority":"deep"},
-    {"symbol":"AAPL","category":"big_tech_cloud","priority":"deep"},
-    {"symbol":"IBM","category":"big_tech_cloud","priority":"deep"},
-    {"symbol":"IONQ","category":"quantum","priority":"research"},
-    {"symbol":"CEG","category":"energy_power","priority":"deep"},
-    {"symbol":"VST","category":"energy_power","priority":"deep"},
-    {"symbol":"GEV","category":"energy_power","priority":"deep"},
-    {"symbol":"PLTR","category":"ai_data_intelligence","priority":"research"},
-    {"symbol":"CRWD","category":"cybersecurity","priority":"research"},
-    {"symbol":"PANW","category":"cybersecurity","priority":"research"},
-    {"symbol":"MP","category":"strategic_materials","priority":"research"},
-    {"symbol":"BTC","category":"crypto","priority":"observation_only"},
-    {"symbol":"ETH","category":"crypto","priority":"observation_only"},
-    {"symbol":"OKB","category":"crypto","priority":"observation_only"}
+    {
+      "symbol": "NVDA",
+      "category": "semiconductor",
+      "priority": "deep"
+    },
+    {
+      "symbol": "AMD",
+      "category": "semiconductor",
+      "priority": "deep"
+    },
+    {
+      "symbol": "TSM",
+      "category": "semiconductor",
+      "priority": "deep"
+    },
+    {
+      "symbol": "ASML",
+      "category": "semiconductor",
+      "priority": "deep"
+    },
+    {
+      "symbol": "MU",
+      "category": "semiconductor",
+      "priority": "deep"
+    },
+    {
+      "symbol": "KLAC",
+      "category": "semiconductor_equipment",
+      "priority": "deep"
+    },
+    {
+      "symbol": "AMAT",
+      "category": "semiconductor_equipment",
+      "priority": "deep"
+    },
+    {
+      "symbol": "LRCX",
+      "category": "semiconductor_equipment",
+      "priority": "deep"
+    },
+    {
+      "symbol": "MSFT",
+      "category": "big_tech_cloud",
+      "priority": "deep"
+    },
+    {
+      "symbol": "AMZN",
+      "category": "big_tech_cloud",
+      "priority": "deep"
+    },
+    {
+      "symbol": "AAPL",
+      "category": "big_tech_cloud",
+      "priority": "deep"
+    },
+    {
+      "symbol": "IBM",
+      "category": "big_tech_cloud",
+      "priority": "deep"
+    },
+    {
+      "symbol": "IONQ",
+      "category": "quantum",
+      "priority": "research"
+    },
+    {
+      "symbol": "CEG",
+      "category": "energy_power",
+      "priority": "deep"
+    },
+    {
+      "symbol": "VST",
+      "category": "energy_power",
+      "priority": "deep"
+    },
+    {
+      "symbol": "GEV",
+      "category": "energy_power",
+      "priority": "deep"
+    },
+    {
+      "symbol": "PLTR",
+      "category": "ai_data_intelligence",
+      "priority": "deep"
+    },
+    {
+      "symbol": "CRWD",
+      "category": "cybersecurity",
+      "priority": "deep"
+    },
+    {
+      "symbol": "PANW",
+      "category": "cybersecurity",
+      "priority": "deep"
+    },
+    {
+      "symbol": "MP",
+      "category": "strategic_materials",
+      "priority": "research"
+    },
+    {
+      "symbol": "BTC",
+      "category": "crypto",
+      "priority": "observation_only"
+    },
+    {
+      "symbol": "ETH",
+      "category": "crypto",
+      "priority": "observation_only"
+    },
+    {
+      "symbol": "OKB",
+      "category": "crypto",
+      "priority": "observation_only"
+    }
   ],
   "reference_indicators": [
-    {"symbol":"US02Y","category":"macro_reference","purpose":"2-year US Treasury yield"},
-    {"symbol":"US05Y","category":"macro_reference","purpose":"5-year US Treasury yield"},
-    {"symbol":"XAUUSD","category":"macro_reference","purpose":"gold priced in USD"}
+    {
+      "symbol": "US02Y",
+      "category": "macro_reference",
+      "purpose": "2-year US Treasury yield"
+    },
+    {
+      "symbol": "US05Y",
+      "category": "macro_reference",
+      "purpose": "5-year US Treasury yield"
+    },
+    {
+      "symbol": "XAUUSD",
+      "category": "macro_reference",
+      "purpose": "gold priced in USD"
+    }
   ],
   "validation": {
     "expected_asset_count": 23,
