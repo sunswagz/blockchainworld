@@ -55,13 +55,14 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 
 ## Phase 4 — Daily & Weekly Brief
 
-- [ ] Daily World Brief: tối đa 5 thay đổi quan trọng.
-- [ ] Focus Universe impact map.
-- [ ] Weekly Strategic Report.
-- [ ] Material alerts có dedup và cross-source rules.
-- [ ] Data health panel: nguồn lỗi, độ trễ, độ phủ.
+- [x] Daily World Brief: tối đa 5 event đủ điều kiện trong 24 giờ, xếp theo materiality/confidence/time.
+- [x] Focus Universe impact map: 23 tài sản; ghi event liên kết và số lượng theo từng mã.
+- [x] Weekly summary: cửa sổ 7 ngày và evidence packets liên quan.
+- [x] Data warnings cho ledger trống, freshness và thiếu counter-evidence.
+- [ ] Material alerts có dedup nâng cao và cross-source corroboration rules.
+- [ ] Data health panel đầy đủ theo từng collector, provider và latency.
 
-**Cổng nghiệm thu:** báo cáo trả lời “điều gì thay đổi, vì sao quan trọng, ảnh hưởng tới ai, điều gì có thể làm nhận định sai, cần theo dõi gì tiếp”.
+**Cổng nghiệm thu:** Daily/Weekly brief V1 đã có generator; cần có collector thật, cross-source corroboration, data-health telemetry và kiểm thử trên dữ liệu live trước khi coi là production.
 
 ## Phase 5 — Capital OS integration
 
