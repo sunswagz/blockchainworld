@@ -66,13 +66,14 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 
 ## Phase 5 — Capital OS integration
 
-- [ ] Cung cấp event/thesis feeds cho Alpha Factory.
-- [ ] Đẩy opportunity candidates vào Opportunity Bus, chưa tự tạo lệnh.
-- [ ] Risk Engine nhận confidence, horizon, counter-evidence và data quality.
-- [ ] Capital Allocator chỉ dùng dữ liệu đã qua kiểm tra và các quy tắc riêng.
-- [ ] Không kết nối execution trong WIL V1.
+- [x] Tạo Capital OS bridge contract với research_candidates, risk_context và data_health.
+- [x] Export research candidates có điều kiện lọc quality/materiality/confidence/freshness; không tự sinh candidate khi thiếu evidence.
+- [x] Đóng cứng execution_allowed=false và portfolio_mutation_allowed=false.
+- [ ] Gắn consumer adapter thật vào Alpha Factory / Opportunity Bus / Risk Engine / Capital Allocator sau khi xác nhận interface của từng module.
+- [ ] Capital Allocator chỉ nhận dữ liệu qua risk gate hiện hữu; không ghi đè rule phân bổ vốn.
+- [x] Không kết nối execution trong WIL V1.
 
-**Cổng nghiệm thu:** WIL có thể tạo research candidate nhưng không thể tự đặt lệnh hoặc thay đổi danh mục.
+**Cổng nghiệm thu:** research bridge V1 đã có schema và exporter; adapter consumer thực tế chưa nối vì chưa xác minh được interface các module ở nhánh chính. Execution và portfolio mutation bị khóa.
 
 ## V1 Definition of Done
 
