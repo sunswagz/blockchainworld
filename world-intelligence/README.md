@@ -1,6 +1,6 @@
 # World Intelligence Layer (WIL) — Capital OS
 
-**Trạng thái:** Kiến trúc V1 / nhánh triển khai riêng  
+**Trạng thái:** Kiến trúc V1 / Phase 1 Data Integration  
 **Mục tiêu:** biến dữ liệu kinh tế, công nghệ, năng lượng, bán dẫn, tài chính và crypto thành một bức tranh thế giới có bằng chứng, có lịch sử thay đổi và có liên hệ trực tiếp với Focus Universe cố định của Capital OS.
 
 ## Nguyên tắc cốt lõi
@@ -12,48 +12,42 @@ WIL không cố lưu mọi thứ trên Internet. WIL chỉ lưu:
 4. **Luận điểm có thể bác bỏ:** bằng chứng ủng hộ, bằng chứng phản bác, độ tin cậy, thời hạn và điều kiện vô hiệu.
 5. **Báo cáo hành động được:** điều cần biết, điều cần kiểm tra tiếp, không tự động ra lệnh giao dịch.
 
-## Phạm vi
+## Phase 1 — Data Integration
 
-Sáu miền tình báo:
-- Macro: Fed, ngân hàng trung ương, lạm phát, tăng trưởng, tín dụng, lợi suất, USD và thanh khoản.
-- Technology: AI, cloud, data center, robotics, quantum và software.
-- Energy: điện, lưới điện, generation, uranium, dầu/khí và hạ tầng năng lượng.
-- Semiconductor: GPU/accelerators, foundry, memory/HBM, lithography, thiết bị và advanced packaging.
-- Financial: filings, fundamentals, ETF creations/redemptions, 13F, tín dụng và institutional positioning.
-- Crypto: BTC/ETH/OKB, stablecoins, DeFi, on-chain activity, exchange liquidity và tokenization.
+WIL tái sử dụng các nguồn hiện hữu, không tạo collector trùng lặp:
+- `global-capital-intelligence/`: Focus Universe, asset profiles, SEC/Company Facts pipeline, ETFIQ flows, 13F, capital alerts và Binance Spot observations.
+- `global-capital-intelligence/credit-cycle/`: 29 chuỗi macro từ FRED graph CSV (OECD series), giữ ngày quan sát theo từng chuỗi.
+- `dai-quan-trac/`: nguồn bối cảnh địa chính trị hiện hữu; không tự suy rộng phạm vi của cung này thành toàn cầu.
+- `knowledge-os/`: khái niệm, quan hệ, bridge và nguyên tắc phân biệt source / author_claim / analysis / repo.
 
-**Ưu tiên:** Focus Universe cố định 23 tài sản. Không tự thêm, bỏ hoặc đổi mã. US02Y, US05Y và XAUUSD là chỉ báo tham chiếu, không phải tài sản thứ 24–26.
+### Kết quả kiểm kê ban đầu
 
-## Tích hợp với repo hiện tại
+- Focus Universe GCI khớp 23/23 tài sản WIL; 3 reference indicators được giữ riêng.
+- Macro: 29/29 chuỗi trong snapshot Credit Cycle có trạng thái thành công; đây là độ phủ hiện tại, không đồng nghĩa toàn bộ macro.
+- ETFIQ: dữ liệu daily flow có 24 quỹ khớp trong snapshot kiểm tra; coverage vẫn partial và phải hiển thị danh sách mã thiếu.
+- SEC: README GCI ghi access gate `awaiting_sec_user_agent` sau HTTP 403. Lane metadata `pipeline_on_merge` không được coi là bằng chứng SEC đã refresh thành công. Cần secret và xác minh request từ runner.
+- 13F: dữ liệu snapshot theo quý, có độ trễ; không suy ra ngày giao dịch, short hoặc hedges.
+- Energy: có CEG/VST/GEV trong universe nhưng chưa có integrated power/grid/generation dataset.
+- Semiconductor: có 8 tài sản và ETF theme context nhưng chưa có integrated HBM/capacity/packaging/equipment-order dataset.
+- Crypto: market observations giới hạn trong Binance Spot scope; chưa có comprehensive on-chain/stablecoin/DEX flow layer.
+- Geopolitics: tái sử dụng Dai Quan Trắc theo đúng phạm vi nguồn và lăng kính của nó.
+- Knowledge: tái sử dụng Knowledge OS; không nhập nhằng dữ kiện nguồn với phân tích.
 
-WIL là tầng điều phối và tổng hợp, không thay thế các hệ đang có:
-- `global-capital-intelligence/`: dữ liệu thị trường, SEC/company facts, ETF flows, 13F, hồ sơ tài sản, strategic alerts.
-- Global Credit OS: nguồn macro/credit hiện hữu.
-- `dai-quan-trac/`: tín hiệu bối cảnh địa chính trị.
-- `knowledge-os/`: khái niệm, quan hệ và quy tắc nguồn; giữ ranh giới source / author_claim / analysis / repo.
-- Alpha Factory / Opportunity Bus / Risk Engine / Capital Allocator: nhận đầu ra có cấu trúc từ WIL; vẫn giữ quyền kiểm soát quyết định vốn.
+### Lệnh tạo World State
 
-## Đầu ra V1
+```bash
+node world-intelligence/scripts/build-world-state.mjs
+```
 
-1. `state/world-state.json` — trạng thái mới nhất theo sáu miền.
-2. `events/events.jsonl` — nhật ký sự kiện đã chuẩn hóa, có nguồn.
-3. `theses/active-theses.json` — luận điểm đang theo dõi và điều kiện bác bỏ.
-4. `briefs/daily-brief.json` — báo cáo ngày có cấu trúc.
-5. `briefs/weekly-strategy.json` — tổng hợp xu hướng dài hơn.
-6. Dashboard đọc các snapshot tĩnh; dữ liệu thiếu/cũ phải được hiển thị rõ, không giả thành dữ liệu live.
+Script kiểm tra Focus Universe WIL khớp chính xác GCI, xác thực các snapshot đầu vào và sinh:
+`world-intelligence/state/world-state.json`.
 
-## Không nằm trong V1
-
-- Không tự động giao dịch hoặc ký giao dịch.
-- Không dùng LLM thay thế phép tính định lượng.
-- Không suy diễn ETF flow từ thay đổi AUM đơn thuần.
-- Không coi 13F là dữ liệu realtime hoặc bằng chứng về ngày giao dịch/hedge.
-- Không gộp tin đồn, ý kiến và dữ kiện đã xác minh thành một loại.
-- Không thu thập vô hạn mọi tin tức; ưu tiên thay đổi có tác động tới Focus Universe.
+Nếu universe lệch, snapshot thiếu cấu trúc hoặc macro source không đạt điều kiện, script dừng thay vì tạo trạng thái giả.
 
 ## Tài liệu
 
 - [Kiến trúc và luồng dữ liệu](architecture-v1.md)
 - [Focus Universe cố định](config/focus-universe.json)
+- [Source Registry](config/source-registry.json)
 - [Event contract](schemas/event.schema.json)
 - [Lộ trình triển khai](roadmap.md)
