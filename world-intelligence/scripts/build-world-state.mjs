@@ -22,6 +22,10 @@ const eventLedger = fs.existsSync(eventLedgerPath)
       catch { throw new Error(`Event ledger contains invalid JSON on line ${index + 1}`); }
     })
   : [];
+const eventIndexPath = path.join(ROOT, "world-intelligence/state/event-index.json");
+const contradictionQueuePath = path.join(ROOT, "world-intelligence/state/contradiction-queue.json");
+const eventIndex = fs.existsSync(eventIndexPath) ? JSON.parse(fs.readFileSync(eventIndexPath, "utf8")) : null;
+const contradictionQueue = fs.existsSync(contradictionQueuePath) ? JSON.parse(fs.readFileSync(contradictionQueuePath, "utf8")) : null;
 const latestEventRevisions = new Map();
 for (const record of eventLedger) {
   if (!record.event_id || !Number.isInteger(record.revision) || !record.payload_hash || !record.event) {
@@ -108,7 +112,10 @@ const result = {
     revisionCount: eventLedger.length,
     uniqueEventCount: latestEventRevisions.size,
     latestRevisionCount: [...latestEventRevisions.values()].filter((record) => record.revision > 1).length,
-    lastIngestedAt: eventLedger.at(-1)?.ingested_at ?? null
+    lastIngestedAt: eventLedger.at(-1)?.ingested_at ?? null,
+    indexedEntityCount: eventIndex?.entityCount ?? 0,
+    contradictionCandidateCount: contradictionQueue?.candidateCount ?? 0,
+    contradictionQueuePolicy: contradictionQueue?.policy ?? "No contradiction queue generated yet."
   },
   sourceSnapshots: {
     gciFocusUniverse: { generatedAt: gciFocus.generatedAt, assetCount: gciFocus.investmentAssetCount, referenceIndicatorCount: gciFocus.referenceIndicatorCount },
