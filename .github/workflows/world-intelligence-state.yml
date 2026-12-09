@@ -1,6 +1,15 @@
 name: World Intelligence State
 
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "world-intelligence/**"
+      - "global-capital-intelligence/assets/data/**"
+      - "global-capital-intelligence/credit-cycle/data/**"
+      - "dai-quan-trac/assets/js/data.js"
+      - "dai-quan-trac/assets/js/scan.js"
+      - "knowledge-os/data/**"
   workflow_dispatch:
   schedule:
     - cron: "25 1 * * *"
@@ -37,6 +46,7 @@ jobs:
         run: node world-intelligence/scripts/build-world-state.mjs
 
       - name: Commit snapshot
+        if: github.event_name != 'pull_request'
         run: |
           if git diff --quiet -- world-intelligence/state/world-state.json; then
             echo "World State unchanged."
