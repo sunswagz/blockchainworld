@@ -50,9 +50,13 @@ jobs:
         run: |
           node --check world-intelligence/scripts/build-world-state.mjs
           node --check world-intelligence/scripts/ingest-events.mjs
+          node --check world-intelligence/scripts/build-event-index.mjs
 
       - name: Ingest normalized events
         run: node world-intelligence/scripts/ingest-events.mjs
+
+      - name: Build Entity Index and Contradiction Queue
+        run: node world-intelligence/scripts/build-event-index.mjs
 
       - name: Build World State
         run: node world-intelligence/scripts/build-world-state.mjs
