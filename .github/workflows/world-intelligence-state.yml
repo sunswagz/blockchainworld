@@ -42,6 +42,9 @@ jobs:
         with:
           node-version: 22
 
+      - name: Validate data contracts
+        run: node --test world-intelligence/tests/*.test.mjs
+
       - name: Build World State
         run: node world-intelligence/scripts/build-world-state.mjs
 
