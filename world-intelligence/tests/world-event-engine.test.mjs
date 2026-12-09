@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 const SOURCE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const makeSandbox = () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "wil-event-engine-"));
-  for (const relative of ["world-intelligence/scripts/ingest-events.mjs", "world-intelligence/scripts/build-event-index.mjs", "world-intelligence/config/focus-universe.json"]) {
+  for (const relative of ["world-intelligence/scripts/ingest-events.mjs", "world-intelligence/scripts/build-event-index.mjs", "world-intelligence/scripts/build-intelligence-packets.mjs", "world-intelligence/config/focus-universe.json"]) {
     const destination = path.join(root, relative);
     fs.mkdirSync(path.dirname(destination), { recursive: true });
     fs.copyFileSync(path.join(SOURCE_ROOT, relative), destination);
@@ -73,4 +73,14 @@ test("event index resolves Focus Universe tickers and only queues opposing impac
   assert.equal(queue.candidateCount, 1);
   assert.equal(queue.candidates[0].status, "needs_human_review");
   assert.equal(queue.candidates[0].evidenceRefs.length, 2);
+});
+
+test("intelligence packet builder emits all 23 assets and preserves empty-evidence meaning", () => {
+  const root = makeSandbox();
+  run(root, "world-intelligence/scripts/build-intelligence-packets.mjs");
+  const output = JSON.parse(fs.readFileSync(path.join(root, "world-intelligence/state/intelligence-packets.json"), "utf8"));
+  assert.equal(output.packets.length, 23);
+  assert.equal(output.summary.assetsWithEvents, 0);
+  assert.equal(output.policy.emptyPacketMeansNoQualifyingEventInLedgerNotNoRisk, true);
+  assert.equal(output.policy.noTradeExecution, true);
 });
