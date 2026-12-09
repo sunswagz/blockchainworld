@@ -33,6 +33,16 @@ WIL tái sử dụng các nguồn hiện hữu, không tạo collector trùng l�
 - Geopolitics: tái sử dụng Dai Quan Trắc theo đúng phạm vi nguồn và lăng kính của nó.
 - Knowledge: tái sử dụng Knowledge OS; không nhập nhằng dữ kiện nguồn với phân tích.
 
+### World Event Engine — V1 ingestion contract
+
+Collector hoặc analyst có thể đưa event đã chuẩn hóa vào `world-intelligence/inbox/*.jsonl` (mỗi dòng là một event theo `schemas/event.schema.json`).
+
+```bash
+node world-intelligence/scripts/ingest-events.mjs
+```
+
+Engine kiểm tra provenance, stance, entity, evidence và freshness; lưu revision vào append-only ledger `world-intelligence/state/events.jsonl`. Cùng một `event_id` và payload không bị ghi lặp; payload thay đổi tạo revision mới có `supersedes_hash`, không ghi đè lịch sử. Không có inbox thì engine không làm thay đổi ledger.
+
 ### Lệnh tạo World State
 
 ```bash
