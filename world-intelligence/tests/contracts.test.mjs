@@ -76,3 +76,15 @@ test("Event schema requires provenance, stance, evidence and explicit data quali
   assert.ok(schema.properties.evidence.minItems >= 1);
   assert.ok(schema.properties.quality.required.includes("freshness"));
 });
+
+test("Capital OS bridge contract is research-only and forbids execution or portfolio mutation", () => {
+  const bridge = readJson("world-intelligence/schemas/capital-os-bridge.schema.json");
+  const policy = bridge.properties.policy.properties;
+  assert.equal(policy.researchOnly.const, true);
+  assert.equal(policy.executionAllowed.const, false);
+  assert.equal(policy.portfolioMutationAllowed.const, false);
+  assert.equal(policy.fixedUniverseAssetCount.const, 23);
+  assert.ok(bridge.required.includes("researchCandidates"));
+  assert.ok(bridge.required.includes("riskContext"));
+  assert.ok(bridge.required.includes("dataHealth"));
+});
