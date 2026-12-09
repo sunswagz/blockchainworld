@@ -52,6 +52,7 @@ jobs:
           node --check world-intelligence/scripts/ingest-events.mjs
           node --check world-intelligence/scripts/build-event-index.mjs
           node --check world-intelligence/scripts/build-intelligence-packets.mjs
+          node --check world-intelligence/scripts/build-world-brief.mjs
 
       - name: Ingest normalized events
         run: node world-intelligence/scripts/ingest-events.mjs
@@ -61,6 +62,9 @@ jobs:
 
       - name: Build Evidence Packets
         run: node world-intelligence/scripts/build-intelligence-packets.mjs
+
+      - name: Build Daily and Weekly World Brief
+        run: node world-intelligence/scripts/build-world-brief.mjs
 
       - name: Build World State
         run: node world-intelligence/scripts/build-world-state.mjs
