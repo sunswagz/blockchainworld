@@ -9,20 +9,26 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Chốt charter và kiến trúc WIL.
 - [x] Khóa Focus Universe 23 mã và 3 reference indicators.
 - [x] Định nghĩa event contract.
-- [ ] Kiểm kê nguồn hiện có theo trạng thái active / blocked / stale / partial.
-- [ ] Viết validator cho universe và event schema.
+- [x] Kiểm kê sơ bộ các module và nguồn dữ liệu hiện hữu.
+- [x] Định nghĩa Source Registry.
+- [ ] Viết automated tests cho universe và event schema.
 
 **Cổng nghiệm thu:** 23/23 mã đúng; 20 cổ phiếu + 3 crypto; 3 chỉ báo tham chiếu tách riêng; không có mã tự thêm.
 
-## Phase 1 — Reuse existing intelligence
+## Phase 1 — Data Integration
 
-- [ ] Đọc và chuẩn hóa đầu ra Global Credit OS.
-- [ ] Đọc GCI: SEC filings/XBRL, ETFIQ daily flows, SEC 13F, asset profiles, strategic alerts.
-- [ ] Đọc trạng thái nguồn từ Dai Quan Trac.
-- [ ] Đọc Knowledge OS concepts/relations và giữ đúng stance labels.
-- [ ] Sinh một world-state snapshot duy nhất, không tạo collector trùng lặp.
+- [x] Đọc và lập inventory Global Credit OS / Credit Cycle.
+- [x] Đọc GCI: Focus Universe, asset profiles, SEC/Company Facts status, ETFIQ, 13F và strategic alerts.
+- [x] Đọc trạng thái dữ liệu Đài Quan Trắc.
+- [x] Đọc Knowledge OS và giữ đúng ranh giới source / author_claim / analysis / repo.
+- [x] Tạo Source Registry, phân biệt active / partial / blocked / not integrated.
+- [x] Tạo World State builder dùng snapshot hiện hữu, không tạo collector trùng lặp.
+- [ ] Chạy builder trong GitHub Actions và kiểm tra artifact đầu tiên.
+- [ ] Bổ sung data-health tests và freshness policy theo từng nguồn.
+- [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
+- [ ] Chọn/đánh giá nguồn chuyên ngành cho Energy, Semiconductor, Technology và Crypto on-chain.
 
-**Cổng nghiệm thu:** mỗi field có source, as-of và quality; dữ liệu stale không được trình bày như live; không diễn giải 13F/ETF sai bản chất.
+**Cổng nghiệm thu:** mỗi miền có trạng thái coverage; mỗi snapshot có source/as-of/status; dữ liệu stale hoặc thiếu không được trình bày như live; Focus Universe khớp tuyệt đối.
 
 ## Phase 2 — World Event Engine
 
@@ -65,15 +71,6 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [ ] Không kết nối execution trong WIL V1.
 
 **Cổng nghiệm thu:** WIL có thể tạo research candidate nhưng không thể tự đặt lệnh hoặc thay đổi danh mục.
-
-## Việc cần xử lý từ hệ hiện tại
-
-1. **SEC collector:** README GCI ghi nhận trạng thái 403/awaiting `SEC_USER_AGENT`; cần cấu hình User-Agent hợp lệ và kiểm tra request thật từ Actions trước khi coi filings/XBRL là fresh.
-2. **13F:** collector có thể đọc bộ dữ liệu chính thức, nhưng phải giữ nhãn delayed snapshot; không suy ra ngày giao dịch, short position hoặc hedge.
-3. **ETF flows:** ETFIQ daily fund-level net creations/redemptions có coverage một phần; phải giữ attribution, as-of date và coverage.
-4. **Macro:** tái sử dụng Global Credit OS và FRED/ALFRED; không tạo bản macro thứ hai có định nghĩa khác.
-5. **Equities realtime:** TradingView widget không phải API dữ liệu có thể tự lưu trữ; cần license/provider phù hợp trước khi xây stock-price backend.
-6. **Crypto:** Binance Spot hiện chỉ là phạm vi sàn/cặp được hỗ trợ, không phải dòng vốn ròng toàn thị trường.
 
 ## V1 Definition of Done
 
