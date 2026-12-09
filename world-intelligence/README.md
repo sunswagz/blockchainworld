@@ -47,6 +47,10 @@ Engine kiểm tra provenance, stance, entity, evidence và freshness; lưu revis
 
 Sau ingestion, workflow tạo entity index, contradiction candidate queue và evidence packets cho toàn bộ 23 tài sản. Các đánh giá impact trái chiều chỉ được đưa vào hàng đợi kiểm tra, không tự động kết luận nguồn nào sai. Evidence packet giữ nguyên citation, stance, freshness, phản chứng và điều kiện vô hiệu nếu nguồn cung cấp; phần thiếu được ghi rõ.
 
+### World Brief V1
+
+Workflow tạo `world-intelligence/state/briefs/latest.json` và bản lưu theo ngày. Daily brief giới hạn tối đa 5 event trong 24 giờ; weekly brief tổng hợp 7 ngày và impact map cho 23 tài sản. Xếp hạng theo materiality, confidence và publication time; không suy ra xác suất giá. Nếu ledger không có event đủ điều kiện, báo cáo nói rõ chưa có bằng chứng mới từ dữ liệu đã ingest, không kết luận thế giới không có thay đổi.
+
 ### Lệnh tạo World State
 
 ```bash
