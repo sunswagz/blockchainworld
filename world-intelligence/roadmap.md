@@ -39,7 +39,7 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [ ] Change detection so với baseline.
 - [ ] Contradiction queue khi nguồn xung đột.
 
-**Cổng nghiệm thu:** chạy lại cùng một payload không sinh event trùng; revision tạo version mới; không ghi đè lịch sử.
+**Cổng nghiệm thu:** chạy lại cùng một payload không sinh event trùng; revision tạo version mới; không ghi đè lịch sử. Phần ingestion/revision đã có implementation; entity resolution, change detection và contradiction queue vẫn đang chờ.
 
 ## Phase 3 — Intelligence Synthesis
 
