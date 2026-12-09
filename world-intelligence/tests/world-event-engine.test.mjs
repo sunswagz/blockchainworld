@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 const SOURCE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const makeSandbox = () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "wil-event-engine-"));
-  for (const relative of ["world-intelligence/scripts/ingest-events.mjs", "world-intelligence/scripts/build-event-index.mjs", "world-intelligence/scripts/build-intelligence-packets.mjs", "world-intelligence/config/focus-universe.json"]) {
+  for (const relative of ["world-intelligence/scripts/ingest-events.mjs", "world-intelligence/scripts/build-event-index.mjs", "world-intelligence/scripts/build-intelligence-packets.mjs", "world-intelligence/scripts/build-world-brief.mjs", "world-intelligence/config/focus-universe.json"]) {
     const destination = path.join(root, relative);
     fs.mkdirSync(path.dirname(destination), { recursive: true });
     fs.copyFileSync(path.join(SOURCE_ROOT, relative), destination);
@@ -83,4 +83,14 @@ test("intelligence packet builder emits all 23 assets and preserves empty-eviden
   assert.equal(output.summary.assetsWithEvents, 0);
   assert.equal(output.policy.emptyPacketMeansNoQualifyingEventInLedgerNotNoRisk, true);
   assert.equal(output.policy.noTradeExecution, true);
+});
+
+test("World Brief explicitly reports no material change when the event ledger is empty", () => {
+  const root = makeSandbox();
+  run(root, "world-intelligence/scripts/build-world-brief.mjs");
+  const output = JSON.parse(fs.readFileSync(path.join(root, "world-intelligence/state/briefs/latest.json"), "utf8"));
+  assert.equal(output.status, "no_material_change_detected_from_ingested_events");
+  assert.equal(output.daily.items.length, 0);
+  assert.equal(output.policy.noQualifyingEventDoesNotMeanNoRisk, true);
+  assert.match(output.executiveMessage, /Chưa có bằng chứng mới/);
 });
