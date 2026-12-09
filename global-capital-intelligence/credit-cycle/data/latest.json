@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T18:51:53.714Z",
+  "updatedAt": "2026-12-09T11:44:25.649Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -17948,9 +17948,13 @@
         {
           "date": "2026-12-04",
           "value": 4.79
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.79
         }
       ],
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-07",
       "status": "ok",
       "error": null
     },
@@ -29886,9 +29890,13 @@
         {
           "date": "2026-12-04",
           "value": 4.85
+        },
+        {
+          "date": "2026-12-07",
+          "value": 4.84
         }
       ],
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-07",
       "status": "ok",
       "error": null
     },
@@ -41824,9 +41832,13 @@
         {
           "date": "2026-12-04",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.01
         }
       ],
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-07",
       "status": "ok",
       "error": null
     },
@@ -53762,9 +53774,13 @@
         {
           "date": "2026-12-04",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-07",
+          "value": 5.37
         }
       ],
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-07",
       "status": "ok",
       "error": null
     },
@@ -65700,9 +65716,13 @@
         {
           "date": "2026-12-04",
           "value": 2.9
+        },
+        {
+          "date": "2026-12-07",
+          "value": 2.89
         }
       ],
-      "lastUpdated": "2026-12-04",
+      "lastUpdated": "2026-12-07",
       "status": "ok",
       "error": null
     },
@@ -77642,9 +77662,13 @@
         {
           "date": "2026-12-07",
           "value": 2.12
+        },
+        {
+          "date": "2026-12-08",
+          "value": 2.13
         }
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "ok",
       "error": null
     },
@@ -90744,9 +90768,13 @@
         {
           "date": "2026-12-07",
           "value": 0.22
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.18
         }
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "ok",
       "error": null
     },
@@ -102686,9 +102714,13 @@
         {
           "date": "2026-12-07",
           "value": 0.64
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.64
         }
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "ok",
       "error": null
     },
@@ -156100,9 +156132,13 @@
         {
           "date": "2026-12-07",
           "value": 0.686
+        },
+        {
+          "date": "2026-12-08",
+          "value": 0.481
         }
       ],
-      "lastUpdated": "2026-12-07",
+      "lastUpdated": "2026-12-08",
       "status": "ok",
       "error": null
     },
