@@ -64,7 +64,7 @@ byDomain.financial.alerts = {
   watchItemCount: alerts.watchItems.length
 };
 byDomain.crypto.marketDataScope = "Binance Spot only; not whole-market or on-chain net flows";
-byDomain.knowledge.assetProfileCount = Array.isArray(assetProfiles.assets) ? assetProfiles.assets.length : null;
+byDomain.knowledge.assetProfileCount = Array.isArray(assetProfiles.profiles) ? assetProfiles.profiles.length : (assetProfiles.profileCount ?? null);
 
 const dataQualityWarnings = [];
 if (secGateBlocked) dataQualityWarnings.push("SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.");
