@@ -11,7 +11,7 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Định nghĩa event contract.
 - [x] Kiểm kê sơ bộ các module và nguồn dữ liệu hiện hữu.
 - [x] Định nghĩa Source Registry.
-- [ ] Viết automated tests cho universe và event schema.
+- [x] Viết automated tests cho universe và event schema.
 
 **Cổng nghiệm thu:** 23/23 mã đúng; 20 cổ phiếu + 3 crypto; 3 chỉ báo tham chiếu tách riêng; không có mã tự thêm.
 
@@ -32,14 +32,14 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 
 ## Phase 2 — World Event Engine
 
-- [ ] Chuẩn hóa event/observation.
-- [ ] Khử trùng lặp theo source ID + entity + event date + content hash.
-- [ ] Lưu append-only history.
-- [ ] Entity resolution theo ticker/CIK/issuer/protocol/chain.
-- [ ] Change detection so với baseline.
-- [ ] Contradiction queue khi nguồn xung đột.
+- [x] Chuẩn hóa event/observation bằng event contract + JSONL ingestion.
+- [x] Khử trùng lặp theo event_id + canonical payload hash; cùng payload không ghi lặp.
+- [x] Lưu append-only history; thay đổi payload tạo revision mới và supersedes_hash.
+- [x] Entity resolution V1 cho ticker thuộc Focus Universe; entity ngoài universe dùng ID chuẩn hóa, chưa có issuer/CIK/protocol master registry.
+- [x] Change detection V1 qua event revision và payload hash; chưa đánh giá độ mới về mặt ngữ nghĩa.
+- [x] Contradiction candidate queue cho đánh giá impact trái chiều cùng entity/domain/event_type trong cửa sổ 45 ngày; luôn yêu cầu con người xem xét.
 
-**Cổng nghiệm thu:** chạy lại cùng một payload không sinh event trùng; revision tạo version mới; không ghi đè lịch sử. Phần ingestion/revision đã có implementation; entity resolution, change detection và contradiction queue vẫn đang chờ.
+**Cổng nghiệm thu:** chạy lại cùng một payload không sinh event trùng; revision tạo version mới; không ghi đè lịch sử. Ingestion, revision, Focus ticker resolution, event change detection và contradiction candidate queue đã có implementation; automated tests được bổ sung để kiểm tra dedup, revision và đối chiếu.
 
 ## Phase 3 — Intelligence Synthesis
 
