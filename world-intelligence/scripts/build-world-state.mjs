@@ -24,6 +24,8 @@ const eventLedger = fs.existsSync(eventLedgerPath)
   : [];
 const eventIndexPath = path.join(ROOT, "world-intelligence/state/event-index.json");
 const contradictionQueuePath = path.join(ROOT, "world-intelligence/state/contradiction-queue.json");
+const intelligencePacketsPath = path.join(ROOT, "world-intelligence/state/intelligence-packets.json");
+const intelligencePackets = fs.existsSync(intelligencePacketsPath) ? JSON.parse(fs.readFileSync(intelligencePacketsPath, "utf8")) : null;
 const eventIndex = fs.existsSync(eventIndexPath) ? JSON.parse(fs.readFileSync(eventIndexPath, "utf8")) : null;
 const contradictionQueue = fs.existsSync(contradictionQueuePath) ? JSON.parse(fs.readFileSync(contradictionQueuePath, "utf8")) : null;
 const latestEventRevisions = new Map();
@@ -115,7 +117,10 @@ const result = {
     lastIngestedAt: eventLedger.at(-1)?.ingested_at ?? null,
     indexedEntityCount: eventIndex?.entityCount ?? 0,
     contradictionCandidateCount: contradictionQueue?.candidateCount ?? 0,
-    contradictionQueuePolicy: contradictionQueue?.policy ?? "No contradiction queue generated yet."
+    contradictionQueuePolicy: contradictionQueue?.policy ?? "No contradiction queue generated yet.",
+    intelligencePacketAssetCount: intelligencePackets?.packets?.length ?? 0,
+    assetsWithEvidence: intelligencePackets?.summary?.assetsWithEvents ?? 0,
+    linkedLatestEvents: intelligencePackets?.summary?.totalLatestEventsLinked ?? 0
   },
   sourceSnapshots: {
     gciFocusUniverse: { generatedAt: gciFocus.generatedAt, assetCount: gciFocus.investmentAssetCount, referenceIndicatorCount: gciFocus.referenceIndicatorCount },
