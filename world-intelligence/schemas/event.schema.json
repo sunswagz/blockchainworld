@@ -70,6 +70,8 @@
       }
     },
     "counter_evidence": {"type":"array","items":{"type":"string"}},
+    "invalidation_conditions": {"type":"array","items":{"type":"string"}},
+    "causal_chain": {"type":"array","items":{"type":"object","additionalProperties":false,"required":["from_entity","to_entity","mechanism","stance"],"properties":{"from_entity":{"type":"string"},"to_entity":{"type":"string"},"mechanism":{"type":"string"},"stance":{"enum":["fact","interpretation","hypothesis"]}}}},
     "quality": {
       "type":"object",
       "additionalProperties":false,
