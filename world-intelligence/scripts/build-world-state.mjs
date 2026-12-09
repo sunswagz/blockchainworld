@@ -66,6 +66,13 @@ byDomain.financial.alerts = {
 byDomain.crypto.marketDataScope = "Binance Spot only; not whole-market or on-chain net flows";
 byDomain.knowledge.assetProfileCount = Array.isArray(assetProfiles.assets) ? assetProfiles.assets.length : null;
 
+const dataQualityWarnings = [];
+if (secGateBlocked) dataQualityWarnings.push("SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.");
+if (etf.selectedCoverage?.missingTickers?.length) dataQualityWarnings.push(`ETFIQ daily-flow coverage is partial; ${etf.selectedCoverage.missingTickers.length} selected tickers are missing.`);
+dataQualityWarnings.push("Energy domain has focus assets but no integrated generation/grid/power dataset yet.");
+dataQualityWarnings.push("Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.");
+dataQualityWarnings.push("Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed.");
+
 const result = {
   schemaVersion: 1,
   generatedAt: now,
@@ -89,13 +96,7 @@ const result = {
     capitalAlerts: { generatedAt: alerts.generatedAt, status: alerts.status, dataAsOf: alerts.dataAsOf, signalCount: alerts.signals.length, watchItemCount: alerts.watchItems.length }
   },
   domains: byDomain,
-  dataQualityWarnings: [
-    ...(secGateBlocked ? ["SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence."] : []),
-    ...(etf.selectedCoverage?.missingTickers?.length ? [`ETFIQ daily-flow coverage is partial; ${etf.selectedCoverage.missingTickers.length} selected tickers are missing.`] : []),
-    ["energy"].includes("energy") ? ["Energy domain has focus assets but no integrated generation/grid/power dataset yet."] : [],
-    ["semiconductor"].includes("semiconductor") ? ["Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets."] : [],
-    ["crypto"].includes("crypto") ? ["Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed."] : []
-  ].flat(),
+  dataQualityWarnings,
   disclaimer: "This is a source-integration and coverage snapshot, not a live market forecast or investment recommendation."
 };
 
