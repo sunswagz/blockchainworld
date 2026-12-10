@@ -1,0 +1,166 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "World Intelligence Brain Output V1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "generatedAt",
+    "status",
+    "executiveSummary",
+    "counts",
+    "assetAssessments",
+    "crossDomainClusters",
+    "contradictions",
+    "reviewQueue",
+    "dataHealth",
+    "policy",
+    "llmReviewContract"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "generatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "status": {
+      "enum": [
+        "evidence_available_for_review",
+        "awaiting_verified_events"
+      ]
+    },
+    "executiveSummary": {
+      "type": "string"
+    },
+    "counts": {
+      "type": "object",
+      "required": [
+        "focusAssets",
+        "assetsWithEvents",
+        "latestEvents",
+        "explicitCausalEdges",
+        "crossDomainCoOccurrences",
+        "unresolvedContradictions",
+        "eventsNeedingReview"
+      ],
+      "properties": {
+        "focusAssets": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "assetsWithEvents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "latestEvents": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "explicitCausalEdges": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "crossDomainCoOccurrences": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unresolvedContradictions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "eventsNeedingReview": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "assetAssessments": {
+      "type": "array",
+      "minItems": 23,
+      "maxItems": 23,
+      "items": {
+        "type": "object",
+        "required": [
+          "asset",
+          "status",
+          "eventCount",
+          "evidencePackets",
+          "explicitCausalEdges"
+        ],
+        "properties": {
+          "asset": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          },
+          "eventCount": {
+            "type": "integer"
+          },
+          "evidencePackets": {
+            "type": "array"
+          },
+          "explicitCausalEdges": {
+            "type": "array"
+          }
+        }
+      }
+    },
+    "crossDomainClusters": {
+      "type": "array"
+    },
+    "contradictions": {
+      "type": "array"
+    },
+    "reviewQueue": {
+      "type": "array"
+    },
+    "dataHealth": {
+      "type": "object"
+    },
+    "policy": {
+      "type": "object",
+      "required": [
+        "fixedUniverseAssetCount",
+        "executionAllowed",
+        "portfolioMutationAllowed",
+        "researchOnly"
+      ],
+      "properties": {
+        "fixedUniverseAssetCount": {
+          "const": 23
+        },
+        "executionAllowed": {
+          "const": false
+        },
+        "portfolioMutationAllowed": {
+          "const": false
+        },
+        "researchOnly": {
+          "const": true
+        }
+      }
+    },
+    "llmReviewContract": {
+      "type": "object",
+      "required": [
+        "required",
+        "mode",
+        "instruction"
+      ],
+      "properties": {
+        "required": {
+          "const": true
+        },
+        "mode": {
+          "type": "string"
+        },
+        "instruction": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
