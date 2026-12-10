@@ -13,6 +13,7 @@ const eventIndex = readOptional("world-intelligence/state/event-index.json");
 const contradictionQueue = readOptional("world-intelligence/state/contradiction-queue.json");
 const brief = readOptional("world-intelligence/state/briefs/latest.json");
 const sourceHealth = readOptional("world-intelligence/state/source-health.json");
+const brain = readOptional("world-intelligence/state/intelligence-brain.json");
 if (!packets || packets.packets?.length !== 23) throw new Error("Capital bridge requires complete 23-asset intelligence packets");
 const candidates = [];
 for (const packet of packets.packets) {
@@ -54,7 +55,10 @@ const output = {
     unresolvedContradictionCandidates: contradictionQueue?.candidateCount ?? 0,
     contradictionPolicy: contradictionQueue?.policy ?? "No contradiction queue available.",
     eventCount: packets.summary.totalLatestEventsLinked,
-    briefStatus: brief?.status ?? "not_available"
+    briefStatus: brief?.status ?? "not_available",
+    intelligenceBrainStatus: brain?.status ?? "not_available",
+    intelligenceReviewQueueCount: brain?.counts?.eventsNeedingReview ?? 0,
+    crossDomainCoOccurrencesForReview: brain?.counts?.crossDomainCoOccurrences ?? 0
   },
   dataHealth: {
     worldStateStatus: worldState?.status ?? "not_available",
@@ -62,7 +66,8 @@ const output = {
     sourceHealth: sourceHealth?.summary ?? null,
     sourceChecks: sourceHealth?.checks ?? [],
     missingOrPartialDomains: Object.entries(worldState?.domains ?? {}).filter(([, value]) => value.coverage !== "active_foundation" && value.coverage !== "complete").map(([domain, value]) => ({ domain, coverage: value.coverage, gaps: value.gaps ?? [] })),
-    entityCount: eventIndex?.entityCount ?? 0
+    entityCount: eventIndex?.entityCount ?? 0,
+    intelligenceBrainStatus: brain?.status ?? "not_available"
   }
 };
 const outputPath = path.join(ROOT, "world-intelligence/state/capital-os-bridge.json");
