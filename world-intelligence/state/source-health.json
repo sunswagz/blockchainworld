@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:20:48.377Z",
+  "generatedAt": "2026-12-10T22:24:27.890Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
@@ -29,7 +29,7 @@
     {
       "sourceId": "etfiq-daily-flows",
       "observedAt": "2026-12-09T00:10:49.699Z",
-      "ageDays": 1.92,
+      "ageDays": 1.93,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -54,7 +54,7 @@
     {
       "sourceId": "capital-alerts",
       "observedAt": "2026-12-09T00:39:34.924Z",
-      "ageDays": 1.9,
+      "ageDays": 1.91,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",

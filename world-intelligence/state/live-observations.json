@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:20:47.131Z",
+  "generatedAt": "2026-12-10T22:24:26.476Z",
   "policy": {
     "observationOnly": true,
     "noSyntheticValues": true,
@@ -17,7 +17,7 @@
       "domain": "macro",
       "provider": "Federal Reserve Bank of St. Louis FRED",
       "status": "unavailable",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "error": "No observations for UNRATE"
     },
     {
@@ -25,7 +25,7 @@
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "asOf": null,
       "aggregateCirculatingUsd": 282496549482.37024,
       "assetCount": 364,
@@ -617,7 +617,7 @@
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "chainCount": 283,
       "totalReportedTvlUsd": 59423337753.27765,
       "topChains": [
@@ -728,28 +728,28 @@
       "domain": "crypto",
       "provider": "CoinGecko public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "assets": [
         {
           "symbol": "BTC",
-          "usd": 47364,
-          "usd_market_cap": 952984695368.9247,
-          "usd_24h_vol": 32155442949.9308,
-          "usd_24h_change": -5.643566593714654
+          "usd": 47371,
+          "usd_market_cap": 953350380401.7087,
+          "usd_24h_vol": 30906251471.038647,
+          "usd_24h_change": -5.636474518535598
         },
         {
           "symbol": "ETH",
-          "usd": 1461.51,
-          "usd_market_cap": 178738304510.78076,
-          "usd_24h_vol": 9346386095.14896,
-          "usd_24h_change": -2.986892509776176
+          "usd": 1460.75,
+          "usd_market_cap": 178709797171.56708,
+          "usd_24h_vol": 8894376019.59998,
+          "usd_24h_change": -3.0749851739616583
         },
         {
           "symbol": "OKB",
-          "usd": 80.83,
-          "usd_market_cap": 1697530320.3206694,
-          "usd_24h_vol": 21835413.330920193,
-          "usd_24h_change": -3.6352953602872384
+          "usd": 80.91,
+          "usd_market_cap": 1697697861.734376,
+          "usd_24h_vol": 21600259.972621046,
+          "usd_24h_change": -4.1524743311662755
         }
       ]
     },
@@ -758,7 +758,7 @@
       "domain": "energy",
       "provider": "US Energy Information Administration API",
       "status": "unavailable",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "error": "EIA_API_KEY not configured"
     },
     {
@@ -766,7 +766,7 @@
       "domain": "technology",
       "provider": "SEC EDGAR",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:20:47.131Z",
+      "retrievedAt": "2026-12-10T22:24:26.476Z",
       "matchedCompanies": 20,
       "companies": [
         {
