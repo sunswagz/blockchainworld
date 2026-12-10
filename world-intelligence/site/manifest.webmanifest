@@ -1,0 +1,10 @@
+{
+  "name": "World Intelligence — Capital OS",
+  "short_name": "World Intel",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "lang": "vi"
+}
