@@ -1,0 +1,19 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+const ROOT=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"../..");
+const read=(p)=>JSON.parse(fs.readFileSync(path.join(ROOT,p),"utf8"));
+test("freshness policy defines explicit monitoring thresholds without claiming provider SLAs",()=>{
+ const p=read("world-intelligence/config/freshness-policy.json");
+ assert.equal(p.version,1);
+ assert.equal(p.never_infer_live_from_workflow_success,true);
+ assert.ok(p.max_snapshot_age_days["global-credit-os"]>0);
+ assert.ok(p.max_snapshot_age_days["etfiq-daily-flows"]>0);
+ assert.equal(p.delayed_sources["sec-13f"].freshness,"delayed_by_design");
+});
+test("source health monitor covers integrated and missing critical domains",()=>{
+ const s=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/build-source-health.mjs"),"utf8");
+ for(const id of ["global-credit-os","etfiq-daily-flows","capital-alerts","sec-13f","energy-grid-power","semiconductor-capacity-hbm","crypto-onchain-flows"]) assert.ok(s.includes(id),`Missing health check: ${id}`);
+});
