@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:24:27.890Z",
+  "generatedAt": "2026-12-10T22:27:02.667Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
@@ -16,7 +16,7 @@
     {
       "sourceId": "global-credit-os",
       "observedAt": "2026-12-09T11:44:25.649Z",
-      "ageDays": 1.44,
+      "ageDays": 1.45,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
@@ -135,7 +135,7 @@
       "status": "unavailable",
       "seriesCount": 0,
       "asOf": null,
-      "note": "No observations for UNRATE"
+      "note": "Only 0/14 FRED series available; minimum 8 required"
     }
   ],
   "guardrails": [

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T22:24:26.476Z",
+  "generatedAt": "2026-12-10T22:27:01.708Z",
   "policy": {
     "observationOnly": true,
     "noSyntheticValues": true,
@@ -17,15 +17,15 @@
       "domain": "macro",
       "provider": "Federal Reserve Bank of St. Louis FRED",
       "status": "unavailable",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
-      "error": "No observations for UNRATE"
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
+      "error": "Only 0/14 FRED series available; minimum 8 required"
     },
     {
       "sourceId": "defillama-stablecoins",
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
       "asOf": null,
       "aggregateCirculatingUsd": 282496549482.37024,
       "assetCount": 364,
@@ -617,108 +617,108 @@
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
-      "chainCount": 283,
-      "totalReportedTvlUsd": 59423337753.27765,
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
+      "chainCount": 281,
+      "totalReportedTvlUsd": 59262127956.83796,
       "topChains": [
         {
           "name": "Ethereum",
-          "tvlUsd": 32483875801.267834,
+          "tvlUsd": 32355816220.807964,
           "tokenSymbol": "ETH"
         },
         {
           "name": "Solana",
-          "tvlUsd": 4097787634.9002013,
+          "tvlUsd": 4086640348.3636184,
           "tokenSymbol": "SOL"
         },
         {
           "name": "Tron",
-          "tvlUsd": 3840951470.41129,
+          "tvlUsd": 3840923794.341294,
           "tokenSymbol": "TRX"
         },
         {
           "name": "Base",
-          "tvlUsd": 3760308950.6600575,
+          "tvlUsd": 3758599946.2057924,
           "tokenSymbol": null
         },
         {
           "name": "BSC",
-          "tvlUsd": 3610663988.9452977,
+          "tvlUsd": 3612266305.2195377,
           "tokenSymbol": "BNB"
         },
         {
           "name": "Hyperliquid L1",
-          "tvlUsd": 2164794149.946364,
+          "tvlUsd": 2155838004.321041,
           "tokenSymbol": "HYPE"
         },
         {
           "name": "Arbitrum",
-          "tvlUsd": 1063205990.2132894,
+          "tvlUsd": 1060540177.836373,
           "tokenSymbol": "ARB"
         },
         {
           "name": "Robinhood Chain",
-          "tvlUsd": 931234197.8744044,
+          "tvlUsd": 930682488.587551,
           "tokenSymbol": null
         },
         {
           "name": "Monad",
-          "tvlUsd": 644480636.3135136,
+          "tvlUsd": 645008628.7753762,
           "tokenSymbol": "MON"
         },
         {
           "name": "Polygon",
-          "tvlUsd": 613638444.2416036,
+          "tvlUsd": 609880340.9905963,
           "tokenSymbol": "POL"
         },
         {
           "name": "Ink",
-          "tvlUsd": 596672056.5428988,
+          "tvlUsd": 596391639.6639365,
           "tokenSymbol": null
         },
         {
           "name": "Bitcoin",
-          "tvlUsd": 579078581.5837132,
+          "tvlUsd": 579832086.0887434,
           "tokenSymbol": "BTC"
         },
         {
           "name": "Arc",
-          "tvlUsd": 556657872.1846131,
+          "tvlUsd": 556616530.2673485,
           "tokenSymbol": null
         },
         {
           "name": "Anubis",
-          "tvlUsd": 433329279.33477503,
+          "tvlUsd": 433401378.18254447,
           "tokenSymbol": null
         },
         {
           "name": "Avalanche",
-          "tvlUsd": 402750066.02100515,
+          "tvlUsd": 400233984.76749593,
           "tokenSymbol": "AVAX"
         },
         {
           "name": "OP Mainnet",
-          "tvlUsd": 365856478.92875284,
+          "tvlUsd": 365632346.64220846,
           "tokenSymbol": "OP"
         },
         {
           "name": "Plasma",
-          "tvlUsd": 348182685.89742655,
+          "tvlUsd": 348295480.4133934,
           "tokenSymbol": "XPL"
         },
         {
           "name": "Sui",
-          "tvlUsd": 331042060.5196315,
+          "tvlUsd": 329842304.9378607,
           "tokenSymbol": "SUI"
         },
         {
           "name": "Stable",
-          "tvlUsd": 303106508.3783958,
+          "tvlUsd": 301559084.41513187,
           "tokenSymbol": "STABLE"
         },
         {
           "name": "X Layer",
-          "tvlUsd": 275287777.2364251,
+          "tvlUsd": 275027431.41944206,
           "tokenSymbol": "OKB"
         }
       ]
@@ -728,28 +728,28 @@
       "domain": "crypto",
       "provider": "CoinGecko public API",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
       "assets": [
         {
           "symbol": "BTC",
-          "usd": 47371,
-          "usd_market_cap": 953350380401.7087,
-          "usd_24h_vol": 30906251471.038647,
-          "usd_24h_change": -5.636474518535598
+          "usd": 47425,
+          "usd_market_cap": 954329467013.8384,
+          "usd_24h_vol": 32201365863.33597,
+          "usd_24h_change": -5.641204548862873
         },
         {
           "symbol": "ETH",
-          "usd": 1460.75,
-          "usd_market_cap": 178709797171.56708,
-          "usd_24h_vol": 8894376019.59998,
-          "usd_24h_change": -3.0749851739616583
+          "usd": 1462.92,
+          "usd_market_cap": 178902054350.24542,
+          "usd_24h_vol": 9346739789.012999,
+          "usd_24h_change": -3.001119216369576
         },
         {
           "symbol": "OKB",
-          "usd": 80.91,
-          "usd_market_cap": 1697697861.734376,
-          "usd_24h_vol": 21600259.972621046,
-          "usd_24h_change": -4.1524743311662755
+          "usd": 81.05,
+          "usd_market_cap": 1701834559.9942179,
+          "usd_24h_vol": 21493934.097751226,
+          "usd_24h_change": -3.64175239500307
         }
       ]
     },
@@ -758,7 +758,7 @@
       "domain": "energy",
       "provider": "US Energy Information Administration API",
       "status": "unavailable",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
       "error": "EIA_API_KEY not configured"
     },
     {
@@ -766,7 +766,7 @@
       "domain": "technology",
       "provider": "SEC EDGAR",
       "status": "available",
-      "retrievedAt": "2026-12-10T22:24:26.476Z",
+      "retrievedAt": "2026-12-10T22:27:01.708Z",
       "matchedCompanies": 20,
       "companies": [
         {
