@@ -28,7 +28,9 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] CI xanh: 10/10 tests; syntax check và toàn bộ builders chạy thành công trên GitHub Actions.
 - [x] Runner đã sinh World State cho 23 tài sản/8 miền, event index, evidence packets, daily/weekly brief và Capital OS bridge.
 - [ ] Nạp event inbox từ collector có provenance và xác minh dữ liệu live; lượt CI hiện tại không có event inbox nên 0/23 tài sản có event.
-- [ ] Bổ sung data-health tests và freshness policy theo từng nguồn.
+- [x] Bổ sung freshness policy theo từng nguồn và Source Health monitor cho snapshot macro, ETF, capital alerts, SEC/13F cùng các miền chưa tích hợp.
+- [x] Đưa source-health summary và từng source check vào Capital OS Bridge để downstream nhìn thấy dữ liệu stale/blocked/missing.
+- [ ] Bổ sung kiểm thử freshness theo timestamp cố định và data-health integration tests.
 - [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
 - [ ] Chọn/đánh giá nguồn chuyên ngành cho Energy, Semiconductor, Technology và Crypto on-chain.
 
