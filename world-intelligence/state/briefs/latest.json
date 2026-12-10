@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T22:20:48.237Z",
+  "status": "no_material_change_detected_from_ingested_events",
+  "policy": {
+    "maxDailyItems": 5,
+    "ranking": "materiality, confidence, then publication time; not a price prediction",
+    "noTradeExecution": true,
+    "noQualifyingEventDoesNotMeanNoRisk": true
+  },
+  "executiveMessage": "Chưa có thay đổi đủ điều kiện được ghi nhận trong dữ liệu đã ingest. Chưa có bằng chứng mới từ ledger; chưa cần hành động chỉ dựa trên sự im lặng của dữ liệu.",
+  "daily": {
+    "windowHours": 24,
+    "qualifyingEventCount": 0,
+    "items": []
+  },
+  "weekly": {
+    "windowDays": 7,
+    "qualifyingEventCount": 0,
+    "items": [],
+    "focusUniverseImpact": {
+      "NVDA": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "AMD": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "TSM": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "ASML": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "MU": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "KLAC": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "AMAT": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "LRCX": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "MSFT": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "AMZN": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "AAPL": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "IBM": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "IONQ": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "CEG": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "VST": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "GEV": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "PLTR": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "CRWD": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "PANW": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "MP": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "BTC": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "ETH": {
+        "eventCount": 0,
+        "eventIds": []
+      },
+      "OKB": {
+        "eventCount": 0,
+        "eventIds": []
+      }
+    }
+  },
+  "dataWarnings": [
+    "Không có event đủ điều kiện được công bố trong 24 giờ qua theo ledger hiện tại; điều này không chứng minh thế giới không có thay đổi."
+  ]
+}
