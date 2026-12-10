@@ -39,13 +39,18 @@ const fredSeries = [
 ];
 const jobs=[];
 jobs.push(capture("fred-core-macro","macro","Federal Reserve Bank of St. Louis FRED",async()=>{
- const series=await Promise.all(fredSeries.map(async([id,label,unit,cadence])=>{
-  const rows=parseCsv(await getText(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`));
-  const latest=rows.slice(-3).map(row=>({date:row.observation_date,value:Number(row.value)}));
-  if(!latest.length)throw new Error(`No observations for ${id}`);
-  return{id,label,unit,cadence,latest};
+ const fetched=await Promise.all(fredSeries.map(async([id,label,unit,cadence])=>{
+  try{
+   const rows=parseCsv(await getText(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`));
+   const latest=rows.slice(-3).map(row=>({date:row.observation_date,value:Number(row.value)}));
+   if(!latest.length)throw new Error(`No observations for ${id}`);
+   return{id,label,unit,cadence,status:"available",latest};
+  }catch(error){return{id,label,unit,cadence,status:"unavailable",error:String(error.message??error)}}
  }));
- return{asOf:series.map(x=>x.latest.at(-1).date).sort().at(-1),series};
+ const series=fetched.filter(x=>x.status==="available");
+ const failedSeries=fetched.filter(x=>x.status==="unavailable");
+ if(series.length<8)throw new Error(`Only ${series.length}/${fredSeries.length} FRED series available; minimum 8 required`);
+ return{asOf:series.map(x=>x.latest.at(-1).date).sort().at(-1),expectedSeriesCount:fredSeries.length,series,failedSeries};
 }));
 jobs.push(capture("defillama-stablecoins","crypto","DefiLlama public API",async()=>{
  const data=await getJson("https://stablecoins.llama.fi/stablecoins?includePrices=false");
