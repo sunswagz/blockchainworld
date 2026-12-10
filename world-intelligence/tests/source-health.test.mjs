@@ -45,3 +45,9 @@ test("FRED collector preserves partial series failures instead of discarding the
  assert.ok(collector.includes("failedSeries"));
  assert.ok(collector.includes("minimum 8 required"));
 });
+
+test("FRED CSV parser accepts the provider's series-specific value column",()=>{
+ const collector=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/collect-live-sources.mjs"),"utf8");
+ assert.ok(collector.includes('header.find((key) => key !== "observation_date")'));
+ assert.ok(collector.includes("row[valueKey]"));
+});
