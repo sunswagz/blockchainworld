@@ -62,13 +62,17 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Hỗ trợ counter_evidence và invalidation_conditions; packet đánh dấu thiếu thay vì tự bịa.
 - [x] Giữ materiality và confidence thành hai trường riêng; không suy ra xác suất giá.
 - [x] Giữ citation, published_at, observed_at, retrieved_at và quality trong evidence packet.
-- [ ] Xây synthesis/LLM reviewer để đánh giá quan hệ nhân quả đa sự kiện, không chỉ gom sự kiện được khai báo.
+- [x] Xây deterministic Intelligence Brain: 23 asset assessments, explicit causal edges, cross-domain co-occurrence candidates, contradiction queue và evidence review queue.
+- [x] Tách co-occurrence khỏi causation; mọi cạnh nhân quả giữ nguyên stance fact/interpretation/hypothesis từ event gốc.
+- [x] Đưa trạng thái Brain, review queue và cross-domain candidates vào World Brief, Dashboard và Capital OS risk context.
+- [ ] Kết nối LLM reviewer thật để đánh giá đa sự kiện và trả về structured claims; hiện workflow chỉ tạo review contract, chưa gọi model/API và không phát sinh chi phí API.
 
 **Cổng nghiệm thu:** evidence packet và causal edges có schema; mọi event giữ citation và stance; causal synthesis đa sự kiện và kiểm định độc lập vẫn là phần còn lại.
 
 ## Phase 4 — Daily & Weekly Brief
 
 - [x] Daily World Brief: tối đa 5 event đủ điều kiện trong 24 giờ, xếp theo materiality/confidence/time.
+- [x] Gắn Intelligence Brain summary, số tài sản có bằng chứng và review queue vào JSON/Markdown brief.
 - [x] Render báo cáo Markdown dễ đọc: `latest.md` và bản lưu theo ngày, kèm evidence, counter-evidence, invalidation conditions, cảnh báo và bảng tác động 23 tài sản.
 - [x] Focus Universe impact map: 23 tài sản; ghi event liên kết và số lượng theo từng mã.
 - [x] Weekly summary: cửa sổ 7 ngày và evidence packets liên quan.
@@ -83,6 +87,7 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Tạo Capital OS bridge contract với research_candidates, risk_context và data_health.
 - [x] Export research candidates có điều kiện lọc quality/materiality/confidence/freshness; không tự sinh candidate khi thiếu evidence.
 - [x] Đóng cứng execution_allowed=false và portfolio_mutation_allowed=false.
+- [x] Đưa Brain status, review backlog và cross-domain co-occurrences vào riskContext của Capital OS Bridge (read-only).
 - [ ] Gắn consumer adapter thật vào Alpha Factory / Opportunity Bus / Risk Engine / Capital Allocator sau khi xác nhận interface của từng module.
 - [ ] Capital Allocator chỉ nhận dữ liệu qua risk gate hiện hữu; không ghi đè rule phân bổ vốn.
 - [x] Không kết nối execution trong WIL V1.
