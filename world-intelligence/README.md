@@ -72,7 +72,7 @@ Nếu universe lệch, snapshot thiếu cấu trúc hoặc macro source không �
 
 ## Dashboard V1
 
-Mở `dashboard.html` để xem Focus Universe 23 tài sản, World Brief, tình trạng nguồn, các miền coverage và watch items. Dashboard đọc trực tiếp các artifact JSON đã được workflow tạo; nếu chưa có snapshot, giao diện hiển thị trạng thái chưa có dữ liệu thay vì tạo số liệu mẫu. Sơ đồ mạng lưới trong Dashboard là minh họa, không phải bản đồ địa lý có dữ liệu tọa độ.
+Mở `site/index.html` (sau khi deploy: `/world-intelligence/site/`) hoặc `dashboard.html` để xem Focus Universe 23 tài sản, World Brief, tình trạng nguồn, các miền coverage và watch items. Dashboard đọc trực tiếp các artifact JSON đã được workflow tạo; nếu chưa có snapshot, giao diện hiển thị trạng thái chưa có dữ liệu thay vì tạo số liệu mẫu. Sơ đồ mạng lưới trong Dashboard là minh họa, không phải bản đồ địa lý có dữ liệu tọa độ.
 
 ### Secrets tùy chọn cho collector
 
