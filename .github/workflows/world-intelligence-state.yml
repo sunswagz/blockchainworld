@@ -54,6 +54,7 @@ jobs:
           node --check world-intelligence/scripts/ingest-events.mjs
           node --check world-intelligence/scripts/build-event-index.mjs
           node --check world-intelligence/scripts/build-intelligence-packets.mjs
+          node --check world-intelligence/scripts/build-intelligence-brain.mjs
           node --check world-intelligence/scripts/build-world-brief.mjs
           node --check world-intelligence/scripts/render-world-brief.mjs
           node --check world-intelligence/scripts/build-capital-os-bridge.mjs
@@ -75,6 +76,9 @@ jobs:
 
       - name: Build Evidence Packets
         run: node world-intelligence/scripts/build-intelligence-packets.mjs
+
+      - name: Build Evidence-first Intelligence Brain
+        run: node world-intelligence/scripts/build-intelligence-brain.mjs
 
       - name: Build Daily and Weekly World Brief
         run: node world-intelligence/scripts/build-world-brief.mjs
