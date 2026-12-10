@@ -35,9 +35,11 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
 - [x] Bổ sung collector FRED public CSV cho Fed funds, CPI/PCE, lao động, Treasury curve, Fed balance sheet, USD và proxy năng lượng.
 - [x] Bổ sung collector DefiLlama stablecoin supply và chain TVL; CoinGecko BTC/ETH/OKB market snapshot.
+- [x] Bổ sung GDELT news discovery cho sáu miền; lưu riêng unverified leads, không tự động nâng thành event đã xác minh.
 - [x] Bổ sung collector SEC ticker-to-CIK verification (cần `SEC_USER_AGENT`) và EIA electricity retail-sales API (cần `EIA_API_KEY`).
 - [x] Bổ sung Dashboard V1 đọc World Brief, Source Health, World State và Focus Universe; sơ đồ mạng là minh họa, không giả lập dữ liệu địa lý.
 - [ ] Hoàn thiện SEC Company Facts/filing extraction, EIA grid/ISO/interconnection coverage và dữ liệu bán dẫn HBM/capacity/order.
+- [x] CI xác nhận 18/18 tests, static Pages build, 23-asset World State, 6/7 live source collectors và Source Health report trên PR runner.
 
 **Cổng nghiệm thu:** mỗi miền có trạng thái coverage; mỗi snapshot có source/as-of/status; dữ liệu stale hoặc thiếu không được trình bày như live; Focus Universe khớp tuyệt đối.
 
