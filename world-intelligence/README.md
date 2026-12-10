@@ -55,6 +55,18 @@ Workflow tạo `world-intelligence/state/briefs/latest.json` và bản lưu theo
 
 Workflow tạo `world-intelligence/state/source-health.json`, theo dõi snapshot tuổi dữ liệu và tình trạng tích hợp cho macro, ETF flows, capital alerts, SEC/13F, energy, semiconductor và crypto on-chain. Ngưỡng tuổi snapshot được định nghĩa riêng trong `config/freshness-policy.json`; đây là guardrail vận hành, không phải cam kết SLA của provider. Báo cáo phân biệt `fresh`, `stale`, `blocked`, `not_integrated` và `delayed_by_design`; không coi workflow xanh là bằng chứng dữ liệu mới, cũng không biến dữ liệu thiếu thành số 0. Capital OS Bridge mang theo summary và từng source check để Risk Engine có thể đọc trạng thái nguồn.
 
+### Intelligence Brain V1 — evidence-first synthesis
+
+Chạy sau World State và Source Health:
+
+```bash
+node world-intelligence/scripts/build-intelligence-brain.mjs
+```
+
+Sinh `state/intelligence-brain.json` với 23 asset assessments, các causal edges được khai báo trực tiếp trong event, cross-domain co-occurrence candidates (chỉ là câu hỏi cần review), contradiction queue, review queue và source-health warnings. Không có event thì 23 mã vẫn xuất hiện với trạng thái `no_qualifying_event_in_ledger`.
+
+Đây là deterministic preprocessor, chưa phải LLM reviewer. Workflow không gọi model API, không tạo chi phí API và không tự viết thesis. Trường `llmReviewContract` mô tả đầu ra cần có khi kết nối LLM hoặc analyst: claim, cơ chế, supporting evidence refs, phản chứng, giả định, điều kiện vô hiệu, confidence rationale và câu hỏi còn mở. Mọi kết luận do LLM tạo sau này phải qua citation/provenance validation và human review trước khi vào Event Ledger.
+
 ### Capital OS Bridge V1
 
 Workflow xuất `world-intelligence/state/capital-os-bridge.json`. Chỉ event có evidence, chất lượng verified/partially_verified, freshness fresh/delayed, materiality từ 3 và confidence từ 0.6 mới được đưa vào `researchCandidates`. Output có `riskContext` và `dataHealth`; schema khóa `executionAllowed=false` và `portfolioMutationAllowed=false`. Đây là adapter contract/exporter, chưa tự nhận là đã nối consumer vào các module Capital OS hiện hữu.
