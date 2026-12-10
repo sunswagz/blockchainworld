@@ -30,3 +30,12 @@ test("Dashboard V1 is present and reads generated World Intelligence artifacts",
  for(const token of ["config/focus-universe.json","state/source-health.json","state/briefs/latest.json","state/world-state.json","state/live-observations.json"]) assert.ok(html.includes(token),`Dashboard missing data binding: ${token}`);
  assert.ok(html.includes("Sơ đồ mạng lưới minh họa"));
 });
+
+test("Dashboard is included in the static Pages build and linked from Global Capital Intelligence",()=>{
+ const build=fs.readFileSync(path.join(ROOT,"scripts/build-dist.mjs"),"utf8");
+ const gci=fs.readFileSync(path.join(ROOT,"global-capital-intelligence/index.html"),"utf8");
+ assert.ok(build.includes('"world-intelligence/site"'));
+ assert.ok(gci.includes('../world-intelligence/site/'));
+ const sw=fs.readFileSync(path.join(ROOT,"world-intelligence/site/sw.js"),"utf8");
+ assert.ok(sw.includes('./index.html'));
+});
