@@ -90,3 +90,17 @@ test("Capital OS bridge contract is research-only and forbids execution or portf
   assert.ok(bridge.required.includes("riskContext"));
   assert.ok(bridge.required.includes("dataHealth"));
 });
+
+test("Intelligence Brain schema locks fixed universe and research-only safety", () => {
+  const schema = readJson("world-intelligence/schemas/intelligence-brain.schema.json");
+  assert.equal(schema.properties.assetAssessments.minItems, 23);
+  assert.equal(schema.properties.assetAssessments.maxItems, 23);
+  assert.equal(schema.properties.policy.properties.executionAllowed.const, false);
+  assert.equal(schema.properties.policy.properties.portfolioMutationAllowed.const, false);
+});
+test("Workflow builds World State and Source Health before Intelligence Brain and brief", () => {
+  const workflow = fs.readFileSync(path.join(ROOT, ".github/workflows/world-intelligence-state.yml"), "utf8");
+  assert.ok(workflow.indexOf("build-world-state.mjs") < workflow.indexOf("build-intelligence-brain.mjs"));
+  assert.ok(workflow.indexOf("build-source-health.mjs") < workflow.indexOf("build-intelligence-brain.mjs"));
+  assert.ok(workflow.indexOf("build-intelligence-brain.mjs") < workflow.indexOf("build-world-brief.mjs"));
+});
