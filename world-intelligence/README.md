@@ -79,7 +79,7 @@ Mở `site/index.html` (sau khi deploy: `/world-intelligence/site/`) hoặc `das
 - `SEC_USER_AGENT`: chuỗi nhận diện ứng dụng và email liên hệ theo chính sách SEC. Collector hiện xác minh endpoint ticker-to-CIK; chưa trích xuất Company Facts/filings.
 - `EIA_API_KEY`: khóa EIA để lấy dữ liệu bán lẻ điện Hoa Kỳ theo tháng. Không có khóa thì lane được ghi unavailable, không tạo dữ liệu thay thế.
 
-FRED graph CSV, DefiLlama và CoinGecko được gọi qua endpoint công khai; nhà cung cấp có thể giới hạn truy cập hoặc thay đổi chính sách. Mỗi lần chạy đều ghi status/error và thời điểm truy xuất.
+FRED graph CSV collector giữ từng series độc lập: một series lỗi không làm mất các series còn lại (cần tối thiểu 8/14 series thành công). FRED graph CSV, DefiLlama và CoinGecko được gọi qua endpoint công khai; nhà cung cấp có thể giới hạn truy cập hoặc thay đổi chính sách. Mỗi lần chạy đều ghi status/error và thời điểm truy xuất.
 
 ## Tài liệu
 
