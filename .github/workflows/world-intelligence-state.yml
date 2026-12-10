@@ -92,7 +92,7 @@ jobs:
         run: node world-intelligence/scripts/build-capital-os-bridge.mjs
 
       - name: Commit snapshot
-        if: github.event_name != 'pull_request'
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
           if git diff --quiet -- world-intelligence/state/ && [ -z "$(git ls-files --others --exclude-standard world-intelligence/state/)" ]; then
             echo "World Intelligence state unchanged."
