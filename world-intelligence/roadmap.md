@@ -30,9 +30,14 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [ ] Nạp event inbox từ collector có provenance và xác minh dữ liệu live; lượt CI hiện tại không có event inbox nên 0/23 tài sản có event.
 - [x] Bổ sung freshness policy theo từng nguồn và Source Health monitor cho snapshot macro, ETF, capital alerts, SEC/13F cùng các miền chưa tích hợp.
 - [x] Đưa source-health summary và từng source check vào Capital OS Bridge để downstream nhìn thấy dữ liệu stale/blocked/missing.
+- [x] Bổ sung contract test xác nhận các collector live có trạng thái unavailable rõ ràng và không tạo giá trị giả.
 - [ ] Bổ sung kiểm thử freshness theo timestamp cố định và data-health integration tests.
 - [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
-- [ ] Chọn/đánh giá nguồn chuyên ngành cho Energy, Semiconductor, Technology và Crypto on-chain.
+- [x] Bổ sung collector FRED public CSV cho Fed funds, CPI/PCE, lao động, Treasury curve, Fed balance sheet, USD và proxy năng lượng.
+- [x] Bổ sung collector DefiLlama stablecoin supply và chain TVL; CoinGecko BTC/ETH/OKB market snapshot.
+- [x] Bổ sung collector SEC ticker-to-CIK verification (cần `SEC_USER_AGENT`) và EIA electricity retail-sales API (cần `EIA_API_KEY`).
+- [x] Bổ sung Dashboard V1 đọc World Brief, Source Health, World State và Focus Universe; sơ đồ mạng là minh họa, không giả lập dữ liệu địa lý.
+- [ ] Hoàn thiện SEC Company Facts/filing extraction, EIA grid/ISO/interconnection coverage và dữ liệu bán dẫn HBM/capacity/order.
 
 **Cổng nghiệm thu:** mỗi miền có trạng thái coverage; mỗi snapshot có source/as-of/status; dữ liệu stale hoặc thiếu không được trình bày như live; Focus Universe khớp tuyệt đối.
 
