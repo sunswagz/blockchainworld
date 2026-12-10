@@ -6,6 +6,8 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..")
 const LEDGER = path.join(ROOT, "world-intelligence/state/events.jsonl");
 const FOCUS = JSON.parse(fs.readFileSync(path.join(ROOT, "world-intelligence/config/focus-universe.json"), "utf8"));
 const now = new Date();
+const brainPath = path.join(ROOT, "world-intelligence/state/intelligence-brain.json");
+const intelligenceBrain = fs.existsSync(brainPath) ? JSON.parse(fs.readFileSync(brainPath, "utf8")) : null;
 const ledger = fs.existsSync(LEDGER)
   ? fs.readFileSync(LEDGER, "utf8").split(/\r?\n/).filter(Boolean).map((line, index) => {
       try { return JSON.parse(line); }
@@ -78,7 +80,14 @@ const brief = {
     : "Chưa có thay đổi đủ điều kiện được ghi nhận trong dữ liệu đã ingest. Chưa có bằng chứng mới từ ledger; chưa cần hành động chỉ dựa trên sự im lặng của dữ liệu.",
   daily: { windowHours: 24, qualifyingEventCount: daily.length, items: daily },
   weekly: { windowDays: 7, qualifyingEventCount: weekly.length, items: weekly, focusUniverseImpact: focusImpact },
-  dataWarnings: warnings
+  dataWarnings: warnings,
+  intelligenceBrain: intelligenceBrain ? {
+    status: intelligenceBrain.status,
+    executiveSummary: intelligenceBrain.executiveSummary,
+    counts: intelligenceBrain.counts,
+    reviewQueue: intelligenceBrain.reviewQueue.slice(0, 10),
+    crossDomainClusters: intelligenceBrain.crossDomainClusters.slice(0, 10)
+  } : null
 };
 const outputDir = path.join(ROOT, "world-intelligence/state/briefs");
 fs.mkdirSync(outputDir, { recursive: true });
