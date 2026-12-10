@@ -25,7 +25,9 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Tạo World State builder dùng snapshot hiện hữu, không tạo collector trùng lặp.
 - [x] Thêm workflow chạy kiểm thử/build World State, event index, evidence packets, daily/weekly brief và Capital OS bridge.
 - [x] Workflow scheduled/push commit toàn bộ `world-intelligence/state/` để giữ ledger, brief và các artifact sinh ra qua các lần runner chạy.
-- [ ] CI xanh và kiểm tra artifact đầu tiên trên runner sau sửa lỗi schema test.
+- [x] CI xanh: 10/10 tests; syntax check và toàn bộ builders chạy thành công trên GitHub Actions.
+- [x] Runner đã sinh World State cho 23 tài sản/8 miền, event index, evidence packets, daily/weekly brief và Capital OS bridge.
+- [ ] Nạp event inbox từ collector có provenance và xác minh dữ liệu live; lượt CI hiện tại không có event inbox nên 0/23 tài sản có event.
 - [ ] Bổ sung data-health tests và freshness policy theo từng nguồn.
 - [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
 - [ ] Chọn/đánh giá nguồn chuyên ngành cho Energy, Semiconductor, Technology và Crypto on-chain.
