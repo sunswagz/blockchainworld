@@ -70,6 +70,17 @@ Script kiểm tra Focus Universe WIL khớp chính xác GCI, xác thực các sn
 
 Nếu universe lệch, snapshot thiếu cấu trúc hoặc macro source không đạt điều kiện, script dừng thay vì tạo trạng thái giả.
 
+## Dashboard V1
+
+Mở `dashboard.html` để xem Focus Universe 23 tài sản, World Brief, tình trạng nguồn, các miền coverage và watch items. Dashboard đọc trực tiếp các artifact JSON đã được workflow tạo; nếu chưa có snapshot, giao diện hiển thị trạng thái chưa có dữ liệu thay vì tạo số liệu mẫu. Sơ đồ mạng lưới trong Dashboard là minh họa, không phải bản đồ địa lý có dữ liệu tọa độ.
+
+### Secrets tùy chọn cho collector
+
+- `SEC_USER_AGENT`: chuỗi nhận diện ứng dụng và email liên hệ theo chính sách SEC. Collector hiện xác minh endpoint ticker-to-CIK; chưa trích xuất Company Facts/filings.
+- `EIA_API_KEY`: khóa EIA để lấy dữ liệu bán lẻ điện Hoa Kỳ theo tháng. Không có khóa thì lane được ghi unavailable, không tạo dữ liệu thay thế.
+
+FRED graph CSV, DefiLlama và CoinGecko được gọi qua endpoint công khai; nhà cung cấp có thể giới hạn truy cập hoặc thay đổi chính sách. Mỗi lần chạy đều ghi status/error và thời điểm truy xuất.
+
 ## Tài liệu
 
 - [Kiến trúc và luồng dữ liệu](architecture-v1.md)
