@@ -51,3 +51,12 @@ test("FRED CSV parser accepts the provider's series-specific value column",()=>{
  assert.ok(collector.includes('header.find((key) => key !== "observation_date")'));
  assert.ok(collector.includes("row[valueKey]"));
 });
+
+test("GDELT news discovery is explicitly classified as unverified leads",()=>{
+ const collector=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/collect-live-sources.mjs"),"utf8");
+ assert.ok(collector.includes("gdelt-news-leads"));
+ assert.ok(collector.includes("unverified_news_lead"));
+ assert.ok(collector.includes("Not verified events"));
+ const dashboard=fs.readFileSync(path.join(ROOT,"world-intelligence/site/index.html"),"utf8");
+ assert.ok(dashboard.includes("newsLeads"));
+});
