@@ -24,3 +24,9 @@ test("live source collector covers FRED, energy, SEC and crypto without fabricat
  assert.ok(collector.includes('status:"unavailable"'));
  assert.ok(collector.includes("noSyntheticValues:true"));
 });
+
+test("Dashboard V1 is present and reads generated World Intelligence artifacts",()=>{
+ const html=fs.readFileSync(path.join(ROOT,"world-intelligence/dashboard.html"),"utf8");
+ for(const token of ["config/focus-universe.json","state/source-health.json","state/briefs/latest.json","state/world-state.json","state/live-observations.json"]) assert.ok(html.includes(token),`Dashboard missing data binding: ${token}`);
+ assert.ok(html.includes("Sơ đồ mạng lưới minh họa"));
+});
