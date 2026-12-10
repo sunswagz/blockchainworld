@@ -58,7 +58,10 @@ jobs:
           node --check world-intelligence/scripts/render-world-brief.mjs
           node --check world-intelligence/scripts/build-capital-os-bridge.mjs
 
-      - name: Validate static Pages build\n        run: node scripts/build-dist.mjs\n\n      - name: Collect public live source observations
+      - name: Validate static Pages build
+        run: node scripts/build-dist.mjs
+
+      - name: Collect public live source observations
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
