@@ -73,3 +73,8 @@ Nếu universe lệch, snapshot thiếu cấu trúc hoặc macro source không �
 - [Source Registry](config/source-registry.json)
 - [Event contract](schemas/event.schema.json)
 - [Lộ trình triển khai](roadmap.md)
+
+
+### Lưu trữ state trong GitHub Actions
+
+Ở các lượt chạy theo lịch hoặc push lên `main`, workflow commit toàn bộ thư mục `world-intelligence/state/` (event ledger, entity/contradiction indexes, evidence packets, daily/weekly briefs, World State và Capital OS bridge), không chỉ riêng `world-state.json`. Pull request chỉ build và test, không ghi state vào nhánh.
