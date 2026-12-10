@@ -78,3 +78,7 @@ Nếu universe lệch, snapshot thiếu cấu trúc hoặc macro source không �
 ### Lưu trữ state trong GitHub Actions
 
 Ở các lượt chạy theo lịch hoặc push lên `main`, workflow commit toàn bộ thư mục `world-intelligence/state/` (event ledger, entity/contradiction indexes, evidence packets, daily/weekly briefs, World State và Capital OS bridge), không chỉ riêng `world-state.json`. Pull request chỉ build và test, không ghi state vào nhánh.
+
+### Báo cáo đọc trực tiếp
+
+Sau khi tạo JSON brief, workflow chạy `render-world-brief.mjs` để tạo `world-intelligence/state/briefs/latest.md` và `world-brief-YYYY-MM-DD.md`. Báo cáo Markdown hiển thị kết luận điều hành, event 24 giờ/7 ngày, nguồn bằng chứng, phản chứng, điều kiện vô hiệu luận điểm, tác động tới đủ 23 mã và cảnh báo dữ liệu. Nếu ledger trống, báo cáo nói rõ giới hạn đó.
