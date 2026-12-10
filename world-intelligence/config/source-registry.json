@@ -293,6 +293,24 @@
             "watch item không đồng nghĩa tín hiệu giao dịch",
             "cần ít nhất hai lane độc lập và xác nhận theo quy tắc hiện hành"
           ]
+        },
+        {
+          "id": "gdelt-news-leads",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "GDELT DOC 2.0",
+          "status": "collector_added_unverified_leads",
+          "cadence": "daily/24h rolling window",
+          "quality_checks": [
+            "query success per domain",
+            "article URL",
+            "source domain",
+            "seenAt"
+          ],
+          "limitations": [
+            "news discovery only; not primary-source verification",
+            "duplicates removed by URL",
+            "tone is publisher text sentiment, not investment signal"
+          ]
         }
       ],
       "gaps": [
