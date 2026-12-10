@@ -51,6 +51,10 @@ Sau ingestion, workflow tạo entity index, contradiction candidate queue và ev
 
 Workflow tạo `world-intelligence/state/briefs/latest.json` và bản lưu theo ngày. Daily brief giới hạn tối đa 5 event trong 24 giờ; weekly brief tổng hợp 7 ngày và impact map cho 23 tài sản. Xếp hạng theo materiality, confidence và publication time; không suy ra xác suất giá. Nếu ledger không có event đủ điều kiện, báo cáo nói rõ chưa có bằng chứng mới từ dữ liệu đã ingest, không kết luận thế giới không có thay đổi.
 
+### Source Health & Freshness Monitor V1
+
+Workflow tạo `world-intelligence/state/source-health.json`, theo dõi snapshot tuổi dữ liệu và tình trạng tích hợp cho macro, ETF flows, capital alerts, SEC/13F, energy, semiconductor và crypto on-chain. Ngưỡng tuổi snapshot được định nghĩa riêng trong `config/freshness-policy.json`; đây là guardrail vận hành, không phải cam kết SLA của provider. Báo cáo phân biệt `fresh`, `stale`, `blocked`, `not_integrated` và `delayed_by_design`; không coi workflow xanh là bằng chứng dữ liệu mới, cũng không biến dữ liệu thiếu thành số 0. Capital OS Bridge mang theo summary và từng source check để Risk Engine có thể đọc trạng thái nguồn.
+
 ### Capital OS Bridge V1
 
 Workflow xuất `world-intelligence/state/capital-os-bridge.json`. Chỉ event có evidence, chất lượng verified/partially_verified, freshness fresh/delayed, materiality từ 3 và confidence từ 0.6 mới được đưa vào `researchCandidates`. Output có `riskContext` và `dataHealth`; schema khóa `executionAllowed=false` và `portfolioMutationAllowed=false`. Đây là adapter contract/exporter, chưa tự nhận là đã nối consumer vào các module Capital OS hiện hữu.
