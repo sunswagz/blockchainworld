@@ -19,9 +19,12 @@ async function getText(url, headers = {}) {
 function parseCsv(text) {
   const rows = text.trim().split(/\r?\n/);
   const header = rows.shift()?.split(",") ?? [];
+  const valueKey = header.find((key) => key !== "observation_date");
+  if (!header.includes("observation_date") || !valueKey) return [];
   return rows.map((line) => {
     const cells = line.split(",");
-    return Object.fromEntries(header.map((key, i) => [key, cells[i] ?? ""]));
+    const row = Object.fromEntries(header.map((key, i) => [key, cells[i] ?? ""]));
+    return { observation_date: row.observation_date, value: row[valueKey] };
   }).filter((row) => row.observation_date && row.value && row.value !== ".");
 }
 async function capture(id, domain, provider, fn) {
