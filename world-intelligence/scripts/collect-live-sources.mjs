@@ -1,0 +1,82 @@
+import fs from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const OUT = path.join(ROOT, "world-intelligence/state/live-observations.json");
+const timeoutMs = 15000;
+const now = new Date().toISOString();
+async function getJson(url, headers = {}) {
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(timeoutMs) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.json();
+}
+async function getText(url, headers = {}) {
+  const response = await fetch(url, { headers, signal: AbortSignal.timeout(timeoutMs) });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.text();
+}
+function parseCsv(text) {
+  const rows = text.trim().split(/\r?\n/);
+  const header = rows.shift()?.split(",") ?? [];
+  return rows.map((line) => {
+    const cells = line.split(",");
+    return Object.fromEntries(header.map((key, i) => [key, cells[i] ?? ""]));
+  }).filter((row) => row.observation_date && row.value && row.value !== ".");
+}
+async function capture(id, domain, provider, fn) {
+  try { return { sourceId:id, domain, provider, status:"available", retrievedAt:now, ...await fn() }; }
+  catch (error) { return { sourceId:id, domain, provider, status:"unavailable", retrievedAt:now, error:String(error.message ?? error) }; }
+}
+const fredSeries = [
+ ["DFF","Fed Funds Effective Rate","percent","daily"],["DFEDTARU","Fed Funds Target Upper Bound","percent","daily"],
+ ["CPIAUCSL","CPI All Urban Consumers","index","monthly"],["PCEPI","PCE Price Index","index","monthly"],
+ ["UNRATE","Unemployment Rate","percent","monthly"],["PAYEMS","Total Nonfarm Payrolls","thousands","monthly"],
+ ["DGS2","2-Year Treasury Yield","percent","daily"],["DGS10","10-Year Treasury Yield","percent","daily"],
+ ["T10Y2Y","10Y-2Y Treasury Spread","percent","daily"],["WALCL","Fed Total Assets","millions USD","weekly"],
+ ["RRPONTSYD","Overnight Reverse Repo","billions USD","daily"],["DTWEXBGS","Trade Weighted US Dollar Index","index","daily"],
+ ["DHHNGSP","Henry Hub Natural Gas Spot Price","USD/MMBtu","daily"],["IPG2211A2N","Industrial Production: Electric and Gas Utilities","index","monthly"]
+];
+const jobs=[];
+jobs.push(capture("fred-core-macro","macro","Federal Reserve Bank of St. Louis FRED",async()=>{
+ const series=await Promise.all(fredSeries.map(async([id,label,unit,cadence])=>{
+  const rows=parseCsv(await getText(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}`));
+  const latest=rows.slice(-3).map(row=>({date:row.observation_date,value:Number(row.value)}));
+  if(!latest.length)throw new Error(`No observations for ${id}`);
+  return{id,label,unit,cadence,latest};
+ }));
+ return{asOf:series.map(x=>x.latest.at(-1).date).sort().at(-1),series};
+}));
+jobs.push(capture("defillama-stablecoins","crypto","DefiLlama public API",async()=>{
+ const data=await getJson("https://stablecoins.llama.fi/stablecoins?includePrices=false");
+ const assets=(data.peggedAssets??[]).map(x=>({name:x.name,symbol:x.symbol,pegType:x.pegType,circulatingUsd:Number(x.circulating?.peggedUSD??0),chains:Object.keys(x.chainCirculating??{})})).filter(x=>x.circulatingUsd>0).sort((a,b)=>b.circulatingUsd-a.circulatingUsd);
+ return{asOf:data.date??null,aggregateCirculatingUsd:assets.reduce((s,x)=>s+x.circulatingUsd,0),assetCount:assets.length,topAssets:assets.slice(0,15)};
+}));
+jobs.push(capture("defillama-chain-tvl","crypto","DefiLlama public API",async()=>{
+ const data=await getJson("https://api.llama.fi/v2/chains");
+ const chains=data.map(x=>({name:x.name,tvlUsd:Number(x.tvl??0),tokenSymbol:x.tokenSymbol??null})).filter(x=>x.tvlUsd>0).sort((a,b)=>b.tvlUsd-a.tvlUsd);
+ return{chainCount:chains.length,totalReportedTvlUsd:chains.reduce((s,x)=>s+x.tvlUsd,0),topChains:chains.slice(0,20)};
+}));
+jobs.push(capture("coingecko-focus-crypto","crypto","CoinGecko public API",async()=>{
+ const data=await getJson("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,okb&vs_currencies=usd&include_24hr_change=true&include_market_cap=true&include_24hr_vol=true");
+ const assets=[["BTC","bitcoin"],["ETH","ethereum"],["OKB","okb"]].map(([symbol,id])=>({symbol,...(data[id]??{})}));
+ if(assets.some(x=>typeof x.usd!=="number"))throw new Error("CoinGecko response missing a focus asset");
+ return{assets};
+}));
+jobs.push(capture("eia-energy","energy","US Energy Information Administration API",async()=>{
+ const key=process.env.EIA_API_KEY;if(!key)throw new Error("EIA_API_KEY not configured");
+ const url=`https://api.eia.gov/v2/electricity/retail-sales/data/?api_key=${encodeURIComponent(key)}&frequency=monthly&data[0]=price&data[1]=sales&data[2]=customers&sort[0][column]=period&sort[0][direction]=desc&length=20`;
+ const data=await getJson(url);return{asOf:data.response?.data?.[0]?.period??null,rows:data.response?.data??[]};
+}));
+jobs.push(capture("sec-company-filings","technology","SEC EDGAR",async()=>{
+ const ua=process.env.SEC_USER_AGENT;if(!ua)throw new Error("SEC_USER_AGENT not configured");
+ const headers={"User-Agent":ua,"Accept-Encoding":"gzip, deflate"};
+ const tickers=await getJson("https://www.sec.gov/files/company_tickers.json",headers);
+ const selected=new Set(["NVDA","AMD","TSM","ASML","MU","KLAC","AMAT","LRCX","MSFT","AMZN","AAPL","IBM","IONQ","CEG","VST","GEV","PLTR","CRWD","PANW","MP"]);
+ const companies=Object.values(tickers).filter(x=>selected.has(String(x.ticker).toUpperCase())).map(x=>({ticker:String(x.ticker).toUpperCase(),cik:String(x.cik_str).padStart(10,"0"),title:x.title}));
+ return{matchedCompanies:companies.length,companies,verification:"SEC ticker-to-CIK mapping only; filing/company-facts extraction remains a separate stage"};
+}));
+const results=await Promise.all(jobs);
+const output={schemaVersion:1,generatedAt:now,policy:{observationOnly:true,noSyntheticValues:true,failedSourcesRetainExplicitStatus:true},summary:{total:results.length,available:results.filter(x=>x.status==="available").length,unavailable:results.filter(x=>x.status==="unavailable").length},sources:results};
+fs.mkdirSync(path.dirname(OUT),{recursive:true});fs.writeFileSync(OUT,JSON.stringify(output,null,2)+"\n");
+console.log(`Live source collection finished: ${output.summary.available}/${output.summary.total} available; ${output.summary.unavailable} unavailable.`);
