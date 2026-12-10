@@ -60,6 +60,7 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 ## Phase 4 — Daily & Weekly Brief
 
 - [x] Daily World Brief: tối đa 5 event đủ điều kiện trong 24 giờ, xếp theo materiality/confidence/time.
+- [x] Render báo cáo Markdown dễ đọc: `latest.md` và bản lưu theo ngày, kèm evidence, counter-evidence, invalidation conditions, cảnh báo và bảng tác động 23 tài sản.
 - [x] Focus Universe impact map: 23 tài sản; ghi event liên kết và số lượng theo từng mã.
 - [x] Weekly summary: cửa sổ 7 ngày và evidence packets liên quan.
 - [x] Data warnings cho ledger trống, freshness và thiếu counter-evidence.
