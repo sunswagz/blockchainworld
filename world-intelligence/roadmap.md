@@ -23,7 +23,9 @@ Làm theo lát cắt có thể kiểm chứng. Không mở rộng nguồn dữ l
 - [x] Đọc Knowledge OS và giữ đúng ranh giới source / author_claim / analysis / repo.
 - [x] Tạo Source Registry, phân biệt active / partial / blocked / not integrated.
 - [x] Tạo World State builder dùng snapshot hiện hữu, không tạo collector trùng lặp.
-- [ ] Chạy builder trong GitHub Actions và kiểm tra artifact đầu tiên.
+- [x] Thêm workflow chạy kiểm thử/build World State, event index, evidence packets, daily/weekly brief và Capital OS bridge.
+- [x] Workflow scheduled/push commit toàn bộ `world-intelligence/state/` để giữ ledger, brief và các artifact sinh ra qua các lần runner chạy.
+- [ ] CI xanh và kiểm tra artifact đầu tiên trên runner sau sửa lỗi schema test.
 - [ ] Bổ sung data-health tests và freshness policy theo từng nguồn.
 - [ ] Xác minh SEC_USER_AGENT và chạy một lượt collector thật từ runner.
 - [ ] Chọn/đánh giá nguồn chuyên ngành cho Energy, Semiconductor, Technology và Crypto on-chain.
