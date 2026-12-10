@@ -56,7 +56,9 @@ test("Current input snapshots have valid shapes and macro series are complete in
   const alerts = readJson("global-capital-intelligence/assets/data/capital-alerts.json");
   const profiles = readJson("global-capital-intelligence/assets/data/asset-profiles.json");
   assert.equal(credit.successfulSeries, credit.totalSeries);
-  assert.ok(Array.isArray(credit.series));
+  assert.equal(typeof credit.series, "object");
+  assert.equal(Object.keys(credit.series).length, credit.totalSeries);
+  assert.ok(Object.values(credit.series).every((item) => Array.isArray(item.observations)));
   assert.ok(Array.isArray(capitalFlow.lanes));
   assert.ok(capitalFlow.lanes.some((lane) => lane.id === "company-filings"));
   assert.ok(Array.isArray(etf.funds));
