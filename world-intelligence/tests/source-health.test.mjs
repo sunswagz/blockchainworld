@@ -39,3 +39,9 @@ test("Dashboard is included in the static Pages build and linked from Global Cap
  const sw=fs.readFileSync(path.join(ROOT,"world-intelligence/site/sw.js"),"utf8");
  assert.ok(sw.includes('./index.html'));
 });
+
+test("FRED collector preserves partial series failures instead of discarding the entire macro lane",()=>{
+ const collector=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/collect-live-sources.mjs"),"utf8");
+ assert.ok(collector.includes("failedSeries"));
+ assert.ok(collector.includes("minimum 8 required"));
+});
