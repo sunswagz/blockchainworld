@@ -71,6 +71,29 @@ jobs.push(capture("coingecko-focus-crypto","crypto","CoinGecko public API",async
  if(assets.some(x=>typeof x.usd!=="number"))throw new Error("CoinGecko response missing a focus asset");
  return{assets};
 }));
+jobs.push(capture("gdelt-news-leads","global","GDELT DOC 2.0 public news index",async()=>{
+ const queries=[
+  ["macro",'"Federal Reserve" OR inflation OR "Treasury yield" OR employment'],
+  ["technology",'"artificial intelligence" OR "data center" OR hyperscaler OR cloud capex'],
+  ["energy",'"electricity demand" OR power grid OR nuclear OR "natural gas"'],
+  ["semiconductor",'"high bandwidth memory" OR HBM OR foundry OR semiconductor equipment OR packaging'],
+  ["financial",'"ETF flows" OR liquidity OR credit spreads OR bank lending'],
+  ["crypto",'"stablecoin supply" OR DeFi OR blockchain OR "on-chain"']
+ ];
+ const responses=await Promise.all(queries.map(async([domain,query])=>{
+  try{
+   const url="https://api.gdeltproject.org/api/v2/doc/doc?"+new URLSearchParams({query,mode:"ArtList",format:"json",maxrecords:"10",sort:"HybridRel",timespan:"1d"});
+   const data=await getJson(url);
+   return{domain,status:"available",articles:data.articles??[]};
+  }catch(error){return{domain,status:"unavailable",error:String(error.message??error),articles:[]}}
+ }));
+ const seen=new Set(),articles=[];
+ for(const response of responses)for(const item of response.articles){
+  if(!item.url||seen.has(item.url))continue;seen.add(item.url);
+  articles.push({domain:response.domain,title:item.title??"Untitled",url:item.url,sourceDomain:item.domain??null,sourceCountry:item.sourcecountry??null,seenAt:item.seendate??null,tone:item.tone==null?null:Number(item.tone),verification:"unverified_news_lead"});
+ }
+ return{queryCount:queries.length,successfulQueries:responses.filter(x=>x.status==="available").length,failedQueries:responses.filter(x=>x.status==="unavailable").map(x=>({domain:x.domain,error:x.error})),leadCount:articles.length,articles:articles.slice(0,50),policy:"News-index leads only. Not verified events; do not promote to investment conclusions without primary-source confirmation."};
+}));
 jobs.push(capture("eia-energy","energy","US Energy Information Administration API",async()=>{
  const key=process.env.EIA_API_KEY;if(!key)throw new Error("EIA_API_KEY not configured");
  const url=`https://api.eia.gov/v2/electricity/retail-sales/data/?api_key=${encodeURIComponent(key)}&frequency=monthly&data[0]=price&data[1]=sales&data[2]=customers&sort[0][column]=period&sort[0][direction]=desc&length=20`;
