@@ -19,8 +19,18 @@
           "provider": "FRED graph CSV (OECD series via FRED)",
           "status": "active",
           "cadence": "theo chuỗi",
-          "quality_checks": ["status", "successfulSeries", "totalSeries", "updatedAt", "series[].observations[].date"],
-          "limitations": ["29 chuỗi hiện có không đại diện toàn bộ macro universe", "giữ ngày quan sát riêng cho từng series", "cần bổ sung/đối chiếu trực tiếp Fed policy, CPI/PCE, jobs, Treasury và USD khi chưa có series tương ứng"]
+          "quality_checks": [
+            "status",
+            "successfulSeries",
+            "totalSeries",
+            "updatedAt",
+            "series[].observations[].date"
+          ],
+          "limitations": [
+            "29 chuỗi hiện có không đại diện toàn bộ macro universe",
+            "giữ ngày quan sát riêng cho từng series",
+            "cần bổ sung/đối chiếu trực tiếp Fed policy, CPI/PCE, jobs, Treasury và USD khi chưa có series tương ứng"
+          ]
         },
         {
           "id": "cftc-cot",
@@ -28,11 +38,41 @@
           "provider": "CFTC",
           "status": "declared_source",
           "cadence": "weekly",
-          "quality_checks": ["published_at", "report_date", "market_and_trader_category"],
-          "limitations": ["vị thế thứ Ba thường công bố thứ Sáu", "không xác định động cơ cụ thể của từng vị thế"]
+          "quality_checks": [
+            "published_at",
+            "report_date",
+            "market_and_trader_category"
+          ],
+          "limitations": [
+            "vị thế thứ Ba thường công bố thứ Sáu",
+            "không xác định động cơ cụ thể của từng vị thế"
+          ]
+        },
+        {
+          "id": "fred-core-macro",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "FRED public graph CSV",
+          "status": "collector_added",
+          "cadence": "daily/weekly/monthly by series",
+          "quality_checks": [
+            "source status",
+            "series ID",
+            "observation date",
+            "unit",
+            "retrievedAt"
+          ],
+          "limitations": [
+            "public graph CSV retrieval; no API key required",
+            "observation dates follow native series cadence",
+            "not a complete global macro dataset"
+          ]
         }
       ],
-      "gaps": ["Fed policy-rate decision history and statement extraction", "CPI/PCE/jobs and Treasury curve coverage audit", "USD and global liquidity cross-check"]
+      "gaps": [
+        "Fed policy-rate decision history and statement extraction",
+        "CPI/PCE/jobs and Treasury curve coverage audit",
+        "USD and global liquidity cross-check"
+      ]
     },
     {
       "id": "technology",
@@ -45,8 +85,16 @@
           "provider": "Capital OS curated research profiles",
           "status": "active_reference",
           "cadence": "manual/research update",
-          "quality_checks": ["asset_symbol", "role", "metrics", "risks", "catalysts"],
-          "limitations": ["research checklist, không phải dữ liệu vận hành hoặc dữ liệu tài chính live"]
+          "quality_checks": [
+            "asset_symbol",
+            "role",
+            "metrics",
+            "risks",
+            "catalysts"
+          ],
+          "limitations": [
+            "research checklist, không phải dữ liệu vận hành hoặc dữ liệu tài chính live"
+          ]
         },
         {
           "id": "company-filings",
@@ -54,11 +102,38 @@
           "provider": "SEC EDGAR / Company Facts",
           "status": "blocked_pending_access_verification",
           "cadence": "daily / filing-driven",
-          "quality_checks": ["SEC_USER_AGENT configured", "runner request succeeds", "filing accession number", "period and filed date"],
-          "limitations": ["README GCI ghi SEC collector đang awaiting_sec_user_agent sau lỗi HTTP 403", "không coi pipeline_on_merge trong lane metadata là bằng chứng collector đã lấy dữ liệu mới"]
+          "quality_checks": [
+            "SEC_USER_AGENT configured",
+            "runner request succeeds",
+            "filing accession number",
+            "period and filed date"
+          ],
+          "limitations": [
+            "README GCI ghi SEC collector đang awaiting_sec_user_agent sau lỗi HTTP 403",
+            "không coi pipeline_on_merge trong lane metadata là bằng chứng collector đã lấy dữ liệu mới"
+          ]
+        },
+        {
+          "id": "sec-company-filings-live",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "SEC EDGAR company_tickers.json",
+          "status": "optional_secret_required",
+          "cadence": "on workflow run",
+          "quality_checks": [
+            "SEC_USER_AGENT configured",
+            "ticker-to-CIK match",
+            "runner request succeeds"
+          ],
+          "limitations": [
+            "current collector only validates ticker-to-CIK mapping; no company facts or filing extraction yet"
+          ]
         }
       ],
-      "gaps": ["AI/cloud/data-center capex and backlog extraction", "robotics and quantum industry-wide source coverage", "company guidance and earnings transcript evidence"]
+      "gaps": [
+        "AI/cloud/data-center capex and backlog extraction",
+        "robotics and quantum industry-wide source coverage",
+        "company guidance and earnings transcript evidence"
+      ]
     },
     {
       "id": "energy",
@@ -71,11 +146,41 @@
           "provider": "Capital OS Focus Universe",
           "status": "active_reference",
           "cadence": "static universe",
-          "quality_checks": ["CEG", "VST", "GEV"],
-          "limitations": ["có tài sản theo dõi nhưng chưa có nghĩa đã tích hợp dữ liệu cung cầu điện, lưới điện, giá điện và công suất"]
+          "quality_checks": [
+            "CEG",
+            "VST",
+            "GEV"
+          ],
+          "limitations": [
+            "có tài sản theo dõi nhưng chưa có nghĩa đã tích hợp dữ liệu cung cầu điện, lưới điện, giá điện và công suất"
+          ]
+        },
+        {
+          "id": "eia-energy",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "EIA API v2",
+          "status": "optional_secret_required",
+          "cadence": "monthly",
+          "quality_checks": [
+            "EIA_API_KEY configured",
+            "period",
+            "price",
+            "sales",
+            "customers"
+          ],
+          "limitations": [
+            "US electricity retail-sales scope only",
+            "does not represent grid interconnection queues or wholesale congestion",
+            "requires EIA_API_KEY repository secret"
+          ]
         }
       ],
-      "gaps": ["EIA generation and demand", "grid/ISO power demand and capacity", "interconnection queues and transmission constraints", "uranium, natural gas and power-price source coverage"]
+      "gaps": [
+        "EIA generation and demand",
+        "grid/ISO power demand and capacity",
+        "interconnection queues and transmission constraints",
+        "uranium, natural gas and power-price source coverage"
+      ]
     },
     {
       "id": "semiconductor",
@@ -88,8 +193,19 @@
           "provider": "Capital OS Focus Universe",
           "status": "active_reference",
           "cadence": "static universe",
-          "quality_checks": ["NVDA", "AMD", "TSM", "ASML", "MU", "KLAC", "AMAT", "LRCX"],
-          "limitations": ["danh sách tài sản và ETF theo chủ đề không thay thế dữ liệu công suất, đơn hàng, lead time, HBM và advanced packaging"]
+          "quality_checks": [
+            "NVDA",
+            "AMD",
+            "TSM",
+            "ASML",
+            "MU",
+            "KLAC",
+            "AMAT",
+            "LRCX"
+          ],
+          "limitations": [
+            "danh sách tài sản và ETF theo chủ đề không thay thế dữ liệu công suất, đơn hàng, lead time, HBM và advanced packaging"
+          ]
         },
         {
           "id": "etf-flow-context",
@@ -97,11 +213,24 @@
           "provider": "ETFIQ",
           "status": "active_partial_coverage",
           "cadence": "daily",
-          "quality_checks": ["status", "asOf", "selectedCoverage.matchedFunds", "selectedCoverage.missingTickers"],
-          "limitations": ["flow cấp quỹ, không phải flow trực tiếp vào từng cổ phiếu", "ETF đòn bẩy/nghịch đảo là công cụ chiến thuật, không phải conviction dài hạn"]
+          "quality_checks": [
+            "status",
+            "asOf",
+            "selectedCoverage.matchedFunds",
+            "selectedCoverage.missingTickers"
+          ],
+          "limitations": [
+            "flow cấp quỹ, không phải flow trực tiếp vào từng cổ phiếu",
+            "ETF đòn bẩy/nghịch đảo là công cụ chiến thuật, không phải conviction dài hạn"
+          ]
         }
       ],
-      "gaps": ["foundry utilization and capacity", "HBM supply and packaging capacity", "semiconductor equipment orders and lead times", "company-specific order/backlog triangulation"]
+      "gaps": [
+        "foundry utilization and capacity",
+        "HBM supply and packaging capacity",
+        "semiconductor equipment orders and lead times",
+        "company-specific order/backlog triangulation"
+      ]
     },
     {
       "id": "financial",
@@ -114,8 +243,18 @@
           "provider": "ETFIQ",
           "status": "active_partial_coverage",
           "cadence": "daily",
-          "quality_checks": ["provider", "asOf", "updatedAt", "total", "selectedCoverage"],
-          "limitations": ["chỉ gồm quỹ có daily flow", "không suy luận dòng tiền từ thay đổi AUM đơn thuần", "coverage và attribution phải đi cùng số liệu"]
+          "quality_checks": [
+            "provider",
+            "asOf",
+            "updatedAt",
+            "total",
+            "selectedCoverage"
+          ],
+          "limitations": [
+            "chỉ gồm quỹ có daily flow",
+            "không suy luận dòng tiền từ thay đổi AUM đơn thuần",
+            "coverage và attribution phải đi cùng số liệu"
+          ]
         },
         {
           "id": "sec-13f",
@@ -123,8 +262,19 @@
           "provider": "SEC Form 13F datasets",
           "status": "delayed_quarterly",
           "cadence": "quarterly",
-          "quality_checks": ["report_period", "filed_at", "manager", "CUSIP", "share_count", "amendment_type"],
-          "limitations": ["snapshot trễ tối đa khoảng 45 ngày sau cuối quý", "không thể hiện short positions, đầy đủ hedges hoặc ngày giao dịch", "phải phân biệt share-count change với market-value change"]
+          "quality_checks": [
+            "report_period",
+            "filed_at",
+            "manager",
+            "CUSIP",
+            "share_count",
+            "amendment_type"
+          ],
+          "limitations": [
+            "snapshot trễ tối đa khoảng 45 ngày sau cuối quý",
+            "không thể hiện short positions, đầy đủ hedges hoặc ngày giao dịch",
+            "phải phân biệt share-count change với market-value change"
+          ]
         },
         {
           "id": "capital-alerts",
@@ -132,11 +282,25 @@
           "provider": "Capital OS evidence evaluator",
           "status": "active_watch_only",
           "cadence": "after source refresh",
-          "quality_checks": ["generatedAt", "dataAsOf", "signals", "watchItems", "rules"],
-          "limitations": ["watch item không đồng nghĩa tín hiệu giao dịch", "cần ít nhất hai lane độc lập và xác nhận theo quy tắc hiện hành"]
+          "quality_checks": [
+            "generatedAt",
+            "dataAsOf",
+            "signals",
+            "watchItems",
+            "rules"
+          ],
+          "limitations": [
+            "watch item không đồng nghĩa tín hiệu giao dịch",
+            "cần ít nhất hai lane độc lập và xác nhận theo quy tắc hiện hành"
+          ]
         }
       ],
-      "gaps": ["SEC access must be verified on runner", "ETF provider coverage expansion", "credit spreads and bank lending conditions", "funding/liquidity cross-asset coverage"]
+      "gaps": [
+        "SEC access must be verified on runner",
+        "ETF provider coverage expansion",
+        "credit spreads and bank lending conditions",
+        "funding/liquidity cross-asset coverage"
+      ]
     },
     {
       "id": "crypto",
@@ -149,11 +313,76 @@
           "provider": "Binance Spot public REST/WebSocket",
           "status": "active_limited_scope",
           "cadence": "snapshot 60 seconds / websocket stream",
-          "quality_checks": ["exchange", "pair", "timestamp", "ticker", "volume"],
-          "limitations": ["chỉ phản ánh cặp và thanh khoản Binance Spot", "taker-buy pressure là proxy giao dịch, không phải net capital flow toàn thị trường", "không đại diện toàn bộ CEX/DEX/on-chain"]
+          "quality_checks": [
+            "exchange",
+            "pair",
+            "timestamp",
+            "ticker",
+            "volume"
+          ],
+          "limitations": [
+            "chỉ phản ánh cặp và thanh khoản Binance Spot",
+            "taker-buy pressure là proxy giao dịch, không phải net capital flow toàn thị trường",
+            "không đại diện toàn bộ CEX/DEX/on-chain"
+          ]
+        },
+        {
+          "id": "defillama-stablecoins",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "DefiLlama public API",
+          "status": "collector_added",
+          "cadence": "daily",
+          "quality_checks": [
+            "aggregate circulating USD",
+            "asset count",
+            "retrievedAt"
+          ],
+          "limitations": [
+            "circulating supply is not net capital flow",
+            "coverage follows provider methodology"
+          ]
+        },
+        {
+          "id": "defillama-chain-tvl",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "DefiLlama public API",
+          "status": "collector_added",
+          "cadence": "daily",
+          "quality_checks": [
+            "chain count",
+            "reported TVL",
+            "retrievedAt"
+          ],
+          "limitations": [
+            "TVL is not net inflow; asset prices and double counting may affect aggregate"
+          ]
+        },
+        {
+          "id": "coingecko-focus-crypto",
+          "path": "world-intelligence/state/live-observations.json",
+          "provider": "CoinGecko public API",
+          "status": "collector_added",
+          "cadence": "daily",
+          "quality_checks": [
+            "BTC",
+            "ETH",
+            "OKB",
+            "USD price",
+            "24h change",
+            "market cap"
+          ],
+          "limitations": [
+            "market snapshot only; not exchange-wide/on-chain flows"
+          ]
         }
       ],
-      "gaps": ["BTC/ETH spot ETF flow context with complete coverage", "stablecoin supply and issuer disclosures", "on-chain activity, fees and protocol revenue", "DEX liquidity and cross-chain capital movement", "OKB venue/token-specific primary-source coverage"]
+      "gaps": [
+        "BTC/ETH spot ETF flow context with complete coverage",
+        "stablecoin supply and issuer disclosures",
+        "on-chain activity, fees and protocol revenue",
+        "DEX liquidity and cross-chain capital movement",
+        "OKB venue/token-specific primary-source coverage"
+      ]
     },
     {
       "id": "geopolitics",
@@ -166,8 +395,17 @@
           "provider": "Dai Quan Trac curated source dossier",
           "status": "active_reference",
           "cadence": "curated / scan workflow",
-          "quality_checks": ["source_reference", "published_at", "actor", "event", "impact_chain"],
-          "limitations": ["phải giữ đúng phạm vi và lăng kính của Đài Quan Trắc", "không tự suy rộng thành global geopolitical coverage"]
+          "quality_checks": [
+            "source_reference",
+            "published_at",
+            "actor",
+            "event",
+            "impact_chain"
+          ],
+          "limitations": [
+            "phải giữ đúng phạm vi và lăng kính của Đài Quan Trắc",
+            "không tự suy rộng thành global geopolitical coverage"
+          ]
         },
         {
           "id": "dai-quan-trac-scan",
@@ -175,11 +413,21 @@
           "provider": "Dai Quan Trac scan output",
           "status": "existing_generated_artifact",
           "cadence": "workflow-driven",
-          "quality_checks": ["generated_at", "source_links", "claim_stance"],
-          "limitations": ["cần xác minh timestamp và nguồn của từng kết luận trước khi dùng cho tác động đầu tư"]
+          "quality_checks": [
+            "generated_at",
+            "source_links",
+            "claim_stance"
+          ],
+          "limitations": [
+            "cần xác minh timestamp và nguồn của từng kết luận trước khi dùng cho tác động đầu tư"
+          ]
         }
       ],
-      "gaps": ["global country and conflict coverage", "sanctions/export-control primary sources", "policy-to-company exposure mapping"]
+      "gaps": [
+        "global country and conflict coverage",
+        "sanctions/export-control primary sources",
+        "policy-to-company exposure mapping"
+      ]
     },
     {
       "id": "knowledge",
@@ -192,11 +440,24 @@
           "provider": "Capital OS Knowledge OS",
           "status": "active_foundation",
           "cadence": "curated / generated slices",
-          "quality_checks": ["stance", "source", "concept", "relation", "bridge"],
-          "limitations": ["giữ riêng source, author_claim, analysis và repo", "không biến phân tích thành dữ kiện nguồn"]
+          "quality_checks": [
+            "stance",
+            "source",
+            "concept",
+            "relation",
+            "bridge"
+          ],
+          "limitations": [
+            "giữ riêng source, author_claim, analysis và repo",
+            "không biến phân tích thành dữ kiện nguồn"
+          ]
         }
       ],
-      "gaps": ["WIL entity IDs and typed relationship contract", "time-bounded evidence edges", "automated contradiction tracking"]
+      "gaps": [
+        "WIL entity IDs and typed relationship contract",
+        "time-bounded evidence edges",
+        "automated contradiction tracking"
+      ]
     }
   ]
 }
