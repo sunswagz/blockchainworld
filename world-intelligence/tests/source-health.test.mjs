@@ -17,3 +17,10 @@ test("source health monitor covers integrated and missing critical domains",()=>
  const s=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/build-source-health.mjs"),"utf8");
  for(const id of ["global-credit-os","etfiq-daily-flows","capital-alerts","sec-13f","energy-grid-power","semiconductor-capacity-hbm","crypto-onchain-flows"]) assert.ok(s.includes(id),`Missing health check: ${id}`);
 });
+
+test("live source collector covers FRED, energy, SEC and crypto without fabricating missing values",()=>{
+ const collector=fs.readFileSync(path.join(ROOT,"world-intelligence/scripts/collect-live-sources.mjs"),"utf8");
+ for(const id of ["fred-core-macro","eia-energy","sec-company-filings","defillama-stablecoins","defillama-chain-tvl","coingecko-focus-crypto"]) assert.ok(collector.includes(id),`Missing live collector: ${id}`);
+ assert.ok(collector.includes('status:"unavailable"'));
+ assert.ok(collector.includes("noSyntheticValues:true"));
+});
