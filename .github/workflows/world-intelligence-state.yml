@@ -49,6 +49,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           node --check world-intelligence/scripts/build-world-state.mjs
+          node --check world-intelligence/scripts/build-source-health.mjs
           node --check world-intelligence/scripts/ingest-events.mjs
           node --check world-intelligence/scripts/build-event-index.mjs
           node --check world-intelligence/scripts/build-intelligence-packets.mjs
@@ -73,6 +74,9 @@ jobs:
 
       - name: Build World State
         run: node world-intelligence/scripts/build-world-state.mjs
+
+      - name: Build Source Health and Freshness Report
+        run: node world-intelligence/scripts/build-source-health.mjs
 
       - name: Export Capital OS Research Bridge
         run: node world-intelligence/scripts/build-capital-os-bridge.mjs
