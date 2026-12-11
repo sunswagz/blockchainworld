@@ -55,6 +55,9 @@ jobs:
           node --check world-intelligence/scripts/build-event-index.mjs
           node --check world-intelligence/scripts/build-intelligence-packets.mjs
           node --check world-intelligence/scripts/build-intelligence-brain.mjs
+          node --check world-intelligence/scripts/run-llm-review.mjs
+          node --check world-intelligence/scripts/build-thesis-registry.mjs
+          node --check world-intelligence/scripts/build-capital-os-consumers.mjs
           node --check world-intelligence/scripts/build-world-brief.mjs
           node --check world-intelligence/scripts/render-world-brief.mjs
           node --check world-intelligence/scripts/build-capital-os-bridge.mjs
@@ -86,6 +89,16 @@ jobs:
       - name: Build Evidence-first Intelligence Brain
         run: node world-intelligence/scripts/build-intelligence-brain.mjs
 
+      - name: Run evidence-grounded LLM Intelligence Reviewer
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+        run: node world-intelligence/scripts/run-llm-review.mjs
+
+      - name: Build append-only Thesis Registry
+        run: node world-intelligence/scripts/build-thesis-registry.mjs
+
       - name: Build Daily and Weekly World Brief
         run: node world-intelligence/scripts/build-world-brief.mjs
 
@@ -94,6 +107,9 @@ jobs:
 
       - name: Export Capital OS Research Bridge
         run: node world-intelligence/scripts/build-capital-os-bridge.mjs
+
+      - name: Build Capital OS Risk Consumer Adapters
+        run: node world-intelligence/scripts/build-capital-os-consumers.mjs
 
       - name: Commit snapshot
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
