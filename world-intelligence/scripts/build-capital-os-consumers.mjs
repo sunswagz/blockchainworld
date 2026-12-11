@@ -23,6 +23,7 @@ const riskIntake = (bridge.researchCandidates ?? []).map(candidate => {
   const decision = decisionByCandidate.get(candidate.candidateId);
   const reasons = [];
   if (!relatedTheses.length) reasons.push("no_versioned_thesis_link");
+  if (!relatedTheses.some(thesis => thesis.status === "strengthening")) reasons.push("no_strengthening_thesis");
   if (!decision) reasons.push("risk_engine_decision_missing");
   else {
     if (decision.approved !== true) reasons.push(...(decision.rejections?.length ? decision.rejections : ["risk_engine_did_not_approve"]));
@@ -41,9 +42,12 @@ const output = {
   status: riskIntake.length ? "risk_intake_built" : "no_research_candidates",
   riskEngine: {
     implementationReference: "tu-cam-thanh-runtime/trader/risk.py",
-    integrationMode: "external_decision_artifact_contract",
+    integrationMode: "existing_python_engine_fail_closed_adapter",
+    implementation: "world-intelligence/scripts/run-existing-risk-engine.py",
+    inputArtifact: "world-intelligence/state/capital-os-risk-input.json",
     decisionArtifact: "world-intelligence/state/capital-os-risk-decisions.json",
-    note: "Existing Python RiskEngine is a trade-proposal gate (action/price/SL/TP/ATR/account context), not a portfolio-level research-candidate evaluator. This adapter will not invent missing order/account context or call it with fake values."
+    compatibilityConfig: "world-intelligence/config/risk-engine-compatibility.json",
+    note: "Existing Python RiskEngine is a trade-proposal gate (action/price/SL/TP/ATR/account context), not a portfolio-level evaluator. Only explicitly supplied live proposals with real account context are evaluated; stocks and observation-only crypto are blocked unless the compatibility policy explicitly permits them."
   },
   counts: {
     candidates: riskIntake.length,
