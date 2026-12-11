@@ -58,6 +58,7 @@ jobs:
           node --check world-intelligence/scripts/run-llm-review.mjs
           node --check world-intelligence/scripts/build-thesis-registry.mjs
           node --check world-intelligence/scripts/build-capital-os-consumers.mjs
+          python -m py_compile world-intelligence/scripts/run-existing-risk-engine.py
           node --check world-intelligence/scripts/build-world-brief.mjs
           node --check world-intelligence/scripts/render-world-brief.mjs
           node --check world-intelligence/scripts/build-capital-os-bridge.mjs
@@ -107,6 +108,9 @@ jobs:
 
       - name: Export Capital OS Research Bridge
         run: node world-intelligence/scripts/build-capital-os-bridge.mjs
+
+      - name: Evaluate explicit proposals with existing Risk Engine (fail closed)
+        run: python world-intelligence/scripts/run-existing-risk-engine.py
 
       - name: Build Capital OS Risk Consumer Adapters
         run: node world-intelligence/scripts/build-capital-os-consumers.mjs
