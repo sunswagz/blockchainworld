@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:00:23.816Z",
+  "status": "no_research_candidates",
+  "riskEngine": {
+    "implementationReference": "tu-cam-thanh-runtime/trader/risk.py",
+    "integrationMode": "existing_python_engine_fail_closed_adapter",
+    "implementation": "world-intelligence/scripts/run-existing-risk-engine.py",
+    "inputArtifact": "world-intelligence/state/capital-os-risk-input.json",
+    "decisionArtifact": "world-intelligence/state/capital-os-risk-decisions.json",
+    "compatibilityConfig": "world-intelligence/config/risk-engine-compatibility.json",
+    "note": "Existing Python RiskEngine is a trade-proposal gate (action/price/SL/TP/ATR/account context), not a portfolio-level evaluator. Only explicitly supplied live proposals with real account context are evaluated; stocks and observation-only crypto are blocked unless the compatibility policy explicitly permits them."
+  },
+  "counts": {
+    "candidates": 0,
+    "passedRiskReview": 0,
+    "blocked": 0,
+    "allocatorEligible": 0
+  },
+  "riskIntake": [],
+  "policy": {
+    "researchOnly": true,
+    "fixedUniverseAssetCount": 23,
+    "riskDecisionRequiredBeforeAllocator": true,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false,
+    "allocatorEligibleOnlyAfterSeparateHumanCapitalApproval": true
+  }
+}

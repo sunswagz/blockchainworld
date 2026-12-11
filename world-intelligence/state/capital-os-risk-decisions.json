@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:00:23.785901+00:00",
+  "status": "awaiting_explicit_risk_inputs",
+  "decisions": [],
+  "blocked": [],
+  "note": "No live trade proposal/account context supplied. No RiskEngine call was made."
+}

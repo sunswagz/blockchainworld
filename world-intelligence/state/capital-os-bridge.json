@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:00:23.756Z",
+  "policy": {
+    "researchOnly": true,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false,
+    "fixedUniverseAssetCount": 23
+  },
+  "researchCandidates": [],
+  "riskContext": {
+    "unresolvedContradictionCandidates": 0,
+    "contradictionPolicy": "Candidates are not automatic verdicts; human review and source-level evidence are required.",
+    "eventCount": 0,
+    "briefStatus": "no_material_change_detected_from_ingested_events",
+    "intelligenceBrainStatus": "awaiting_verified_events",
+    "intelligenceReviewQueueCount": 0,
+    "crossDomainCoOccurrencesForReview": 0,
+    "thesisRegistryStatus": "awaiting_llm_review",
+    "thesisCounts": {
+      "total": 0,
+      "strengthening": 0,
+      "weakening": 0,
+      "rejected": 0
+    }
+  },
+  "dataHealth": {
+    "worldStateStatus": "initial_integration_snapshot",
+    "warnings": [
+      "SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.",
+      "ETFIQ daily-flow coverage is partial; 12 selected tickers are missing.",
+      "Energy domain has focus assets but no integrated generation/grid/power dataset yet.",
+      "Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.",
+      "Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed.",
+      "capital-flow: fresh",
+      "eia-energy: blocked",
+      "semiconductor-capacity-hbm: not_integrated"
+    ],
+    "sourceHealth": {
+      "total": 13,
+      "fresh": 10,
+      "stale": 0,
+      "blocked": 2,
+      "missing": 1,
+      "unknown": 0,
+      "delayedByDesign": 1
+    },
+    "sourceChecks": [
+      {
+        "sourceId": "global-credit-os",
+        "observedAt": "2026-12-10T23:12:16.050Z",
+        "ageDays": 0.62,
+        "maxAgeDays": 10,
+        "freshness": "fresh",
+        "domain": "macro",
+        "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
+        "successfulSeries": 29,
+        "totalSeries": 29,
+        "latestObservationDate": "2026-12-10",
+        "status": "available"
+      },
+      {
+        "sourceId": "etfiq-daily-flows",
+        "observedAt": "2026-12-11T06:41:21.649Z",
+        "ageDays": 0.3,
+        "maxAgeDays": 5,
+        "freshness": "fresh",
+        "domain": "financial",
+        "provider": "ETFIQ",
+        "asOf": "2026-12-08",
+        "matchedFunds": 22,
+        "missingTickers": [
+          "CLOU",
+          "WCLD",
+          "AIQ",
+          "BOTZ",
+          "WTAI",
+          "CHAT",
+          "VPU",
+          "PAVE",
+          "URA",
+          "VOO",
+          "FBTC",
+          "FETH"
+        ],
+        "status": "available"
+      },
+      {
+        "sourceId": "capital-alerts",
+        "observedAt": "2026-12-11T07:05:35.593Z",
+        "ageDays": 0.29,
+        "maxAgeDays": 5,
+        "freshness": "fresh",
+        "domain": "financial",
+        "dataAsOf": {
+          "sec": "2026-12-11T06:33:18.670Z",
+          "13f": "2026-06-30",
+          "etf": "2026-12-08"
+        },
+        "status": "watch_only"
+      },
+      {
+        "sourceId": "capital-flow",
+        "observedAt": "2026-12-11T06:33:18.670Z",
+        "ageDays": 0.31,
+        "maxAgeDays": 5,
+        "freshness": "fresh",
+        "domain": "financial",
+        "secAccess": "blocked_pending_sec_user_agent",
+        "status": "blocked"
+      },
+      {
+        "sourceId": "sec-13f",
+        "domain": "financial",
+        "freshness": "delayed_by_design",
+        "cadence": "quarterly",
+        "reportPeriod": "2026-06-30",
+        "maxAgeDays": 180,
+        "note": "Quarterly holdings are not realtime and must not be treated as current positioning."
+      },
+      {
+        "sourceId": "eia-energy",
+        "domain": "energy",
+        "freshness": "blocked",
+        "status": "unavailable",
+        "asOf": null,
+        "note": "EIA_API_KEY not configured"
+      },
+      {
+        "sourceId": "semiconductor-capacity-hbm",
+        "domain": "semiconductor",
+        "freshness": "not_integrated",
+        "status": "missing",
+        "note": "No integrated capacity, HBM, packaging or equipment-order dataset is currently registered."
+      },
+      {
+        "sourceId": "defillama-stablecoins",
+        "domain": "crypto",
+        "freshness": "fresh",
+        "status": "available",
+        "note": "Stablecoin supply snapshot; not equivalent to net exchange or investor flows."
+      },
+      {
+        "sourceId": "defillama-chain-tvl",
+        "domain": "crypto",
+        "freshness": "fresh",
+        "status": "available",
+        "note": "Chain TVL is a protocol metric, not a direct measure of capital inflow."
+      },
+      {
+        "sourceId": "coingecko-focus-crypto",
+        "domain": "crypto",
+        "freshness": "fresh",
+        "status": "available",
+        "note": "BTC/ETH/OKB spot market snapshot; not on-chain net flows."
+      },
+      {
+        "sourceId": "sec-company-filings",
+        "domain": "technology",
+        "freshness": "fresh",
+        "status": "available",
+        "matchedCompanies": 20,
+        "note": "SEC ticker-to-CIK mapping is only an initial verification; company-facts and filing extraction remain incomplete."
+      },
+      {
+        "sourceId": "fred-core-macro",
+        "domain": "macro",
+        "freshness": "fresh",
+        "status": "available",
+        "seriesCount": 14,
+        "asOf": "2026-12-10",
+        "note": "Public FRED observations; latest observation dates may lag retrieval date."
+      },
+      {
+        "sourceId": "gdelt-news-leads",
+        "domain": "global",
+        "freshness": "fresh",
+        "status": "available",
+        "leadCount": 0,
+        "note": "News discovery only; every lead remains unverified until checked against primary sources."
+      }
+    ],
+    "missingOrPartialDomains": [
+      {
+        "domain": "macro",
+        "coverage": "partial",
+        "gaps": [
+          "Fed policy-rate decision history and statement extraction",
+          "CPI/PCE/jobs and Treasury curve coverage audit",
+          "USD and global liquidity cross-check"
+        ]
+      },
+      {
+        "domain": "technology",
+        "coverage": "partial",
+        "gaps": [
+          "AI/cloud/data-center capex and backlog extraction",
+          "robotics and quantum industry-wide source coverage",
+          "company guidance and earnings transcript evidence"
+        ]
+      },
+      {
+        "domain": "energy",
+        "coverage": "not_integrated",
+        "gaps": [
+          "EIA generation and demand",
+          "grid/ISO power demand and capacity",
+          "interconnection queues and transmission constraints",
+          "uranium, natural gas and power-price source coverage"
+        ]
+      },
+      {
+        "domain": "semiconductor",
+        "coverage": "partial",
+        "gaps": [
+          "foundry utilization and capacity",
+          "HBM supply and packaging capacity",
+          "semiconductor equipment orders and lead times",
+          "company-specific order/backlog triangulation"
+        ]
+      },
+      {
+        "domain": "financial",
+        "coverage": "partial",
+        "gaps": [
+          "SEC access must be verified on runner",
+          "ETF provider coverage expansion",
+          "credit spreads and bank lending conditions",
+          "funding/liquidity cross-asset coverage"
+        ]
+      },
+      {
+        "domain": "crypto",
+        "coverage": "partial",
+        "gaps": [
+          "BTC/ETH spot ETF flow context with complete coverage",
+          "stablecoin supply and issuer disclosures",
+          "on-chain activity, fees and protocol revenue",
+          "DEX liquidity and cross-chain capital movement",
+          "OKB venue/token-specific primary-source coverage"
+        ]
+      },
+      {
+        "domain": "geopolitics",
+        "coverage": "partial",
+        "gaps": [
+          "global country and conflict coverage",
+          "sanctions/export-control primary sources",
+          "policy-to-company exposure mapping"
+        ]
+      }
+    ],
+    "entityCount": 0,
+    "intelligenceBrainStatus": "awaiting_verified_events"
+  }
+}

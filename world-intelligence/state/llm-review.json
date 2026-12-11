@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:00:23.624Z",
+  "provider": "openai-compatible",
+  "model": null,
+  "status": "skipped_no_verified_events",
+  "reviews": [],
+  "warnings": [
+    "No verified or partially verified events are available; no model call was made."
+  ]
+}

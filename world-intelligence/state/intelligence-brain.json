@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T14:00:23.592Z",
+  "status": "awaiting_verified_events",
+  "executiveSummary": "Chưa có event nào được ingest vào ledger. Intelligence Brain không đủ bằng chứng để kết luận xu hướng, quan hệ nhân quả hoặc thay đổi luận điểm.",
+  "counts": {
+    "focusAssets": 23,
+    "assetsWithEvents": 0,
+    "latestEvents": 0,
+    "explicitCausalEdges": 0,
+    "crossDomainCoOccurrences": 0,
+    "unresolvedContradictions": 0,
+    "eventsNeedingReview": 0
+  },
+  "assetAssessments": [
+    {
+      "asset": "NVDA",
+      "category": "semiconductor",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "AMD",
+      "category": "semiconductor",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "TSM",
+      "category": "semiconductor",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "ASML",
+      "category": "semiconductor",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "MU",
+      "category": "semiconductor",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "KLAC",
+      "category": "semiconductor_equipment",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "AMAT",
+      "category": "semiconductor_equipment",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "LRCX",
+      "category": "semiconductor_equipment",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "MSFT",
+      "category": "big_tech_cloud",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "AMZN",
+      "category": "big_tech_cloud",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "AAPL",
+      "category": "big_tech_cloud",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "IBM",
+      "category": "big_tech_cloud",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "IONQ",
+      "category": "quantum",
+      "priority": "research",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "CEG",
+      "category": "energy_power",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "VST",
+      "category": "energy_power",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "GEV",
+      "category": "energy_power",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "PLTR",
+      "category": "ai_data_intelligence",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "CRWD",
+      "category": "cybersecurity",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "PANW",
+      "category": "cybersecurity",
+      "priority": "deep",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "MP",
+      "category": "strategic_materials",
+      "priority": "research",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "BTC",
+      "category": "crypto",
+      "priority": "observation_only",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "ETH",
+      "category": "crypto",
+      "priority": "observation_only",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    },
+    {
+      "asset": "OKB",
+      "category": "crypto",
+      "priority": "observation_only",
+      "status": "no_qualifying_event_in_ledger",
+      "eventCount": 0,
+      "facts": [],
+      "interpretations": [],
+      "hypotheses": [],
+      "explicitCausalEdges": [],
+      "evidencePackets": []
+    }
+  ],
+  "crossDomainClusters": [],
+  "contradictions": [],
+  "reviewQueue": [],
+  "dataHealth": {
+    "summary": {
+      "total": 13,
+      "fresh": 10,
+      "stale": 0,
+      "blocked": 2,
+      "missing": 1,
+      "unknown": 0,
+      "delayedByDesign": 1
+    },
+    "blockedOrStaleSources": [
+      {
+        "sourceId": "capital-flow",
+        "status": "blocked",
+        "freshness": "fresh",
+        "asOf": null
+      },
+      {
+        "sourceId": "eia-energy",
+        "status": "unavailable",
+        "freshness": "blocked",
+        "asOf": null
+      },
+      {
+        "sourceId": "semiconductor-capacity-hbm",
+        "status": "missing",
+        "freshness": "not_integrated",
+        "asOf": null
+      }
+    ]
+  },
+  "policy": {
+    "fixedUniverseAssetCount": 23,
+    "cryptoObservationOnly": true,
+    "factsInterpretationsHypothesesRemainSeparate": true,
+    "causalEdgesAreOnlyThoseExplicitlyDeclaredInSourceEvents": true,
+    "coOccurrenceIsNotCausation": true,
+    "noInventedEvidenceOrNumbers": true,
+    "noPriceProbabilityInference": true,
+    "researchOnly": true,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false
+  },
+  "llmReviewContract": {
+    "required": true,
+    "mode": "human_or_external_llm_review_not_run_by_this_workflow",
+    "instruction": "Review only supplied event/evidence records. Never invent facts, URLs, numbers, dates, causal edges, counter-evidence or confidence. Distinguish fact, interpretation and hypothesis. Treat co-occurrence as a question, not causation. Return claim, mechanism, supportingEvidenceRefs, counterEvidence, assumptions, invalidationConditions, confidenceRationale and unresolvedQuestions. If evidence is insufficient, return insufficient_evidence."
+  }
+}
