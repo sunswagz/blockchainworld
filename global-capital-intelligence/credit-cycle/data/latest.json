@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T23:12:16.050Z",
+  "updatedAt": "2026-12-11T15:27:57.353Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -102794,10 +102794,6 @@
       "group": "credit",
       "observations": [
         {
-          "date": "2023-12-11",
-          "value": 3.79
-        },
-        {
           "date": "2023-12-12",
           "value": 3.76
         },
@@ -105936,9 +105932,13 @@
         {
           "date": "2026-12-09",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-10",
+          "value": 3.76
         }
       ],
-      "lastUpdated": "2026-12-09",
+      "lastUpdated": "2026-12-10",
       "status": "ok",
       "error": null
     },
@@ -105947,10 +105947,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-11",
-          "value": 1.1
-        },
         {
           "date": "2023-12-12",
           "value": 1.09
@@ -109086,9 +109082,13 @@
         {
           "date": "2026-12-09",
           "value": 0.95
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.97
         }
       ],
-      "lastUpdated": "2026-12-09",
+      "lastUpdated": "2026-12-10",
       "status": "ok",
       "error": null
     },
@@ -121240,9 +121240,13 @@
         {
           "date": "2026-12-09",
           "value": 20.73
+        },
+        {
+          "date": "2026-12-10",
+          "value": 26.23
         }
       ],
-      "lastUpdated": "2026-12-09",
+      "lastUpdated": "2026-12-10",
       "status": "ok",
       "error": null
     },
@@ -141828,9 +141832,13 @@
         {
           "date": "2026-12-09",
           "value": 3.91
+        },
+        {
+          "date": "2026-12-10",
+          "value": 4.15
         }
       ],
-      "lastUpdated": "2026-12-09",
+      "lastUpdated": "2026-12-10",
       "status": "ok",
       "error": null
     },
