@@ -11,7 +11,7 @@ const makeSandbox = () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "wil-review-"));
   for (const relative of [
     "scripts/run-llm-review.mjs", "scripts/build-thesis-registry.mjs",
-    "scripts/build-capital-os-consumers.mjs", "config/focus-universe.json"
+    "scripts/build-capital-os-consumers.mjs", "scripts/run-existing-risk-engine.py", "config/focus-universe.json", "config/risk-engine-compatibility.json"
   ]) {
     const from = path.join(SOURCE, relative);
     const to = path.join(root, "world-intelligence", relative);
