@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : garrytan/gstack (143.226 sao)
+     Kho    : garrytan/gstack (143.625 sao)
      Đường  : design-review
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/garrytan/gstack/main/design-review/SKILL.md
-     sha256 : 660b611d4eb70c57 · nhập 2026-12-10T09:56:29.677Z
+     sha256 : e9549a64b6b4ac1e · nhập 2026-12-11T23:50:16.477Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 
@@ -11,7 +11,7 @@
 name: design-review
 preamble-tier: 4
 version: 2.0.0
-description: "Designer's eye QA: finds and fixes visual, spacing, hierarchy issues; --build checks UI while you build it. Use for: visual design audit, design qa. (gstack)"
+description: "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)"
 allowed-tools:
   - Bash
   - Read
