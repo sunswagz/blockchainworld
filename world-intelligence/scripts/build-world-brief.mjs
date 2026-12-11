@@ -8,6 +8,8 @@ const FOCUS = JSON.parse(fs.readFileSync(path.join(ROOT, "world-intelligence/con
 const now = new Date();
 const brainPath = path.join(ROOT, "world-intelligence/state/intelligence-brain.json");
 const intelligenceBrain = fs.existsSync(brainPath) ? JSON.parse(fs.readFileSync(brainPath, "utf8")) : null;
+const thesisPath = path.join(ROOT, "world-intelligence/state/thesis-registry.json");
+const thesisRegistry = fs.existsSync(thesisPath) ? JSON.parse(fs.readFileSync(thesisPath, "utf8")) : null;
 const ledger = fs.existsSync(LEDGER)
   ? fs.readFileSync(LEDGER, "utf8").split(/\r?\n/).filter(Boolean).map((line, index) => {
       try { return JSON.parse(line); }
@@ -81,6 +83,7 @@ const brief = {
   daily: { windowHours: 24, qualifyingEventCount: daily.length, items: daily },
   weekly: { windowDays: 7, qualifyingEventCount: weekly.length, items: weekly, focusUniverseImpact: focusImpact },
   dataWarnings: warnings,
+  thesisRegistry: thesisRegistry ? { status: thesisRegistry.status, counts: thesisRegistry.counts, theses: thesisRegistry.theses.slice(0, 20) } : null,
   intelligenceBrain: intelligenceBrain ? {
     status: intelligenceBrain.status,
     executiveSummary: intelligenceBrain.executiveSummary,
