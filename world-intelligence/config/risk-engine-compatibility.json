@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "engine": "tu-cam-thanh-runtime/trader/risk.py",
+  "purpose": "Perpetual trade-proposal risk gate; not a portfolio-allocation engine.",
+  "supportedAssets": [],
+  "observationOnlyAssets": [
+    "BTC",
+    "ETH",
+    "OKB"
+  ],
+  "unsupportedCategories": [
+    "equity",
+    "semiconductor",
+    "big_tech_cloud",
+    "energy_power",
+    "quantum",
+    "ai_data_intelligence",
+    "cybersecurity",
+    "strategic_materials"
+  ],
+  "policy": {
+    "failClosed": true,
+    "neverPromoteObservationOnlyAssets": true,
+    "neverInferTradeability": true,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false
+  }
+}
