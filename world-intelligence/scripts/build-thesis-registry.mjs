@@ -32,9 +32,9 @@ if (review.status === "completed") {
     const thesisId = "TH-" + createHash("sha256").update(item.asset + "|" + normalize(item.claim)).digest("hex").slice(0, 16);
     const supporting = item.supportEventIds.map(id => latestEvents.get(id)).filter(Boolean);
     const counter = item.counterEventIds.map(id => latestEvents.get(id)).filter(Boolean);
-    if (supporting.length !== item.supportEventIds.length || counter.length !== item.counterEventIds.length) throw new Error(\`Thesis \${thesisId} references missing event revisions.\`);
-    if (item.verdict === "strengthening" && !supporting.length) throw new Error(\`Thesis \${thesisId} has no support evidence.\`);
-    if (["weakening", "rejected"].includes(item.verdict) && !counter.length) throw new Error(\`Thesis \${thesisId} has no counter evidence.\`);
+    if (supporting.length !== item.supportEventIds.length || counter.length !== item.counterEventIds.length) throw new Error(`Thesis ${thesisId} references missing event revisions.`);
+    if (item.verdict === "strengthening" && !supporting.length) throw new Error(`Thesis ${thesisId} has no support evidence.`);
+    if (["weakening", "rejected"].includes(item.verdict) && !counter.length) throw new Error(`Thesis ${thesisId} has no counter evidence.`);
     const previous = latestById.get(thesisId);
     const record = {
       thesisId, revision: (previous?.revision ?? 0) + 1,
@@ -71,4 +71,4 @@ const output = {
   policy: { appendOnlyHistory: true, everyRevisionHasEvidenceRefs: true, humanReviewRequired: true, noPricePrediction: true, noTradeExecution: true }
 };
 fs.writeFileSync(path.join(STATE, "thesis-registry.json"), JSON.stringify(output, null, 2) + "\n");
-console.log(\`Thesis Registry: \${records.length} current theses, \${appended.length} new revisions.\`);
+console.log(`Thesis Registry: ${records.length} current theses, ${appended.length} new revisions.`);
