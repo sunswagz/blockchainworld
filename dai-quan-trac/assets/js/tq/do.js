@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_TQ_DO = {
- "generatedAt": "2026-12-10T09:56:32.685Z",
+ "generatedAt": "2026-12-11T06:03:23.226Z",
  "tuDo": [
   "brent",
   "nhandante",
@@ -12,13 +12,12 @@ window.DQT_TQ_DO = {
  "do": {
   "brent": {
    "nhan": "Dầu Brent",
-   "so": 89.92,
+   "so": 87.54,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": "Cùng một số với bảng Việt Nam — cú sốc Hormuz đánh cả hai nước, đó là điểm chứ không phải trùng lặp.",
    "muc": "y",
    "lich": [
-    107.63,
     104.61,
     105.68,
     108.75,
@@ -82,27 +81,27 @@ window.DQT_TQ_DO = {
     89.89,
     90.75,
     89.7,
-    89.92
+    90.18,
+    87.54
    ],
-   "doi7": -5.1,
-   "doi30": -22,
+   "doi7": -8.2,
+   "doi30": -23.8,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "Trên 90 là vượt vùng dự báo EIA; dưới 75 là về mức trước xung đột."
    },
-   "luc": "2026-12-10T09:56:32.329Z"
+   "luc": "2026-12-11T06:03:22.969Z"
   },
   "nhandante": {
    "nhan": "USD/CNY",
-   "so": 6.6856,
+   "so": 6.6882,
    "dv": "nhân dân tệ",
    "nguon": "open.er-api.com · USD/CNY",
    "ghi": "Lấy chung một lượt gọi với USD/VND — cùng phản hồi, không tốn thêm lượt nào.",
    "muc": "g",
    "lich": [
-    6.728,
     6.7253,
     6.7309,
     6.7156,
@@ -191,27 +190,27 @@ window.DQT_TQ_DO = {
     6.674,
     6.6797,
     6.6849,
-    6.6856
+    6.6856,
+    6.6882
    ],
    "doi7": 0.2,
-   "doi30": 0.1,
+   "doi30": 0,
    "nguong": {
     "g": 7,
     "r": 7.3,
     "nghich": false,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (6,76). Vượt 7,30 kéo dài mới là áp lực dòng vốn ra thấy rõ."
    },
-   "luc": "2026-12-10T09:56:32.329Z"
+   "luc": "2026-12-11T06:03:22.969Z"
   },
   "bandan": {
    "nhan": "Chỉ số bán dẫn (SOXX)",
-   "so": 135.55,
+   "so": 128.74,
    "dv": "USD",
    "nguon": "Yahoo Finance · SOXX",
    "ghi": "Chỉ báo THAY THẾ và phải đọc rất cẩn thận: nó đo sức khoẻ NGÀNH bán dẫn toàn cầu, KHÔNG đo năng lực chip của Trung Quốc. Ngành nóng lên không có nghĩa Trung Quốc tiếp cận được tầng tiên tiến.",
    "muc": "r",
    "lich": [
-    172.48,
     175.69,
     165.8,
     166.28,
@@ -274,27 +273,27 @@ window.DQT_TQ_DO = {
     137.6,
     131.86,
     130.95,
-    135.55
+    135.55,
+    128.74
    ],
-   "doi7": -1.7,
-   "doi30": -20.4,
+   "doi7": -11.1,
+   "doi30": -26,
    "nguong": {
     "g": 480,
     "r": 400,
     "nghich": true,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (521 USD) chứ chưa có chuỗi dài để hiệu chỉnh — cùng hạng yếu với đồng hồ văn bản liên bang bên Việt Nam. Đọc để theo nhịp, không để kết luận."
    },
-   "luc": "2026-12-10T09:56:32.432Z"
+   "luc": "2026-12-11T06:03:23.035Z"
   },
   "thitruongtq": {
    "nhan": "Quỹ ETF Trung Quốc (FXI)",
-   "so": 31.3,
+   "so": 30.9,
    "dv": "USD",
    "nguon": "Yahoo Finance · FXI",
    "ghi": "Chỉ báo THAY THẾ — đánh giá của nhà đầu tư nước ngoài về cổ phiếu Trung Quốc, đối xứng với VNM bên Việt Nam.",
    "muc": "y",
    "lich": [
-    34.35,
     34.49,
     34.84,
     34.4,
@@ -357,27 +356,27 @@ window.DQT_TQ_DO = {
     31.06,
     31.32,
     31.37,
-    31.3
+    31.3,
+    30.9
    ],
-   "doi7": -1.5,
-   "doi30": -3.7,
+   "doi7": -2.7,
+   "doi30": -4.8,
    "nguong": {
     "g": 38,
     "r": 30,
     "nghich": true,
     "can": "Đặt theo biên độ quan sát. Đỏ khi về sát đáy vùng giao dịch."
    },
-   "luc": "2026-12-10T09:56:32.541Z"
+   "luc": "2026-12-11T06:03:23.152Z"
   },
   "vanban": {
    "nhan": "Văn bản liên bang Mỹ nhắc Trung Quốc",
-   "so": 131,
+   "so": 112,
    "dv": "văn bản / 30 ngày",
    "nguon": "Federal Register API · “China”",
    "ghi": "Đếm NHỊP ĐỘ chú ý của bộ máy quản lý Mỹ, không đếm mức nghiêm trọng. Nền cao hơn Việt Nam nhiều nên ngưỡng cũng khác.",
    "muc": "g",
    "lich": [
-    83,
     86,
     85,
     89,
@@ -466,27 +465,27 @@ window.DQT_TQ_DO = {
     121,
     125,
     129,
-    131
+    131,
+    112
    ],
-   "doi7": 3.1,
-   "doi30": 59.8,
+   "doi7": -18.2,
+   "doi30": 28.7,
    "nguong": {
     "g": 150,
     "r": 250,
     "nghich": false,
     "can": "Nền quan sát ở lượt đo đầu: 128 văn bản/30 ngày — cao hơn Việt Nam khoảng bốn lần. NGƯỠNG YẾU, chưa đủ chuỗi để hiệu chỉnh. Đọc như nhịp độ chú ý, không phải mức nghiêm trọng."
    },
-   "luc": "2026-12-10T09:56:32.591Z"
+   "luc": "2026-12-11T06:03:23.173Z"
   },
   "hangseng": {
    "nhan": "Hang Seng",
-   "so": 22424.43,
+   "so": 22212.82,
    "dv": "điểm",
    "nguon": "Yahoo Finance · ^HSI",
    "ghi": "Chỉ báo THAY THẾ cho đánh giá của thị trường về Trung Quốc–Hong Kong. Nó KHÔNG đo tài khoá hay chuỗi mệnh lệnh — tức không đo thứ mười hai đồng hồ đang đo. Đọc như nhiệt kế niềm tin bên ngoài.",
    "muc": "r",
    "lich": [
-    24954.47,
     24805.63,
     24917.6,
     24667.24,
@@ -549,17 +548,18 @@ window.DQT_TQ_DO = {
     22351.86,
     22552.78,
     22443.29,
-    22424.43
+    22424.43,
+    22212.82
    ],
-   "doi7": -1.7,
-   "doi30": -2.3,
+   "doi7": -2,
+   "doi30": -4.6,
    "nguong": {
     "g": 25000,
     "r": 23000,
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 22.672–26.038. Xanh khi ≥25.000, đỏ khi ≤23.000."
    },
-   "luc": "2026-12-10T09:56:32.685Z"
+   "luc": "2026-12-11T06:03:23.226Z"
   }
  }
 };
