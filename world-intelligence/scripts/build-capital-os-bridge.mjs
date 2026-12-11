@@ -14,6 +14,7 @@ const contradictionQueue = readOptional("world-intelligence/state/contradiction-
 const brief = readOptional("world-intelligence/state/briefs/latest.json");
 const sourceHealth = readOptional("world-intelligence/state/source-health.json");
 const brain = readOptional("world-intelligence/state/intelligence-brain.json");
+const thesisRegistry = readOptional("world-intelligence/state/thesis-registry.json");
 if (!packets || packets.packets?.length !== 23) throw new Error("Capital bridge requires complete 23-asset intelligence packets");
 const candidates = [];
 for (const packet of packets.packets) {
@@ -58,7 +59,9 @@ const output = {
     briefStatus: brief?.status ?? "not_available",
     intelligenceBrainStatus: brain?.status ?? "not_available",
     intelligenceReviewQueueCount: brain?.counts?.eventsNeedingReview ?? 0,
-    crossDomainCoOccurrencesForReview: brain?.counts?.crossDomainCoOccurrences ?? 0
+    crossDomainCoOccurrencesForReview: brain?.counts?.crossDomainCoOccurrences ?? 0,
+    thesisRegistryStatus: thesisRegistry?.status ?? "not_available",
+    thesisCounts: thesisRegistry?.counts ?? { total: 0, strengthening: 0, weakening: 0, rejected: 0 }
   },
   dataHealth: {
     worldStateStatus: worldState?.status ?? "not_available",
