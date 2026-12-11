@@ -109,3 +109,29 @@ FRED graph CSV collector giữ từng series độc lập: một series lỗi kh
 ### Báo cáo đọc trực tiếp
 
 Sau khi tạo JSON brief, workflow chạy `render-world-brief.mjs` để tạo `world-intelligence/state/briefs/latest.md` và `world-brief-YYYY-MM-DD.md`. Báo cáo Markdown hiển thị kết luận điều hành, event 24 giờ/7 ngày, nguồn bằng chứng, phản chứng, điều kiện vô hiệu luận điểm, tác động tới đủ 23 mã và cảnh báo dữ liệu. Nếu ledger trống, báo cáo nói rõ giới hạn đó.
+
+
+## Phase 4 — LLM Intelligence Reviewer, Thesis Registry & Capital OS Consumers
+
+### LLM Intelligence Reviewer
+Workflow chạy `scripts/run-llm-review.mjs` sau deterministic Brain. Nó chỉ gửi các event `verified` / `partially_verified` đã được ingest, kèm evidence, counter-evidence, causal chain và quality metadata. Model phải trả đủ 23 asset reviews; mọi event ID được kiểm tra lại với ledger. ID không tồn tại, verdict sai hoặc thiếu phản chứng sẽ làm job thất bại thay vì chấp nhận kết quả.
+
+Để bật gọi model thật, thêm GitHub Actions secret `OPENAI_API_KEY`. Có thể đặt repository variable `OPENAI_MODEL` (mặc định `gpt-4.1-mini`) và `OPENAI_BASE_URL` nếu dùng endpoint tương thích OpenAI. Không có secret hoặc không có event đủ điều kiện thì artifact ghi rõ `skipped_*`; không tạo kết quả AI giả. API call có thể phát sinh chi phí theo nhà cung cấp.
+
+### Thesis Registry
+`scripts/build-thesis-registry.mjs` chuyển review có evidence refs thành thesis có ID ổn định, revision, trạng thái strengthening / weakening / rejected, assumptions, counter-evidence, invalidation conditions và confidence rationale. Lịch sử append-only ở `state/theses.jsonl`; bản mới nhất ở `state/thesis-registry.json`. Mọi thesis vẫn yêu cầu human review và không tự thành lệnh giao dịch.
+
+### Capital OS Consumer / Risk Engine boundary
+`scripts/run-existing-risk-engine.py` là adapter gọi trực tiếp `tu-cam-thanh-runtime/trader/risk.py` hiện hữu, không sửa module runtime. Nó chỉ đánh giá proposal đã được cung cấp rõ ràng trong `state/capital-os-risk-input.json`, kèm market state live, account/equity, ATR, thesis có SL/TP và risk config. Kết quả được ghi vào `state/capital-os-risk-decisions.json`.
+
+**Giới hạn tương thích phải giữ rõ:** RiskEngine hiện hữu là trade-proposal gate cho runtime giao dịch/perpetual; nó không phải portfolio-level risk allocator. Focus Universe WIL có 20 cổ phiếu và BTC/ETH/OKB ở chế độ observation-only. Vì vậy `config/risk-engine-compatibility.json` hiện để `supportedAssets: []` và khóa BTC/ETH/OKB; không có tài sản WIL nào được tự ý chuyển thành lệnh. Các candidate thiếu proposal, live price, account context hoặc asset được cho phép sẽ bị chặn. Không được tự tạo SL/TP, ATR, equity hay trạng thái tài khoản từ LLM.
+
+`scripts/build-capital-os-consumers.mjs` chỉ đưa candidate sang trạng thái risk-review-passed khi có strengthening thesis và risk decision có decisionId, timestamp, engine version. Dù qua RiskEngine, candidate vẫn là research-only; allocator eligibility và execution vẫn tắt, chờ một portfolio Risk Engine tương thích cùng quyết định phân bổ vốn riêng.
+
+### Artifact đầu ra mới
+- `state/llm-review.json`
+- `state/theses.jsonl` và `state/thesis-registry.json`
+- `state/capital-os-risk-decisions.json`
+- `state/capital-os-consumers.json`
+
+Nếu không có API key, event đã xác minh hoặc ngữ cảnh giao dịch hợp lệ, pipeline vẫn chạy kín vòng nhưng phải hiển thị trạng thái chờ/chặn chính xác. Đó là fail-closed có chủ đích, không phải lỗi cần che đi.
