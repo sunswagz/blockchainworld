@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "purpose": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
+  "max_snapshot_age_days": {
+    "global-credit-os": 10,
+    "etfiq-daily-flows": 5,
+    "capital-alerts": 5,
+    "capital-flow": 5
+  },
+  "delayed_sources": {
+    "sec-13f": {
+      "cadence": "quarterly",
+      "freshness": "delayed_by_design",
+      "max_age_days": 180
+    }
+  },
+  "never_infer_live_from_workflow_success": true
+}

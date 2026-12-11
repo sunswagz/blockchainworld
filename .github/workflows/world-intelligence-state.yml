@@ -1,0 +1,129 @@
+name: World Intelligence State
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review, edited]
+    branches: [main]
+    paths:
+      - "world-intelligence/**"
+      - "global-capital-intelligence/assets/data/**"
+      - "global-capital-intelligence/credit-cycle/data/**"
+      - "dai-quan-trac/assets/js/data.js"
+      - "dai-quan-trac/assets/js/scan.js"
+      - "knowledge-os/data/**"
+  workflow_dispatch:
+  schedule:
+    - cron: "25 1 * * *"
+  push:
+    branches: [main, "feature/**"]
+    paths:
+      - "world-intelligence/**"
+      - "global-capital-intelligence/assets/data/**"
+      - "global-capital-intelligence/credit-cycle/data/**"
+      - "dai-quan-trac/assets/js/data.js"
+      - "dai-quan-trac/assets/js/scan.js"
+      - "knowledge-os/data/**"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: world-intelligence-state
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Validate data contracts
+        run: node --test world-intelligence/tests/*.test.mjs
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check world-intelligence/scripts/build-world-state.mjs
+          node --check world-intelligence/scripts/collect-live-sources.mjs
+          node --check world-intelligence/scripts/build-source-health.mjs
+          node --check world-intelligence/scripts/ingest-events.mjs
+          node --check world-intelligence/scripts/build-event-index.mjs
+          node --check world-intelligence/scripts/build-intelligence-packets.mjs
+          node --check world-intelligence/scripts/build-intelligence-brain.mjs
+          node --check world-intelligence/scripts/run-llm-review.mjs
+          node --check world-intelligence/scripts/build-thesis-registry.mjs
+          node --check world-intelligence/scripts/build-capital-os-consumers.mjs
+          python -m py_compile world-intelligence/scripts/run-existing-risk-engine.py
+          node --check world-intelligence/scripts/build-world-brief.mjs
+          node --check world-intelligence/scripts/render-world-brief.mjs
+          node --check world-intelligence/scripts/build-capital-os-bridge.mjs
+
+      - name: Validate static Pages build
+        run: node scripts/build-dist.mjs
+
+      - name: Collect public live source observations
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
+        run: node world-intelligence/scripts/collect-live-sources.mjs
+
+      - name: Ingest normalized events
+        run: node world-intelligence/scripts/ingest-events.mjs
+
+      - name: Build Entity Index and Contradiction Queue
+        run: node world-intelligence/scripts/build-event-index.mjs
+
+      - name: Build Evidence Packets
+        run: node world-intelligence/scripts/build-intelligence-packets.mjs
+
+      - name: Build World State
+        run: node world-intelligence/scripts/build-world-state.mjs
+
+      - name: Build Source Health and Freshness Report
+        run: node world-intelligence/scripts/build-source-health.mjs
+
+      - name: Build Evidence-first Intelligence Brain
+        run: node world-intelligence/scripts/build-intelligence-brain.mjs
+
+      - name: Run evidence-grounded LLM Intelligence Reviewer
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
+          OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
+        run: node world-intelligence/scripts/run-llm-review.mjs
+
+      - name: Build append-only Thesis Registry
+        run: node world-intelligence/scripts/build-thesis-registry.mjs
+
+      - name: Build Daily and Weekly World Brief
+        run: node world-intelligence/scripts/build-world-brief.mjs
+
+      - name: Render Readable World Brief
+        run: node world-intelligence/scripts/render-world-brief.mjs
+
+      - name: Export Capital OS Research Bridge
+        run: node world-intelligence/scripts/build-capital-os-bridge.mjs
+
+      - name: Evaluate explicit proposals with existing Risk Engine (fail closed)
+        run: python world-intelligence/scripts/run-existing-risk-engine.py
+
+      - name: Build Capital OS Risk Consumer Adapters
+        run: node world-intelligence/scripts/build-capital-os-consumers.mjs
+
+      - name: Commit snapshot
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- world-intelligence/state/ && [ -z "$(git ls-files --others --exclude-standard world-intelligence/state/)" ]; then
+            echo "World Intelligence state unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add world-intelligence/state/
+          git commit -m "data(world-intelligence): refresh intelligence snapshots and briefs"
+          git push
