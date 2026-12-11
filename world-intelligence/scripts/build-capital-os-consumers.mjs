@@ -64,4 +64,4 @@ const output = {
   }
 };
 fs.writeFileSync(path.join(STATE, "capital-os-consumers.json"), JSON.stringify(output, null, 2) + "\n");
-console.log(\`Capital OS consumer adapter: \${riskIntake.length} candidates; \${output.counts.blocked} blocked; allocator remains disabled.\`);
+console.log(`Capital OS consumer adapter: ${riskIntake.length} candidates; ${output.counts.blocked} blocked; allocator remains disabled.`);
