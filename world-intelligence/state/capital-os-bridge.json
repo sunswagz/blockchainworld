@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T14:00:23.756Z",
+  "generatedAt": "2026-12-12T15:41:37.973Z",
   "policy": {
     "researchOnly": true,
     "executionAllowed": false,
@@ -28,7 +28,7 @@
     "worldStateStatus": "initial_integration_snapshot",
     "warnings": [
       "SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.",
-      "ETFIQ daily-flow coverage is partial; 12 selected tickers are missing.",
+      "ETFIQ daily-flow coverage is partial; 11 selected tickers are missing.",
       "Energy domain has focus assets but no integrated generation/grid/power dataset yet.",
       "Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.",
       "Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed.",
@@ -48,34 +48,33 @@
     "sourceChecks": [
       {
         "sourceId": "global-credit-os",
-        "observedAt": "2026-12-10T23:12:16.050Z",
-        "ageDays": 0.62,
+        "observedAt": "2026-12-12T09:48:32.232Z",
+        "ageDays": 0.25,
         "maxAgeDays": 10,
         "freshness": "fresh",
         "domain": "macro",
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
         "successfulSeries": 29,
         "totalSeries": 29,
-        "latestObservationDate": "2026-12-10",
+        "latestObservationDate": "2026-12-11",
         "status": "available"
       },
       {
         "sourceId": "etfiq-daily-flows",
-        "observedAt": "2026-12-11T06:41:21.649Z",
-        "ageDays": 0.3,
+        "observedAt": "2026-12-12T06:38:02.675Z",
+        "ageDays": 0.38,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
         "provider": "ETFIQ",
-        "asOf": "2026-12-08",
-        "matchedFunds": 22,
+        "asOf": "2026-12-09",
+        "matchedFunds": 23,
         "missingTickers": [
           "CLOU",
           "WCLD",
           "AIQ",
           "BOTZ",
           "WTAI",
-          "CHAT",
           "VPU",
           "PAVE",
           "URA",
@@ -87,22 +86,22 @@
       },
       {
         "sourceId": "capital-alerts",
-        "observedAt": "2026-12-11T07:05:35.593Z",
-        "ageDays": 0.29,
+        "observedAt": "2026-12-12T07:02:20.019Z",
+        "ageDays": 0.36,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
         "dataAsOf": {
-          "sec": "2026-12-11T06:33:18.670Z",
+          "sec": "2026-12-12T06:30:33.814Z",
           "13f": "2026-06-30",
-          "etf": "2026-12-08"
+          "etf": "2026-12-09"
         },
         "status": "watch_only"
       },
       {
         "sourceId": "capital-flow",
-        "observedAt": "2026-12-11T06:33:18.670Z",
-        "ageDays": 0.31,
+        "observedAt": "2026-12-12T06:30:33.814Z",
+        "ageDays": 0.38,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
@@ -168,7 +167,7 @@
         "freshness": "fresh",
         "status": "available",
         "seriesCount": 14,
-        "asOf": "2026-12-10",
+        "asOf": "2026-12-12",
         "note": "Public FRED observations; latest observation dates may lag retrieval date."
       },
       {
