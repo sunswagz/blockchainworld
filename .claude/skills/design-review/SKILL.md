@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : garrytan/gstack (143.625 sao)
+     Kho    : garrytan/gstack (143.806 sao)
      Đường  : design-review
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/garrytan/gstack/main/design-review/SKILL.md
-     sha256 : e9549a64b6b4ac1e · nhập 2026-12-11T23:50:16.477Z
+     sha256 : a56627bdd6e77c29 · nhập 2026-12-13T06:04:59.735Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 
@@ -181,7 +181,7 @@ If `NEEDS_SETUP`: tell the user "gstack's own browser needs a one-time build (~1
 
 ### Translate the Aside scripts step by step
 
-Every `aside repl` script in this skill maps onto `$B` commands. State persists between calls, so a flow is a command sequence, not one script; navigation invalidates `snapshot` refs (re-snapshot before clicking by ref); start every pass with `$B goto`.
+Every `aside repl` script in this skill maps onto `$B` commands. State persists between calls, so a flow is a command sequence, not one script; navigation invalidates `snapshot` refs (re-snapshot before clicking by ref); start each pass once with `$B console --clear` (active tab only, starting a fresh console/pageerror run boundary — not between same-pass navigations; or `$B newtab <url>` if an outgoing page has unload timers) then `$B goto`.
 
 | Aside script step | `$B` equivalent |
 |---|---|
@@ -189,8 +189,8 @@ Every `aside repl` script in this skill maps onto `$B` commands. State persists 
 | `snapshot(pg, { interactive: true })` → `s.tree` | `$B snapshot -i` |
 | `pg.locator("e12").click()` | `$B click @e12` |
 | `pg.fill(sel, text)` | `$B fill @eN "text"` |
-| `DIFF_START`/`DIFF_END` (`s.diff`) | `$B snapshot -D` |
-| `CONSOLE_ERRORS=` (the console hook) | `$B console --errors` |
+| `DIFF_START`/`DIFF_END` (`s.diff`) | `$B snapshot -i -D` (matches `$B snapshot -i`; pair `$B snapshot` with `$B snapshot -D` when non-interactive text changes matter) |
+| `CONSOLE_ERRORS=` (the console hook) | `$B console --errors` (active tab + uncaught pageerrors since pass-start `$B console --clear`) |
 | `pg.screenshot()` + `saveArtifact` | `$B screenshot <path>` (already on disk) |
 | `annotatedScreenshot(pg)` | `$B snapshot -i -a -o <path>` |
 | the responsive loop (`Emulation.setDeviceMetricsOverride`) | `$B responsive <prefix>` |
@@ -330,8 +330,8 @@ DOM mode never scans source (Rule 4): Phase 3 dumps each page's rendered DOM int
 Search for relevant learnings from previous sessions:
 
 ```bash
-_CROSS_PROJ=$(~/.claude/skills/gstack/bin/gstack-config get cross_project_learnings 2>/dev/null || echo "unset")
-echo "CROSS_PROJECT: $_CROSS_PROJ"
+_CROSS_PROJ=$(~/.claude/skills/gstack/bin/gstack-config get cross_project_learnings 2>/dev/null || :)
+echo "CROSS_PROJECT: ${_CROSS_PROJ:-unset}"
 if [ "$_CROSS_PROJ" = "true" ]; then
   { _LE=$(~/.claude/skills/gstack/bin/gstack-learnings-search --limit 10 --cross-project 2>&1 >&3 3>&-); _LR=$?; } 3>&1
 else
@@ -1002,7 +1002,7 @@ DESIGN-FIX RISK:
 3. Compute final design score and AI slop score
 4. Recompute the detector count the same way Phase 0 scanned: DOM mode re-dumps the affected pages after reload into `$REPORT_DIR/dom/$RUN_ID/` and rescans; source mode rescans the files you touched. Then delete `$REPORT_DIR/dom/$RUN_ID/` unless the user passed `--keep-dom`.
 5. **If final scores are WORSE than baseline:** WARN prominently — something regressed
-6. **Pre-Handoff Visual & Taste Gate (first builds and major UI/UX milestones on `ios`, `android`, `web`, `macos`):** Before handoff to the owner, record `gstack-first-use visual-gate --run <dir>` with real target-form-factor screenshots, a reference benchmark against real top-grossing apps (Appllama MCP where available, or documented live references), independent cross-modal visual evaluation by >=2 distinct non-builder model families (`google/gemini-4-carbon` + `openai/gpt-6.2-astra` for Anthropic-authored UI; never same-family grading), and zero open P0/P1 visual, layout, truncation, or taste defects (`docs/first-use-check.md`).
+6. **Pre-Handoff Visual & Taste Gate (first builds and major UI/UX milestones on `ios`, `android`, `web`, `macos`):** Before handoff to the owner, record `gstack-first-use visual-gate --run <dir>` with real target-form-factor screenshots, a reference benchmark against real top-grossing apps (Appllama MCP where available, or documented live references), independent cross-modal visual evaluation by >=2 distinct non-builder model families (`google/gemini-4-carbon` + `openai/gpt-6.3-astra` for Anthropic-authored UI; never same-family grading), and zero open P0/P1 visual, layout, truncation, or taste defects (`docs/first-use-check.md`).
 
 ---
 
