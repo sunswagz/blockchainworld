@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════
    TỰ SINH — ĐỪNG SỬA TAY.
-   Sinh bởi scripts/build-live.mjs lúc 2026-12-13T05:59:01.819Z
+   Sinh bởi scripts/build-live.mjs lúc 2026-12-13T21:50:10.430Z
    Sửa tay sẽ bị ghi đè ở lần cập nhật tự động kế tiếp.
 
    File này đè số đo lên bản chụp trong strength.js.
@@ -11,7 +11,7 @@
 
 /* KT_LIVE_BEGIN */
 var LIVE = {
-  "generatedAt": "2026-12-13T05:59:01.819Z",
+  "generatedAt": "2026-12-13T21:50:10.430Z",
   "date": "13/12/2026",
   "sources": {
     "tvl": "api.llama.fi/v2/chains",
@@ -25,48 +25,48 @@ var LIVE = {
   },
   "chains": {
     "eth": {
-      "tvl": 32286455031,
-      "stab": 128858635696,
+      "tvl": 32347059558,
+      "stab": 128820231245,
       "proto": 1922
     },
     "bnb": {
-      "tvl": 3659956366,
-      "stab": 13029166820,
-      "proto": 1177
+      "tvl": 3648691406,
+      "stab": 13023910441,
+      "proto": 1178
     },
     "sol": {
-      "tvl": 4039849197,
-      "stab": 12867974005,
-      "proto": 497
+      "tvl": 4045806984,
+      "stab": 12888111396,
+      "proto": 499
     },
     "avax": {
-      "tvl": 407339220,
-      "stab": 1011218394,
+      "tvl": 408226886,
+      "stab": 1008211418,
       "proto": 576
     },
     "sui": {
-      "tvl": 339321649,
-      "stab": 515811872,
+      "tvl": 340825450,
+      "stab": 516275082,
       "proto": 141
     },
     "near": {
-      "tvl": 117178772,
-      "stab": 131773612,
+      "tvl": 118071138,
+      "stab": 131770778,
       "proto": 48
     },
     "ton": {
-      "tvl": 33360818,
-      "stab": 550495922,
+      "tvl": 33467714,
+      "stab": 550437128,
       "proto": 98
     },
     "atom": {
-      "tvl": 331224759,
-      "stab": 371278786,
-      "proto": 612
+      "tvl": 267869024,
+      "stab": 371544001,
+      "proto": 615
     },
     "dot": {
-      "tvl": 21917458,
-      "stab": 79416671,
+      "tvl": 21787027,
+      "stab": 78962371,
       "proto": 222
     }
   },
@@ -80,8 +80,8 @@ var LIVE = {
       "providers": [
         "OP Stack"
       ],
-      "tvs": 12190369506,
-      "change7d": 0.0067993571906614925,
+      "tvs": 12279604807,
+      "change7d": 0.0005307458757404238,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -124,8 +124,8 @@ var LIVE = {
       "providers": [
         "Arbitrum"
       ],
-      "tvs": 7477279661,
-      "change7d": 0.017444806233357202,
+      "tvs": 7478226320,
+      "change7d": -0.00529394836319097,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -168,8 +168,8 @@ var LIVE = {
       "providers": [
         "OP Stack"
       ],
-      "tvs": 1248291317,
-      "change7d": 0.013623177396861363,
+      "tvs": 1255171607,
+      "change7d": -0.0007866317236601139,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -212,8 +212,8 @@ var LIVE = {
       "providers": [
         "ZK Stack"
       ],
-      "tvs": 151838683,
-      "change7d": -0.018119797461130793,
+      "tvs": 152236283,
+      "change7d": -0.025560766824720638,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -256,8 +256,8 @@ var LIVE = {
       "providers": [
         "SN Stack"
       ],
-      "tvs": 286104535,
-      "change7d": -0.2557383672915833,
+      "tvs": 296709028,
+      "change7d": -0.2820464280246757,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -298,8 +298,8 @@ var LIVE = {
       "category": "ZK Rollup",
       "hostChain": "Ethereum",
       "providers": [],
-      "tvs": 22538648,
-      "change7d": 0.011462746548032587,
+      "tvs": 22127778,
+      "change7d": -0.03624377722996319,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -340,8 +340,8 @@ var LIVE = {
       "category": "ZK Rollup",
       "hostChain": "Ethereum",
       "providers": [],
-      "tvs": 224523508,
-      "change7d": 0.05154505104497864,
+      "tvs": 225423411,
+      "change7d": 0.025687460678696983,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -384,8 +384,8 @@ var LIVE = {
       "providers": [
         "OP Stack"
       ],
-      "tvs": 866096770,
-      "change7d": -0.0018637320687583392,
+      "tvs": 861342673,
+      "change7d": -0.025882047045088563,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -428,8 +428,8 @@ var LIVE = {
       "providers": [
         "OVM"
       ],
-      "tvs": 16906456,
-      "change7d": -0.03716452546970617,
+      "tvs": 16880960,
+      "change7d": -0.06415429663460626,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -472,8 +472,8 @@ var LIVE = {
       "providers": [
         "OP Stack"
       ],
-      "tvs": 2496041,
-      "change7d": 0.08483053559755427,
+      "tvs": 2469884,
+      "change7d": 0.051098058915665545,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -514,8 +514,8 @@ var LIVE = {
       "category": "Other",
       "hostChain": "Ethereum",
       "providers": [],
-      "tvs": 216177182,
-      "change7d": 0.007571737831807646,
+      "tvs": 214513689,
+      "change7d": -0.03334782790448332,
       "risks": [
         {
           "n": "Sequencer Failure",
@@ -556,8 +556,8 @@ var LIVE = {
       "category": "Other",
       "hostChain": "Ethereum",
       "providers": [],
-      "tvs": 14276619,
-      "change7d": -0.03304490207084254,
+      "tvs": 14277524,
+      "change7d": -0.06008427091925661,
       "risks": [
         {
           "n": "Sequencer Failure",

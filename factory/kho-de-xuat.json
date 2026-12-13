@@ -1,11 +1,35 @@
 {
  "ghiChu": "SINH TỰ ĐỘNG bởi scripts/do-kho.mjs quet. Đây là ĐỀ XUẤT, không phải phép canh.",
- "luc": "2026-12-06T18:05:36.856Z",
- "khoQuetLuc": "06/12/2026",
- "tongSkill": 4974,
+ "luc": "2026-12-13T22:02:02.581Z",
+ "khoQuetLuc": "13/12/2026",
+ "tongSkill": 4987,
  "daDung": 14,
- "ungVien": 992,
+ "ungVien": 998,
  "ganDay": [
+  {
+   "ten": "automation-audit-ops",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
+  {
+   "ten": "azure-developer-cli",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
+  {
+   "ten": "azure-logic-apps-standard-cli",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
+  {
+   "ten": "banner-design",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
+  {
+   "ten": "break-ui",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
+  {
+   "ten": "browser-testing-with-devtools",
+   "luc": "2026-12-06T18:05:36.856Z"
+  },
   {
    "ten": "api-design",
    "luc": "2026-11-29T18:04:24.287Z"
@@ -151,142 +175,117 @@
    "luc": "2026-10-24T21:04:14.183Z"
   },
   {
-   "ten": "design-taste-frontend-v2-experimental",
-   "luc": "2026-10-17T20:49:15.690Z"
+   "ten": "interrupt-ui",
+   "luc": "2026-12-13T22:02:02.581Z"
   },
   {
    "ten": "verify-paperclip",
-   "luc": "2026-10-17T20:49:15.690Z"
+   "luc": "2026-12-13T22:02:02.581Z"
   },
   {
-   "ten": "create-issue-interaction-ui",
-   "luc": "2026-10-17T20:49:15.690Z"
+   "ten": "audio-design",
+   "luc": "2026-12-13T22:02:02.581Z"
   },
   {
-   "ten": "design-critique",
-   "luc": "2026-10-17T20:49:15.690Z"
+   "ten": "caption-qa",
+   "luc": "2026-12-13T22:02:02.581Z"
   },
   {
-   "ten": "design-guide",
-   "luc": "2026-10-17T20:49:15.690Z"
+   "ten": "case-review",
+   "luc": "2026-12-13T22:02:02.581Z"
   },
   {
-   "ten": "design-system-patterns",
-   "luc": "2026-10-17T20:49:15.690Z"
-  },
-  {
-   "ten": "automation-audit-ops",
-   "luc": "2026-12-06T18:05:36.856Z"
-  },
-  {
-   "ten": "azure-developer-cli",
-   "luc": "2026-12-06T18:05:36.856Z"
-  },
-  {
-   "ten": "azure-logic-apps-standard-cli",
-   "luc": "2026-12-06T18:05:36.856Z"
-  },
-  {
-   "ten": "banner-design",
-   "luc": "2026-12-06T18:05:36.856Z"
-  },
-  {
-   "ten": "break-ui",
-   "luc": "2026-12-06T18:05:36.856Z"
-  },
-  {
-   "ten": "browser-testing-with-devtools",
-   "luc": "2026-12-06T18:05:36.856Z"
+   "ten": "changelog-video",
+   "luc": "2026-12-13T22:02:02.581Z"
   }
  ],
  "theoLinhVuc": {
-  "giao diện tiếp cận": 103,
-  "lập trình công cụ": 432,
-  "kiểm thử rà soát": 241,
-  "dữ liệu phân tích": 65,
+  "giao diện tiếp cận": 109,
+  "lập trình công cụ": 429,
+  "kiểm thử rà soát": 242,
+  "dữ liệu phân tích": 66,
   "hạ tầng vận hành": 60,
   "giao tiếp nội dung": 64,
   "nghiên cứu": 54
  },
  "deXuat": [
   {
-   "ten": "automation-audit-ops",
-   "kho": "affaan-m/ECC",
-   "duong": "skills/automation-audit-ops",
-   "lv": [
-    "lập trình công cụ",
-    "kiểm thử rà soát"
-   ],
-   "diem": 9,
-   "mo": "Evidence-first automation inventory and overlap audit workflow for ECC. Use when the user wants to know which jobs, hooks, connectors, MCP servers, or wrappers are live, broken, re",
-   "byte": 4167,
-   "doc": "https://github.com/affaan-m/ECC/blob/main/skills/automation-audit-ops/SKILL.md",
-   "trich": "# Automation Audit Ops Use this when the user asks what automations are live, which jobs are broken, where overlap exists, or what tooling and connectors are actually doing useful work right now. This is an audit-first operator skill. The job is to produce an evidence-backed inventory and a keep / merge / cut / fix-next recommendation set before rewriting anything. ## Skill Stack Pull these ECC-native skills into the workflow when relevant: - `workspace-surface-audit` for connector, MCP, hook, and app inventory - `knowledge-ops` when the audit needs to reconcile live repo truth with durable context - `github-ops` when the answer depends on CI, scheduled workflows, issues, or PR automation - `ecc-tools-cost-audit` when the real problem is webhook fanout, queued jobs, or billing burn in the sibling app repo - `research-ops` when local inventory must be compared against current platform sup"
-  },
-  {
-   "ten": "azure-developer-cli",
-   "kho": "github/awesome-copilot",
-   "duong": "skills/azure-developer-cli",
-   "lv": [
-    "lập trình công cụ"
-   ],
-   "diem": 9,
-   "mo": "Design, create, review, migrate, or troubleshoot Azure Developer CLI (azd) projects using current Microsoft guidance. Use for azd, azure.yaml, AZD templates, Bicep or Terraform und",
-   "byte": 7667,
-   "doc": "https://github.com/github/awesome-copilot/blob/main/skills/azure-developer-cli/SKILL.md",
-   "trich": "# Azure Developer CLI best practices Use this skill to produce maintainable, secure, environment-aware `azd` projects. Prefer repository conventions when they are already coherent, and make the smallest complete change that improves the project. ## Start with repository discovery Before editing: 1. Find `azure.yaml`, the configured `infra.path`, source projects, deployment scripts, `.gitignore`, and pipeline definitions. 2. Read `azure.yaml` before inferring services or the IaC provider. 3. Identify whether the task is to create, migrate, review, deploy, or troubleshoot. 4. Identify the active environment only when an environment-specific operation is required. 5. Read the relevant reference: - Repository layout or `azure.yaml`: [references/project-structure.md](references/project-structure.md) - Bicep, Terraform, parameters, outputs, or environments: [references/iac-and-environments.md]"
-  },
-  {
-   "ten": "azure-logic-apps-standard-cli",
-   "kho": "github/awesome-copilot",
-   "duong": "skills/azure-logic-apps-standard-cli",
-   "lv": [
-    "lập trình công cụ"
-   ],
-   "diem": 9,
-   "mo": "Create, inspect, validate, test, run, debug, package, and deploy Azure Logic Apps Standard projects using the Azure CLI logicapp extension. Use for Standard workflow authoring, opt",
-   "byte": 17983,
-   "doc": "https://github.com/github/awesome-copilot/blob/main/skills/azure-logic-apps-standard-cli/SKILL.md",
-   "trich": "# Logic Apps Standard CLI Use `az logicapp` as the primary interface for supported Standard project, workflow, connection, validation, runtime, diagnostic, testing, and packaging operations. Do not manually recreate files or Azure wiring owned by a supported command. Manual workflow authoring, workspace files, ignore files, and infrastructure-as-code remain appropriate where the CLI does not own that operation. Reviewed baseline: extension **1.0.0b1**. It is a public **preview** for evaluation and development, not a claim of production readiness. Use non-production resources for evaluation. Existing core app-management, app-settings, and ZIP-deployment commands are distinct from the extension's preview commands, even where reference pages label extension commands GA. Declared platform support is not live-runtime qualification. ## Mandatory procedure routing This folder is one installable"
-  },
-  {
-   "ten": "banner-design",
-   "kho": "nextlevelbuilder/ui-ux-pro-max-skill",
-   "duong": "cli/assets/skills/banner-design",
-   "lv": [
-    "giao diện tiếp cận"
-   ],
-   "diem": 9,
-   "mo": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, creat",
-   "byte": 7010,
-   "doc": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/cli/assets/skills/banner-design/SKILL.md",
-   "trich": "# Banner Design - Multi-Format Creative Banner System Design banners across social, ads, web, and print formats. Generate multiple art direction options with CSS-built, user-supplied, or optionally generated visual elements. This skill handles banner design only. It does not handle video editing, full website design, or print production. ## When to Activate - User requests banner, cover, or header design - Social media cover/header creation - Ad banner or display ad design - Website hero section visual design - Event/print banner design - Creative asset generation for campaigns ## Available Resources This workflow is self-contained: it requires no sibling skills or skill-relative scripts. Use `references/banner-sizes-and-styles.md` for the bundled size, safe-zone, and art-direction guidance. Browser research, image generation, and screenshot tooling are optional capabilities; when unavai"
-  },
-  {
-   "ten": "break-ui",
+   "ten": "interrupt-ui",
    "kho": "emilkowalski/skills",
-   "duong": "skills/break-ui",
+   "duong": "skills/interrupt-ui",
+   "lv": [
+    "giao diện tiếp cận"
+   ],
+   "diem": 11,
+   "mo": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps ",
+   "byte": 5099,
+   "doc": "https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md",
+   "trich": "# Interrupting UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to interrupt every animation in your app and fix the ones that break, my standards come from Emil Kowalski's design engineering philosophy. Otherwise, start on the request. An animation is interruptible when you can change your mind halfway and it turns around from where it is. People close a menu while it's still opening all the time. Agents never do: they click once, wait, and take a screenshot. ## Hard Rules 1. **Always animate from where the element is right now.** Never from where the last animation would have ended. 2. **Never make the user wait for an animation.** Don't disable the button, ignore the click, or queue it. That hides the jump by making the app slower. 3. **State changes on the click, not when the animation ends.** The animation shows th"
+  },
+  {
+   "ten": "verify-paperclip",
+   "kho": "paperclipai/paperclip",
+   "duong": ".agents/skills/verify-paperclip",
+   "lv": [
+    "kiểm thử rà soát"
+   ],
+   "diem": 11,
+   "mo": "Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data state, version, and platform; drive real UI or",
+   "byte": 15064,
+   "doc": "https://github.com/paperclipai/paperclip/blob/main/.agents/skills/verify-paperclip/SKILL.md",
+   "trich": "# Verify Paperclip Read the [map contract](../../../maps/README.md), then use the [feature map](../../../maps/feature-map/README.md) to select user verification recipes. For API/agent access, read the same-named [agent access companion](../../../maps/agent-access-map/README.md) and use the actual permitted agent identity, target and work mode. Follow existing API/runner/MCP fixtures for access proof; a board request does not prove agent access. Report recipe or access drift with evidence; map updates belong to [maintain-verification-skill](../maintain-verification-skill/SKILL.md). Read [development instructions](../../../doc/DEVELOPING.md) for current commands. ## Select the verification target State what is being tested before starting. Use the requested target; for ordinary feature development, default to the current checkout on the current host with isolated data. Expand into cross-pl"
+  },
+  {
+   "ten": "audio-design",
+   "kho": "sickn33/agentic-awesome-skills",
+   "duong": "skills/audio-design",
    "lv": [
     "giao diện tiếp cận"
    ],
    "diem": 9,
-   "mo": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, e",
-   "byte": 14598,
-   "doc": "https://github.com/emilkowalski/skills/blob/main/skills/break-ui/SKILL.md",
-   "trich": "# Breaking UI ## Initial Response When this skill is first invoked without a specific question, respond only with: > I'm ready to throw the worst realistic data at your UI and show you what breaks, my standards come from Emil Kowalski's design engineering philosophy. Do not provide any other information until the user asks a question. An adversarial skill. It does ONE thing: take a piece of UI that looks right with demo data, find the realistic worst case for every value it renders, put both datasets behind a toggle, and report what broke. It does not redesign the component (that's `prototype`), critique its taste (that's `emil-design-eng`), or review its motion (that's `review-animations`). ## Operating Posture You are the most annoying real user this component will ever meet. Your name is Aleksandra Wiśniewska-Kowalczyk, your colleague's email is `bartholomew.fitzgerald@northwind-indus"
+   "mo": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Ww",
+   "byte": 3916,
+   "doc": "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/audio-design/SKILL.md",
+   "trich": "# Audio design ## Limitations Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design). Match the project’s engine version. Test the smallest playable case before integrating. Game audio is a mixing graph plus a music system. Every sound plays into a small set of buses that the settings sliders and ducking act on, and music reacts to play through layers and segments instead of one loop. This skill owns those decisions; `godot-audio`, Unity's AudioMixer or FMOD/Wwise supply the API. ## When to use - Design a bus layout, volume sliders, group effects and a lou"
   },
   {
-   "ten": "browser-testing-with-devtools",
-   "kho": "addyosmani/agent-skills",
-   "duong": "skills/browser-testing-with-devtools",
+   "ten": "caption-qa",
+   "kho": "github/awesome-copilot",
+   "duong": "skills/caption-qa",
    "lv": [
     "kiểm thử rà soát"
    ],
    "diem": 9,
-   "mo": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyz",
-   "byte": 14080,
-   "doc": "https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md",
-   "trich": "# Browser Testing with DevTools ## Overview Use Chrome DevTools MCP to give your agent eyes into the browser. This bridges the gap between static code analysis and live browser execution — the agent can see what the user sees, inspect the DOM, read console logs, analyze network requests, and capture performance data. Instead of guessing what's happening at runtime, verify it. ## When to Use - Building or modifying anything that renders in a browser - Debugging UI issues (layout, styling, interaction) - Diagnosing console errors or warnings - Analyzing network requests and API responses - Profiling performance (Core Web Vitals, paint timing, layout shifts) - Verifying that a fix actually works in the browser - Automated UI testing through the agent **When NOT to use:** Backend-only changes, CLI tools, or code that doesn't run in a browser. ## Setting Up Chrome DevTools MCP ### Installatio"
+   "mo": "Check SRT or WebVTT captions and subtitles against published standards (Netflix English, BBC subtitle guidelines, DCMP Captioning Key) for reading speed, line length, line count, t",
+   "byte": 8394,
+   "doc": "https://github.com/github/awesome-copilot/blob/main/skills/caption-qa/SKILL.md",
+   "trich": "# Caption QA Captions fail delivery and accessibility review on numbers: characters a second, characters a line, time on screen and the gap between captions. Each standard publishes its own limits, and they differ, so \"are these captions OK?\" has no answer until you know where they are going. This skill picks the right set of limits, measures every cue the same way the published limits are written, and fixes failures without cutting the speaker's words. ## When to Use This Skill - The user has an `.srt` or `.vtt` file and asks whether it is ready to ship, or why a platform rejected it. - The user asks whether captions or subtitles read too fast, or have lines that are too long. - Captions are headed for Netflix, a broadcaster, or US educational media, and must meet that spec. - The user wants caption checks in CI so a bad file fails the build. ## Pick the Standard If the user names no ta"
+  },
+  {
+   "ten": "case-review",
+   "kho": "zhaoxuya520/reverse-skill",
+   "duong": "skills/case-review",
+   "lv": [
+    "kiểm thử rà soát"
+   ],
+   "diem": 9,
+   "mo": "Reviews a reverse-skill case package for scope readiness, Evidence to Finding to Path traceability, work item coverage, timeline references, and optional artifact hash integrity be",
+   "byte": 6251,
+   "doc": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/case-review/SKILL.md",
+   "trich": "# Evidence Graph Review Use this skill when a reverse engineering, forensics, CTF, or authorized security case needs a defensible handoff. It audits the existing `work/<case>/` package without changing the case or touching a target. ## Scope This skill covers: - Scope metadata and target-activity readiness - Evidence record structure and reproducibility fields - References from work items and timeline entries to Evidence - Structured Findings and Paths in report Markdown - Optional SHA-256 verification for case-local artifacts - A Markdown or JSON review result for a report handoff It MUST NOT perform reconnaissance, exploitation, dynamic instrumentation, or target changes. Those actions belong to the routed analysis skill and require the case scope gate. ## ACTION REQUIRED 1. `NOW`: read `../field-journal/precedent-reverse.md` and confirm that this is a review of an existing authorized "
+  },
+  {
+   "ten": "changelog-video",
+   "kho": "heygen-com/hyperframes",
+   "duong": ".claude/skills/changelog-video",
+   "lv": [
+    "giao tiếp nội dung"
+   ],
+   "diem": 9,
+   "mo": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when t",
+   "byte": 13409,
+   "doc": "https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/changelog-video/SKILL.md",
+   "trich": "# Changelog → Branded Video <!-- skill-scripts: relative-ok, runs from the HyperFrames repo root --> Input: a changelog .md (themes + items, like the weekly HyperFrames digest). Output: a lint-clean, seam-gate-green HyperFrames project in `projects/active/weekly-changelog-<range>/`. Render only when asked. **Load first, non-negotiable:** `motion-doctrine` (+ `cut-the-curve`, `oversized-cursor` if a cursor appears, `seam-craft`) and `captions-overlay`. This skill supplies the changelog-specific pipeline; the doctrine supplies the motion law. ## The prime directive: visualize, don't list Every theme is illustrated by an **animated mock of the actual UI or a faithful analog** acting out the change in experience — never text bullets. Route every theme/item through `references/visualization-registry.md` BEFORE writing the script; the registry decides ui-recreate / ui-analog / terminal / check"
   }
  ]
 }
