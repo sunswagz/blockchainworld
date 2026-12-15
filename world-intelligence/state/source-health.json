@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T15:50:13.146Z",
+  "generatedAt": "2026-12-15T20:26:39.973Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
@@ -16,7 +16,7 @@
     {
       "sourceId": "global-credit-os",
       "observedAt": "2026-12-12T09:48:32.232Z",
-      "ageDays": 2.25,
+      "ageDays": 3.44,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
@@ -28,14 +28,14 @@
     },
     {
       "sourceId": "etfiq-daily-flows",
-      "observedAt": "2026-12-12T06:38:02.675Z",
-      "ageDays": 2.38,
+      "observedAt": "2026-12-15T10:54:23.110Z",
+      "ageDays": 0.4,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "provider": "ETFIQ",
-      "asOf": "2026-12-09",
-      "matchedFunds": 23,
+      "asOf": "2026-12-11",
+      "matchedFunds": 24,
       "missingTickers": [
         "CLOU",
         "WCLD",
@@ -46,29 +46,28 @@
         "PAVE",
         "URA",
         "VOO",
-        "FBTC",
         "FETH"
       ],
       "status": "available"
     },
     {
       "sourceId": "capital-alerts",
-      "observedAt": "2026-12-12T07:02:20.019Z",
-      "ageDays": 2.37,
+      "observedAt": "2026-12-15T11:22:55.743Z",
+      "ageDays": 0.38,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "dataAsOf": {
-        "sec": "2026-12-12T06:30:33.814Z",
+        "sec": "2026-12-15T10:46:30.077Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-09"
+        "etf": "2026-12-11"
       },
       "status": "watch_only"
     },
     {
       "sourceId": "capital-flow",
-      "observedAt": "2026-12-12T06:30:33.814Z",
-      "ageDays": 2.39,
+      "observedAt": "2026-12-15T10:46:30.077Z",
+      "ageDays": 0.4,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -134,7 +133,7 @@
       "freshness": "fresh",
       "status": "available",
       "seriesCount": 14,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {
