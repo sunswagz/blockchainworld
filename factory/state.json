@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-16T06:09:07.889Z",
-  "lan": 4802,
+  "generatedAt": "2026-12-16T17:33:27.025Z",
+  "lan": 4812,
   "node": {
     "kinh-thanh": {
-      "luc": "2026-12-16T05:59:12.874Z",
+      "luc": "2026-12-16T17:20:58.257Z",
       "ket": "ok",
-      "giay": 1,
+      "giay": 2,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T05:59:12.874Z",
-      "lucDoi": "2026-12-16T05:59:12.874Z"
+      "lucOk": "2026-12-16T17:20:58.257Z",
+      "lucDoi": "2026-12-16T17:20:58.257Z"
     },
     "do-sat-vien": {
-      "luc": "2026-12-16T05:59:29.518Z",
+      "luc": "2026-12-16T17:21:14.781Z",
       "ket": "ok",
       "giay": 16,
       "doi": false,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T05:59:29.518Z",
+      "lucOk": "2026-12-16T17:21:14.781Z",
       "lucDoi": "2026-12-14T14:22:25.755Z"
     },
     "cong-bo": {
-      "luc": "2026-12-16T05:59:48.498Z",
+      "luc": "2026-12-16T17:21:34.850Z",
       "ket": "ok",
-      "giay": 19,
+      "giay": 20,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T05:59:48.498Z",
-      "lucDoi": "2026-12-16T05:59:48.498Z"
+      "lucOk": "2026-12-16T17:21:34.850Z",
+      "lucDoi": "2026-12-16T17:21:34.850Z"
     },
     "tang-thu-cac": {
-      "luc": "2026-12-16T06:06:53.417Z",
+      "luc": "2026-12-16T17:33:24.853Z",
       "ket": "ok",
-      "giay": 409,
+      "giay": 676,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T06:06:53.417Z",
-      "lucDoi": "2026-12-16T06:06:53.417Z"
+      "lucOk": "2026-12-16T17:33:24.853Z",
+      "lucDoi": "2026-12-16T17:33:24.853Z"
     },
     "dai-quan-trac": {
       "luc": "2026-12-16T06:07:08.739Z",
@@ -69,23 +69,23 @@
       "lucDoi": "2026-08-14T09:16:24.800Z"
     },
     "quan-trac-do": {
-      "luc": "2026-12-16T06:06:56.430Z",
+      "luc": "2026-12-16T17:33:26.442Z",
       "ket": "ok",
-      "giay": 1,
+      "giay": 2,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T06:06:56.430Z",
-      "lucDoi": "2026-12-16T06:06:56.430Z"
+      "lucOk": "2026-12-16T17:33:26.442Z",
+      "lucDoi": "2026-12-16T17:33:26.442Z"
     },
     "dong-dau": {
-      "luc": "2026-12-16T06:06:56.816Z",
+      "luc": "2026-12-16T17:33:27.025Z",
       "ket": "loi",
       "giay": null,
       "doi": false,
       "chuThich": "",
-      "chuoiLoi": 272,
+      "chuoiLoi": 273,
       "vi": "khoa-sai",
       "lucOk": "2026-09-02T11:37:03.712Z",
       "lucDoi": null
@@ -102,48 +102,48 @@
       "lucDoi": "2026-09-05T05:10:45.118Z"
     },
     "ho-bo": {
-      "luc": "2026-12-16T05:59:54.001Z",
+      "luc": "2026-12-16T17:21:57.556Z",
       "ket": "ok",
-      "giay": 5,
+      "giay": 23,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T05:59:54.001Z",
-      "lucDoi": "2026-12-16T05:59:54.001Z"
+      "lucOk": "2026-12-16T17:21:57.556Z",
+      "lucDoi": "2026-12-16T17:21:57.556Z"
     },
     "thai-boc-tu": {
-      "luc": "2026-12-16T05:59:54.589Z",
-      "ket": "ok",
-      "giay": 0,
-      "doi": true,
-      "chuThich": "",
-      "chuoiLoi": 0,
-      "vi": null,
-      "lucOk": "2026-12-16T05:59:54.589Z",
-      "lucDoi": "2026-12-16T05:59:54.589Z"
-    },
-    "thai-boc-tu-cong-truong": {
-      "luc": "2026-12-16T06:00:03.691Z",
-      "ket": "ok",
-      "giay": 9,
-      "doi": true,
-      "chuThich": "",
-      "chuoiLoi": 0,
-      "vi": null,
-      "lucOk": "2026-12-16T06:00:03.691Z",
-      "lucDoi": "2026-12-16T06:00:03.691Z"
-    },
-    "thai-boc-tu-tin": {
-      "luc": "2026-12-16T06:00:04.302Z",
+      "luc": "2026-12-16T17:21:58.146Z",
       "ket": "ok",
       "giay": 1,
       "doi": true,
       "chuThich": "",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-16T06:00:04.302Z",
-      "lucDoi": "2026-12-16T06:00:04.302Z"
+      "lucOk": "2026-12-16T17:21:58.146Z",
+      "lucDoi": "2026-12-16T17:21:58.146Z"
+    },
+    "thai-boc-tu-cong-truong": {
+      "luc": "2026-12-16T17:22:07.296Z",
+      "ket": "ok",
+      "giay": 9,
+      "doi": true,
+      "chuThich": "",
+      "chuoiLoi": 0,
+      "vi": null,
+      "lucOk": "2026-12-16T17:22:07.296Z",
+      "lucDoi": "2026-12-16T17:22:07.296Z"
+    },
+    "thai-boc-tu-tin": {
+      "luc": "2026-12-16T17:22:08.222Z",
+      "ket": "ok",
+      "giay": 1,
+      "doi": true,
+      "chuThich": "",
+      "chuoiLoi": 0,
+      "vi": null,
+      "lucOk": "2026-12-16T17:22:08.222Z",
+      "lucDoi": "2026-12-16T17:22:08.222Z"
     },
     "nhap-skill": {
       "luc": "2026-12-16T06:06:55.210Z",
@@ -312,6 +312,96 @@
     }
   },
   "nk": [
+    {
+      "luc": "2026-12-16T17:33:27.025Z",
+      "ma": "dong-dau",
+      "ket": "loi",
+      "giay": null,
+      "doi": false,
+      "chuThich": "",
+      "vi": "khoa-sai"
+    },
+    {
+      "luc": "2026-12-16T17:33:26.442Z",
+      "ma": "quan-trac-do",
+      "ket": "ok",
+      "giay": 2,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:33:24.853Z",
+      "ma": "tang-thu-cac",
+      "ket": "ok",
+      "giay": 676,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:22:08.222Z",
+      "ma": "thai-boc-tu-tin",
+      "ket": "ok",
+      "giay": 1,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:22:07.296Z",
+      "ma": "thai-boc-tu-cong-truong",
+      "ket": "ok",
+      "giay": 9,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:21:58.146Z",
+      "ma": "thai-boc-tu",
+      "ket": "ok",
+      "giay": 1,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:21:57.556Z",
+      "ma": "ho-bo",
+      "ket": "ok",
+      "giay": 23,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:21:34.850Z",
+      "ma": "cong-bo",
+      "ket": "ok",
+      "giay": 20,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:21:14.781Z",
+      "ma": "do-sat-vien",
+      "ket": "ok",
+      "giay": 16,
+      "doi": false,
+      "chuThich": "",
+      "vi": null
+    },
+    {
+      "luc": "2026-12-16T17:20:58.257Z",
+      "ma": "kinh-thanh",
+      "ket": "ok",
+      "giay": 2,
+      "doi": true,
+      "chuThich": "",
+      "vi": null
+    },
     {
       "luc": "2026-12-16T06:09:07.889Z",
       "ma": "tien-hoa-xoay",
@@ -2020,96 +2110,6 @@
       "giay": 9,
       "doi": false,
       "chuThich": "1 điểm yếu · opus-5 · cổng chặn quyết định",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:50.225Z",
-      "ma": "tri-thuc",
-      "ket": "ok",
-      "giay": 0,
-      "doi": false,
-      "chuThich": "",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:50.037Z",
-      "ma": "bao-cao",
-      "ket": "loi",
-      "giay": 7,
-      "doi": false,
-      "chuThich": "opus-5 · max-turns 8",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:41.776Z",
-      "ma": "phieu",
-      "ket": "ok",
-      "giay": 3,
-      "doi": true,
-      "chuThich": "277/287 thước đạt trên 14 cung",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:38.539Z",
-      "ma": "kham-thien-giam-tien-hoa",
-      "ket": "ok",
-      "giay": 14,
-      "doi": false,
-      "chuThich": "phiếu đo 20/20 → 20/20 · opus-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:24.725Z",
-      "ma": "tao-bien-xu-tien-hoa",
-      "ket": "ok",
-      "giay": 14,
-      "doi": false,
-      "chuThich": "phiếu đo 20/20 → 20/20 · opus-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:04:10.617Z",
-      "ma": "thai-boc-tu-tien-hoa",
-      "ket": "ok",
-      "giay": 14,
-      "doi": false,
-      "chuThich": "phiếu đo 20/20 → 20/20 · opus-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:03:56.281Z",
-      "ma": "ho-bo-tien-hoa",
-      "ket": "ok",
-      "giay": 14,
-      "doi": false,
-      "chuThich": "phiếu đo 20/20 → 20/20 · model 8s · opus-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:03:42.289Z",
-      "ma": "tien-hoa-dqt",
-      "ket": "ok",
-      "giay": 23,
-      "doi": false,
-      "chuThich": "ngã ở MODEL · phiếu đo 21/21 → 21/21 · haiku-4-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-09T06:03:19.280Z",
-      "ma": "dong-dau",
-      "ket": "loi",
-      "giay": null,
-      "doi": false,
-      "chuThich": "",
-      "vi": "khoa-sai"
-    },
-    {
-      "luc": "2026-12-09T06:03:18.756Z",
-      "ma": "quan-trac-do",
-      "ket": "ok",
-      "giay": 2,
-      "doi": true,
-      "chuThich": "",
       "vi": null
     }
   ]
