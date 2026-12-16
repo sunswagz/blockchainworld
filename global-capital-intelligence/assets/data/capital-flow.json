@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-15T10:46:30.077Z",
+  "generatedAt": "2026-12-16T06:29:41.070Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,132 @@
     }
   ],
   "events": [
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "cik": "0000002488",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0000002488-26-000227",
+      "document": "xslF345X06/wk-form4_1797369424.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/xslF345X06%2Fwk-form4_1797369424.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "cik": "0000002488",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0000002488-26-000225",
+      "document": "xslF345X06/wk-form4_1797369095.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/xslF345X06%2Fwk-form4_1797369095.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "cik": "0000319201",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-14",
+      "accession": "0001193125-26-497462",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526497462/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "cik": "0000789019",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-15",
+      "accession": "0000789019-26-000292",
+      "document": "xslF345X06/form4.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06%2Fform4.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft",
+      "cik": "0000789019",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-15",
+      "accession": "0000789019-26-000291",
+      "document": "xslF345X06/form4.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06%2Fform4.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "cik": "0001824920",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0001193125-26-498120",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498120/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "cik": "0001824920",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0001193125-26-498118",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526498118/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova",
+      "cik": "0001996810",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0001628280-26-079346",
+      "document": "xslF345X06/wk-form4_1797371438.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000162828026079346/xslF345X06%2Fwk-form4_1797371438.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "cik": "0001535527",
+      "form": "4",
+      "filingDate": "2026-12-15",
+      "reportDate": "2026-12-11",
+      "accession": "0001778564-26-000232",
+      "document": "xslF345X06/form4-12152026_081202.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000232/xslF345X06%2Fform4-12152026_081202.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "AMAT",
       "name": "Applied Materials",
@@ -3485,132 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0000707549-26-000059",
-      "document": "xslF345X06/wk-form4_1794251198.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000059/xslF345X06%2Fwk-form4_1794251198.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "cik": "0000789019",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0000789019-26-000230",
-      "document": "xslF345X06/form4.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000230/xslF345X06%2Fform4.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "AAPL",
-      "name": "Apple",
-      "cik": "0000320193",
-      "form": "8-K",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-05",
-      "accession": "0001140361-26-042798",
-      "document": "ef20085077_8k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126042798/ef20085077_8k.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
-      "cik": "0001868275",
-      "form": "10-Q",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-09-30",
-      "accession": "0001868275-26-000119",
-      "document": "ceg-20260930.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/ceg-20260930.htm",
-      "kind": "financial_report",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "CEG",
-      "name": "Constellation Energy",
-      "cik": "0001868275",
-      "form": "8-K",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-09",
-      "accession": "0001868275-26-000116",
-      "document": "ceg-20261109.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000116/ceg-20261109.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "VST",
-      "name": "Vistra",
-      "cik": "0001692819",
-      "form": "8-K",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-09",
-      "accession": "0001140361-26-042795",
-      "document": "ef20085053_8k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126042795/ef20085053_8k.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "VST",
-      "name": "Vistra",
-      "cik": "0001692819",
-      "form": "10-Q",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-09-30",
-      "accession": "0001692819-26-000025",
-      "document": "vistra-20260930.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/vistra-20260930.htm",
-      "kind": "financial_report",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "cik": "0001045810",
-      "form": "4",
-      "filingDate": "2026-11-06",
-      "reportDate": "2026-11-04",
-      "accession": "0001197647-26-000013",
-      "document": "xslF345X06/wk-form4_1793999520.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000013/xslF345X06%2Fwk-form4_1793999520.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "cik": "0000319201",
-      "form": "8-K",
-      "filingDate": "2026-11-06",
-      "reportDate": "2026-11-04",
-      "accession": "0001193125-26-451824",
-      "document": "d76372d8k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526451824/d76372d8k.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3687,8 +3687,8 @@
       "cik": "0000002488",
       "exchange": "NASDAQ",
       "companyName": "ADVANCED MICRO DEVICES INC",
-      "latestFiled": "2026-12-08",
-      "filingCount": 49,
+      "latestFiled": "2026-12-15",
+      "filingCount": 51,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -3907,8 +3907,8 @@
       "cik": "0000319201",
       "exchange": "NASDAQ",
       "companyName": "KLA CORP",
-      "latestFiled": "2026-11-12",
-      "filingCount": 48,
+      "latestFiled": "2026-12-15",
+      "filingCount": 49,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4108,8 +4108,8 @@
       "cik": "0000789019",
       "exchange": "NASDAQ",
       "companyName": "MICROSOFT CORP",
-      "latestFiled": "2026-12-11",
-      "filingCount": 82,
+      "latestFiled": "2026-12-15",
+      "filingCount": 84,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4368,8 +4368,8 @@
       "cik": "0001824920",
       "exchange": "NYSE",
       "companyName": "IonQ, Inc.",
-      "latestFiled": "2026-12-11",
-      "filingCount": 20,
+      "latestFiled": "2026-12-15",
+      "filingCount": 22,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4545,8 +4545,8 @@
       "cik": "0001996810",
       "exchange": "NYSE",
       "companyName": "GE Vernova Inc.",
-      "latestFiled": "2026-12-02",
-      "filingCount": 8,
+      "latestFiled": "2026-12-15",
+      "filingCount": 9,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4671,8 +4671,8 @@
       "cik": "0001535527",
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
-      "latestFiled": "2026-12-11",
-      "filingCount": 88,
+      "latestFiled": "2026-12-15",
+      "filingCount": 89,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-15T10:46:30.077Z",
+  "updatedAt": "2026-12-16T06:29:41.070Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 830,
+    "filings": 839,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-15T10:46:30.077Z"
+  "lastAttemptAt": "2026-12-16T06:29:41.070Z"
 }
