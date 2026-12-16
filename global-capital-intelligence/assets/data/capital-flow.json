@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-16T06:29:41.070Z",
+  "generatedAt": "2026-12-16T21:41:14.411Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,34 @@
     }
   ],
   "events": [
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "cik": "0001046179",
+      "form": "6-K",
+      "filingDate": "2026-12-16",
+      "reportDate": "2026-12-16",
+      "accession": "0001046179-26-000876",
+      "document": "tsmcazagm20261216.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
+      "kind": "financial_report",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "cik": "0000319201",
+      "form": "4",
+      "filingDate": "2026-12-16",
+      "reportDate": "2026-12-15",
+      "accession": "0001193125-26-499336",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526499336/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "AMD",
       "name": "AMD",
@@ -3583,34 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0001892841-26-000002",
-      "document": "xslF345X06/wk-form4_1794251287.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000189284126000002/xslF345X06%2Fwk-form4_1794251287.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0001316065-26-000014",
-      "document": "xslF345X06/wk-form4_1794251238.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000131606526000014/xslF345X06%2Fwk-form4_1794251238.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3754,8 +3754,8 @@
       "cik": "0001046179",
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "latestFiled": "2026-12-10",
-      "filingCount": 203,
+      "latestFiled": "2026-12-16",
+      "filingCount": 204,
       "metrics": {
         "revenue": null,
         "capex": null,
@@ -3907,8 +3907,8 @@
       "cik": "0000319201",
       "exchange": "NASDAQ",
       "companyName": "KLA CORP",
-      "latestFiled": "2026-12-15",
-      "filingCount": 49,
+      "latestFiled": "2026-12-16",
+      "filingCount": 50,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-16T06:29:41.070Z",
+  "updatedAt": "2026-12-16T21:41:14.411Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 839,
+    "filings": 841,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-16T06:29:41.070Z"
+  "lastAttemptAt": "2026-12-16T21:41:14.411Z"
 }
