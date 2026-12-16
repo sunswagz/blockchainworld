@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T20:26:39.906Z",
+  "generatedAt": "2026-12-16T12:33:17.703Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -69,7 +69,7 @@
     "etfFlows": {
       "provider": "ETFIQ",
       "asOf": "2026-12-11",
-      "updatedAt": "2026-12-15T10:54:23.110Z",
+      "updatedAt": "2026-12-16T06:39:38.588Z",
       "status": "ok",
       "matchedFunds": 24,
       "missingTickers": [
@@ -86,10 +86,10 @@
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-15T11:22:55.743Z",
+      "generatedAt": "2026-12-16T06:57:22.731Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-15T10:46:30.077Z",
+        "sec": "2026-12-16T06:29:41.070Z",
         "13f": "2026-06-30",
         "etf": "2026-12-11"
       },
@@ -151,7 +151,7 @@
       "etfContext": {
         "provider": "ETFIQ",
         "asOf": "2026-12-11",
-        "updatedAt": "2026-12-15T10:54:23.110Z",
+        "updatedAt": "2026-12-16T06:39:38.588Z",
         "matchedFunds": 24,
         "missingTickers": [
           "CLOU",
@@ -182,7 +182,7 @@
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-15T11:22:55.743Z",
+        "generatedAt": "2026-12-16T06:57:22.731Z",
         "signalCount": 0,
         "watchItemCount": 5
       }
