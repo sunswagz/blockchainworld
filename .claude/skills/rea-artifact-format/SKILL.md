@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : morluto/rea (499.117 sao)
+     Kho    : morluto/rea (500.863 sao)
      Đường  : .agents/skills/rea-artifact-format
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-artifact-format/SKILL.md
-     sha256 : aa913c5f4ad6ca0c · nhập 2026-12-14T14:32:51.519Z
+     sha256 : aa913c5f4ad6ca0c · nhập 2026-12-16T06:06:54.766Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 

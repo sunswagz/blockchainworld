@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════
    TỰ SINH — ĐỪNG SỬA TAY.
-   Sinh bởi scripts/build-live.mjs lúc 2026-12-15T12:03:36.532Z
+   Sinh bởi scripts/build-live.mjs lúc 2026-12-16T05:59:12.820Z
    Sửa tay sẽ bị ghi đè ở lần cập nhật tự động kế tiếp.
 
    File này đè số đo lên bản chụp trong strength.js.
@@ -11,8 +11,8 @@
 
 /* KT_LIVE_BEGIN */
 var LIVE = {
-  "generatedAt": "2026-12-15T12:03:36.532Z",
-  "date": "15/12/2026",
+  "generatedAt": "2026-12-16T05:59:12.820Z",
+  "date": "16/12/2026",
   "sources": {
     "tvl": "api.llama.fi/v2/chains",
     "stab": "stablecoins.llama.fi/stablecoinchains",
@@ -25,48 +25,48 @@ var LIVE = {
   },
   "chains": {
     "eth": {
-      "tvl": 30681017215,
-      "stab": 128980170135,
+      "tvl": 30916983533,
+      "stab": 128737269769,
       "proto": 1922
     },
     "bnb": {
-      "tvl": 3516605938,
-      "stab": 13013398858,
-      "proto": 1180
+      "tvl": 3536694617,
+      "stab": 13003451179,
+      "proto": 1182
     },
     "sol": {
-      "tvl": 3920460384,
-      "stab": 12696560179,
-      "proto": 502
+      "tvl": 3921418310,
+      "stab": 12645542447,
+      "proto": 503
     },
     "avax": {
-      "tvl": 391467236,
-      "stab": 952138140,
+      "tvl": 399796576,
+      "stab": 942246155,
       "proto": 576
     },
     "sui": {
-      "tvl": 327211159,
-      "stab": 519682968,
+      "tvl": 327225792,
+      "stab": 523247461,
       "proto": 141
     },
     "near": {
-      "tvl": 107490312,
-      "stab": 131804049,
+      "tvl": 109691636,
+      "stab": 131640349,
       "proto": 48
     },
     "ton": {
-      "tvl": 32111647,
-      "stab": 550333683,
+      "tvl": 31763386,
+      "stab": 550137253,
       "proto": 98
     },
     "atom": {
-      "tvl": 312471906,
-      "stab": 351511800,
+      "tvl": 325871194,
+      "stab": 357426860,
       "proto": 616
     },
     "dot": {
-      "tvl": 21233297,
-      "stab": 78646524,
+      "tvl": 21168083,
+      "stab": 78770865,
       "proto": 222
     }
   },

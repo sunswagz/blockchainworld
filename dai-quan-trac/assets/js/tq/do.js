@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_TQ_DO = {
- "generatedAt": "2026-12-15T12:15:07.166Z",
+ "generatedAt": "2026-12-16T06:06:56.379Z",
  "tuDo": [
   "brent",
   "nhandante",
@@ -12,13 +12,12 @@ window.DQT_TQ_DO = {
  "do": {
   "brent": {
    "nhan": "Dầu Brent",
-   "so": 82.5,
+   "so": 82.22,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": "Cùng một số với bảng Việt Nam — cú sốc Hormuz đánh cả hai nước, đó là điểm chứ không phải trùng lặp.",
    "muc": "y",
    "lich": [
-    108.75,
     105.83,
     104.82,
     103.87,
@@ -82,27 +81,27 @@ window.DQT_TQ_DO = {
     90.18,
     84.77,
     84.78,
-    82.5
+    83.17,
+    82.22
    ],
-   "doi7": -10,
-   "doi30": -21.3,
+   "doi7": -8.5,
+   "doi30": -20.6,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "Trên 90 là vượt vùng dự báo EIA; dưới 75 là về mức trước xung đột."
    },
-   "luc": "2026-12-15T12:15:06.404Z"
+   "luc": "2026-12-16T06:06:56.173Z"
   },
   "nhandante": {
    "nhan": "USD/CNY",
-   "so": 6.7017,
+   "so": 6.7073,
    "dv": "nhân dân tệ",
    "nguon": "open.er-api.com · USD/CNY",
    "ghi": "Lấy chung một lượt gọi với USD/VND — cùng phản hồi, không tốn thêm lượt nào.",
    "muc": "g",
    "lich": [
-    6.7268,
     6.7223,
     6.7218,
     6.7141,
@@ -191,7 +190,8 @@ window.DQT_TQ_DO = {
     6.692,
     6.6956,
     6.688,
-    6.7017
+    6.7017,
+    6.7073
    ],
    "doi7": 0.3,
    "doi30": 0.3,
@@ -201,7 +201,7 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (6,76). Vượt 7,30 kéo dài mới là áp lực dòng vốn ra thấy rõ."
    },
-   "luc": "2026-12-15T12:15:06.404Z"
+   "luc": "2026-12-16T06:06:56.173Z"
   },
   "bandan": {
    "nhan": "Chỉ số bán dẫn (SOXX)",
@@ -211,7 +211,6 @@ window.DQT_TQ_DO = {
    "ghi": "Chỉ báo THAY THẾ và phải đọc rất cẩn thận: nó đo sức khoẻ NGÀNH bán dẫn toàn cầu, KHÔNG đo năng lực chip của Trung Quốc. Ngành nóng lên không có nghĩa Trung Quốc tiếp cận được tầng tiên tiến.",
    "muc": "r",
    "lich": [
-    166.28,
     167.35,
     173.03,
     177.69,
@@ -284,7 +283,7 @@ window.DQT_TQ_DO = {
     "nghich": true,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (521 USD) chứ chưa có chuỗi dài để hiệu chỉnh — cùng hạng yếu với đồng hồ văn bản liên bang bên Việt Nam. Đọc để theo nhịp, không để kết luận."
    },
-   "luc": "2026-12-15T12:15:06.458Z"
+   "luc": "2026-12-16T06:06:56.235Z"
   },
   "thitruongtq": {
    "nhan": "Quỹ ETF Trung Quốc (FXI)",
@@ -294,7 +293,6 @@ window.DQT_TQ_DO = {
    "ghi": "Chỉ báo THAY THẾ — đánh giá của nhà đầu tư nước ngoài về cổ phiếu Trung Quốc, đối xứng với VNM bên Việt Nam.",
    "muc": "y",
    "lich": [
-    34.4,
     33.92,
     34.19,
     34.32,
@@ -367,7 +365,7 @@ window.DQT_TQ_DO = {
     "nghich": true,
     "can": "Đặt theo biên độ quan sát. Đỏ khi về sát đáy vùng giao dịch."
    },
-   "luc": "2026-12-15T12:15:06.506Z"
+   "luc": "2026-12-16T06:06:56.296Z"
   },
   "vanban": {
    "nhan": "Văn bản liên bang Mỹ nhắc Trung Quốc",
@@ -476,17 +474,16 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "Nền quan sát ở lượt đo đầu: 128 văn bản/30 ngày — cao hơn Việt Nam khoảng bốn lần. NGƯỠNG YẾU, chưa đủ chuỗi để hiệu chỉnh. Đọc như nhịp độ chú ý, không phải mức nghiêm trọng."
    },
-   "luc": "2026-12-15T12:15:07.130Z"
+   "luc": "2026-12-16T06:06:56.332Z"
   },
   "hangseng": {
    "nhan": "Hang Seng",
-   "so": 22126.36,
+   "so": 21952.18,
    "dv": "điểm",
    "nguon": "Yahoo Finance · ^HSI",
    "ghi": "Chỉ báo THAY THẾ cho đánh giá của thị trường về Trung Quốc–Hong Kong. Nó KHÔNG đo tài khoá hay chuỗi mệnh lệnh — tức không đo thứ mười hai đồng hồ đang đo. Đọc như nhiệt kế niềm tin bên ngoài.",
    "muc": "r",
    "lich": [
-    24667.24,
     24713.78,
     24604.29,
     24750.78,
@@ -549,17 +546,17 @@ window.DQT_TQ_DO = {
     22424.43,
     22227.41,
     22332.37,
-    22126.36
+    21952.18
    ],
-   "doi7": -0.7,
-   "doi30": -5.9,
+   "doi7": -1.4,
+   "doi30": -6.7,
    "nguong": {
     "g": 25000,
     "r": 23000,
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 22.672–26.038. Xanh khi ≥25.000, đỏ khi ≤23.000."
    },
-   "luc": "2026-12-15T12:15:07.166Z"
+   "luc": "2026-12-16T06:06:56.379Z"
   }
  }
 };
