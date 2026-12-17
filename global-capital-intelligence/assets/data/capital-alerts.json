@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-16T22:09:51.479Z",
+  "generatedAt": "2026-12-17T18:21:38.522Z",
   "telegramStatus": "connected_no_new_alerts",
   "signals": [],
   "watchItems": [
@@ -113,7 +113,7 @@
     "minimumEtfFlowPct": 1
   },
   "dataAsOf": {
-    "sec": "2026-12-16T21:41:14.411Z",
+    "sec": "2026-12-17T18:21:15.815Z",
     "13f": "2026-06-30",
     "etf": "2026-12-14"
   },
