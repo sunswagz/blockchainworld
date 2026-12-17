@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:33:17.752Z",
+  "generatedAt": "2026-12-17T07:24:15.024Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
     "total": 13,
-    "fresh": 10,
+    "fresh": 9,
     "stale": 0,
     "blocked": 2,
     "missing": 1,
-    "unknown": 0,
+    "unknown": 1,
     "delayedByDesign": 1
   },
   "checks": [
     {
       "sourceId": "global-credit-os",
       "observedAt": "2026-12-12T09:48:32.232Z",
-      "ageDays": 4.11,
+      "ageDays": 4.9,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
@@ -28,13 +28,13 @@
     },
     {
       "sourceId": "etfiq-daily-flows",
-      "observedAt": "2026-12-16T06:39:38.588Z",
-      "ageDays": 0.25,
+      "observedAt": "2026-12-16T21:51:10.123Z",
+      "ageDays": 0.4,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "provider": "ETFIQ",
-      "asOf": "2026-12-11",
+      "asOf": "2026-12-14",
       "matchedFunds": 24,
       "missingTickers": [
         "CLOU",
@@ -52,22 +52,22 @@
     },
     {
       "sourceId": "capital-alerts",
-      "observedAt": "2026-12-16T06:57:22.731Z",
-      "ageDays": 0.23,
+      "observedAt": "2026-12-16T22:09:51.479Z",
+      "ageDays": 0.38,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "dataAsOf": {
-        "sec": "2026-12-16T06:29:41.070Z",
+        "sec": "2026-12-16T21:41:14.411Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-11"
+        "etf": "2026-12-14"
       },
       "status": "watch_only"
     },
     {
       "sourceId": "capital-flow",
-      "observedAt": "2026-12-16T06:29:41.070Z",
-      "ageDays": 0.25,
+      "observedAt": "2026-12-16T21:41:14.411Z",
+      "ageDays": 0.4,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -115,9 +115,9 @@
     {
       "sourceId": "coingecko-focus-crypto",
       "domain": "crypto",
-      "freshness": "fresh",
-      "status": "available",
-      "note": "BTC/ETH/OKB spot market snapshot; not on-chain net flows."
+      "freshness": "unknown",
+      "status": "unavailable",
+      "note": "HTTP 429"
     },
     {
       "sourceId": "sec-company-filings",
@@ -133,7 +133,7 @@
       "freshness": "fresh",
       "status": "available",
       "seriesCount": 14,
-      "asOf": "2026-12-15",
+      "asOf": "2026-12-16",
       "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T12:33:17.703Z",
+  "generatedAt": "2026-12-17T07:24:14.976Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -68,8 +68,8 @@
     },
     "etfFlows": {
       "provider": "ETFIQ",
-      "asOf": "2026-12-11",
-      "updatedAt": "2026-12-16T06:39:38.588Z",
+      "asOf": "2026-12-14",
+      "updatedAt": "2026-12-16T21:51:10.123Z",
       "status": "ok",
       "matchedFunds": 24,
       "missingTickers": [
@@ -86,15 +86,15 @@
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-16T06:57:22.731Z",
+      "generatedAt": "2026-12-16T22:09:51.479Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-16T06:29:41.070Z",
+        "sec": "2026-12-16T21:41:14.411Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-11"
+        "etf": "2026-12-14"
       },
       "signalCount": 0,
-      "watchItemCount": 5
+      "watchItemCount": 9
     }
   },
   "domains": {
@@ -150,8 +150,8 @@
       ],
       "etfContext": {
         "provider": "ETFIQ",
-        "asOf": "2026-12-11",
-        "updatedAt": "2026-12-16T06:39:38.588Z",
+        "asOf": "2026-12-14",
+        "updatedAt": "2026-12-16T21:51:10.123Z",
         "matchedFunds": 24,
         "missingTickers": [
           "CLOU",
@@ -177,14 +177,14 @@
         "credit spreads and bank lending conditions",
         "funding/liquidity cross-asset coverage"
       ],
-      "etfAsOf": "2026-12-11",
+      "etfAsOf": "2026-12-14",
       "sec13fAsOf": "2026-06-30",
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-16T06:57:22.731Z",
+        "generatedAt": "2026-12-16T22:09:51.479Z",
         "signalCount": 0,
-        "watchItemCount": 5
+        "watchItemCount": 9
       }
     },
     "crypto": {
