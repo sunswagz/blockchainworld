@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-16T21:41:14.411Z",
+  "generatedAt": "2026-12-17T18:21:15.815Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,34 @@
     }
   ],
   "events": [
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "cik": "0001046179",
+      "form": "6-K",
+      "filingDate": "2026-12-17",
+      "reportDate": "2026-12-17",
+      "accession": "0001046179-26-000878",
+      "document": "a20261217.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+      "kind": "financial_report",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "cik": "0001045810",
+      "form": "4",
+      "filingDate": "2026-12-16",
+      "reportDate": "2026-12-14",
+      "accession": "0001696841-26-000022",
+      "document": "xslF345X06/wk-form4_1797458686.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06%2Fwk-form4_1797458686.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "TSM",
       "name": "TSMC",
@@ -3583,34 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0001191534-26-000002",
-      "document": "xslF345X06/wk-form4_1794251364.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000119153426000002/xslF345X06%2Fwk-form4_1794251364.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-09",
-      "reportDate": "2026-11-06",
-      "accession": "0001965462-26-000004",
-      "document": "xslF345X06/wk-form4_1794251323.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000196546226000004/xslF345X06%2Fwk-form4_1794251323.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3620,8 +3620,8 @@
       "cik": "0001045810",
       "exchange": "NASDAQ",
       "companyName": "NVIDIA CORP",
-      "latestFiled": "2026-12-11",
-      "filingCount": 39,
+      "latestFiled": "2026-12-16",
+      "filingCount": 40,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -3754,8 +3754,8 @@
       "cik": "0001046179",
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "latestFiled": "2026-12-16",
-      "filingCount": 204,
+      "latestFiled": "2026-12-17",
+      "filingCount": 205,
       "metrics": {
         "revenue": null,
         "capex": null,
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-16T21:41:14.411Z",
+  "updatedAt": "2026-12-17T18:21:15.815Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 841,
+    "filings": 843,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-16T21:41:14.411Z"
+  "lastAttemptAt": "2026-12-17T18:21:15.815Z"
 }
