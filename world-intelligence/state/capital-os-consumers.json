@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T07:24:15.281Z",
+  "generatedAt": "2026-12-18T06:45:41.907Z",
   "status": "no_research_candidates",
   "riskEngine": {
     "implementationReference": "tu-cam-thanh-runtime/trader/risk.py",

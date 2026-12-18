@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T07:24:14.976Z",
+  "generatedAt": "2026-12-18T06:45:41.551Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -61,17 +61,17 @@
       "referenceIndicatorCount": 3
     },
     "creditCycle": {
-      "updatedAt": "2026-12-12T09:48:32.232Z",
+      "updatedAt": "2026-12-17T22:18:14.643Z",
       "status": "ok",
       "successfulSeries": 29,
       "totalSeries": 29
     },
     "etfFlows": {
       "provider": "ETFIQ",
-      "asOf": "2026-12-14",
-      "updatedAt": "2026-12-16T21:51:10.123Z",
+      "asOf": "2026-12-15",
+      "updatedAt": "2026-12-17T18:30:42.312Z",
       "status": "ok",
-      "matchedFunds": 24,
+      "matchedFunds": 25,
       "missingTickers": [
         "CLOU",
         "WCLD",
@@ -86,15 +86,15 @@
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-16T22:09:51.479Z",
+      "generatedAt": "2026-12-17T18:57:48.974Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-16T21:41:14.411Z",
+        "sec": "2026-12-17T18:21:15.815Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-14"
+        "etf": "2026-12-15"
       },
       "signalCount": 0,
-      "watchItemCount": 9
+      "watchItemCount": 7
     }
   },
   "domains": {
@@ -109,7 +109,7 @@
       ],
       "observations": {
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
-        "updatedAt": "2026-12-12T09:48:32.232Z",
+        "updatedAt": "2026-12-17T22:18:14.643Z",
         "successfulSeries": 29,
         "totalSeries": 29
       }
@@ -150,9 +150,9 @@
       ],
       "etfContext": {
         "provider": "ETFIQ",
-        "asOf": "2026-12-14",
-        "updatedAt": "2026-12-16T21:51:10.123Z",
-        "matchedFunds": 24,
+        "asOf": "2026-12-15",
+        "updatedAt": "2026-12-17T18:30:42.312Z",
+        "matchedFunds": 25,
         "missingTickers": [
           "CLOU",
           "WCLD",
@@ -177,14 +177,14 @@
         "credit spreads and bank lending conditions",
         "funding/liquidity cross-asset coverage"
       ],
-      "etfAsOf": "2026-12-14",
+      "etfAsOf": "2026-12-15",
       "sec13fAsOf": "2026-06-30",
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-16T22:09:51.479Z",
+        "generatedAt": "2026-12-17T18:57:48.974Z",
         "signalCount": 0,
-        "watchItemCount": 9
+        "watchItemCount": 7
       }
     },
     "crypto": {
