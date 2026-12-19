@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:45:41.834Z",
+  "generatedAt": "2026-12-19T06:29:10.684Z",
   "policy": {
     "researchOnly": true,
     "executionAllowed": false,
@@ -28,7 +28,7 @@
     "worldStateStatus": "initial_integration_snapshot",
     "warnings": [
       "SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.",
-      "ETFIQ daily-flow coverage is partial; 10 selected tickers are missing.",
+      "ETFIQ daily-flow coverage is partial; 16 selected tickers are missing.",
       "Energy domain has focus assets but no integrated generation/grid/power dataset yet.",
       "Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.",
       "Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed.",
@@ -38,18 +38,18 @@
     ],
     "sourceHealth": {
       "total": 13,
-      "fresh": 10,
+      "fresh": 9,
       "stale": 0,
       "blocked": 2,
       "missing": 1,
-      "unknown": 0,
+      "unknown": 1,
       "delayedByDesign": 1
     },
     "sourceChecks": [
       {
         "sourceId": "global-credit-os",
         "observedAt": "2026-12-17T22:18:14.643Z",
-        "ageDays": 0.35,
+        "ageDays": 1.34,
         "maxAgeDays": 10,
         "freshness": "fresh",
         "domain": "macro",
@@ -61,23 +61,29 @@
       },
       {
         "sourceId": "etfiq-daily-flows",
-        "observedAt": "2026-12-17T18:30:42.312Z",
+        "observedAt": "2026-12-18T18:12:59.249Z",
         "ageDays": 0.51,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
         "provider": "ETFIQ",
-        "asOf": "2026-12-15",
-        "matchedFunds": 25,
+        "asOf": "2026-12-16",
+        "matchedFunds": 19,
         "missingTickers": [
           "CLOU",
           "WCLD",
+          "HACK",
           "AIQ",
           "BOTZ",
           "WTAI",
+          "CHAT",
           "VPU",
           "PAVE",
           "URA",
+          "URNM",
+          "SETM",
+          "QQQ",
+          "QQQM",
           "VOO",
           "FETH"
         ],
@@ -85,21 +91,21 @@
       },
       {
         "sourceId": "capital-alerts",
-        "observedAt": "2026-12-17T18:57:48.974Z",
+        "observedAt": "2026-12-18T18:48:26.202Z",
         "ageDays": 0.49,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
         "dataAsOf": {
-          "sec": "2026-12-17T18:21:15.815Z",
+          "sec": "2026-12-18T18:04:06.129Z",
           "13f": "2026-06-30",
-          "etf": "2026-12-15"
+          "etf": "2026-12-16"
         },
         "status": "watch_only"
       },
       {
         "sourceId": "capital-flow",
-        "observedAt": "2026-12-17T18:21:15.815Z",
+        "observedAt": "2026-12-18T18:04:06.129Z",
         "ageDays": 0.52,
         "maxAgeDays": 5,
         "freshness": "fresh",
@@ -163,11 +169,11 @@
       {
         "sourceId": "fred-core-macro",
         "domain": "macro",
-        "freshness": "fresh",
-        "status": "available",
-        "seriesCount": 14,
-        "asOf": "2026-12-17",
-        "note": "Public FRED observations; latest observation dates may lag retrieval date."
+        "freshness": "unknown",
+        "status": "unavailable",
+        "seriesCount": 0,
+        "asOf": null,
+        "note": "Only 5/14 FRED series available; minimum 8 required"
       },
       {
         "sourceId": "gdelt-news-leads",

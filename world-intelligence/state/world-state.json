@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T06:45:41.551Z",
+  "generatedAt": "2026-12-19T06:29:10.419Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -68,33 +68,39 @@
     },
     "etfFlows": {
       "provider": "ETFIQ",
-      "asOf": "2026-12-15",
-      "updatedAt": "2026-12-17T18:30:42.312Z",
+      "asOf": "2026-12-16",
+      "updatedAt": "2026-12-18T18:12:59.249Z",
       "status": "ok",
-      "matchedFunds": 25,
+      "matchedFunds": 19,
       "missingTickers": [
         "CLOU",
         "WCLD",
+        "HACK",
         "AIQ",
         "BOTZ",
         "WTAI",
+        "CHAT",
         "VPU",
         "PAVE",
         "URA",
+        "URNM",
+        "SETM",
+        "QQQ",
+        "QQQM",
         "VOO",
         "FETH"
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-17T18:57:48.974Z",
+      "generatedAt": "2026-12-18T18:48:26.202Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-17T18:21:15.815Z",
+        "sec": "2026-12-18T18:04:06.129Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-15"
+        "etf": "2026-12-16"
       },
       "signalCount": 0,
-      "watchItemCount": 7
+      "watchItemCount": 6
     }
   },
   "domains": {
@@ -150,18 +156,24 @@
       ],
       "etfContext": {
         "provider": "ETFIQ",
-        "asOf": "2026-12-15",
-        "updatedAt": "2026-12-17T18:30:42.312Z",
-        "matchedFunds": 25,
+        "asOf": "2026-12-16",
+        "updatedAt": "2026-12-18T18:12:59.249Z",
+        "matchedFunds": 19,
         "missingTickers": [
           "CLOU",
           "WCLD",
+          "HACK",
           "AIQ",
           "BOTZ",
           "WTAI",
+          "CHAT",
           "VPU",
           "PAVE",
           "URA",
+          "URNM",
+          "SETM",
+          "QQQ",
+          "QQQM",
           "VOO",
           "FETH"
         ]
@@ -177,14 +189,14 @@
         "credit spreads and bank lending conditions",
         "funding/liquidity cross-asset coverage"
       ],
-      "etfAsOf": "2026-12-15",
+      "etfAsOf": "2026-12-16",
       "sec13fAsOf": "2026-06-30",
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-17T18:57:48.974Z",
+        "generatedAt": "2026-12-18T18:48:26.202Z",
         "signalCount": 0,
-        "watchItemCount": 7
+        "watchItemCount": 6
       }
     },
     "crypto": {
@@ -224,7 +236,7 @@
   },
   "dataQualityWarnings": [
     "SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.",
-    "ETFIQ daily-flow coverage is partial; 10 selected tickers are missing.",
+    "ETFIQ daily-flow coverage is partial; 16 selected tickers are missing.",
     "Energy domain has focus assets but no integrated generation/grid/power dataset yet.",
     "Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.",
     "Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed."
