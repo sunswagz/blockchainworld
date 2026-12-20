@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:29:10.506Z",
+  "generatedAt": "2026-12-20T06:36:21.006Z",
   "status": "awaiting_verified_events",
   "executiveSummary": "Chưa có event nào được ingest vào ledger. Intelligence Brain không đủ bằng chứng để kết luận xu hướng, quan hệ nhân quả hoặc thay đổi luận điểm.",
   "counts": {
@@ -296,11 +296,11 @@
   "dataHealth": {
     "summary": {
       "total": 13,
-      "fresh": 9,
+      "fresh": 10,
       "stale": 0,
       "blocked": 2,
       "missing": 1,
-      "unknown": 1,
+      "unknown": 0,
       "delayedByDesign": 1
     },
     "blockedOrStaleSources": [
@@ -320,12 +320,6 @@
         "sourceId": "semiconductor-capacity-hbm",
         "status": "missing",
         "freshness": "not_integrated",
-        "asOf": null
-      },
-      {
-        "sourceId": "fred-core-macro",
-        "status": "unavailable",
-        "freshness": "unknown",
         "asOf": null
       }
     ]

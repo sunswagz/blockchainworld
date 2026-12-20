@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T06:29:10.466Z",
+  "generatedAt": "2026-12-20T06:36:20.943Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
     "total": 13,
-    "fresh": 9,
+    "fresh": 10,
     "stale": 0,
     "blocked": 2,
     "missing": 1,
-    "unknown": 1,
+    "unknown": 0,
     "delayedByDesign": 1
   },
   "checks": [
     {
       "sourceId": "global-credit-os",
       "observedAt": "2026-12-17T22:18:14.643Z",
-      "ageDays": 1.34,
+      "ageDays": 2.35,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
@@ -29,7 +29,7 @@
     {
       "sourceId": "etfiq-daily-flows",
       "observedAt": "2026-12-18T18:12:59.249Z",
-      "ageDays": 0.51,
+      "ageDays": 1.52,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -59,7 +59,7 @@
     {
       "sourceId": "capital-alerts",
       "observedAt": "2026-12-18T18:48:26.202Z",
-      "ageDays": 0.49,
+      "ageDays": 1.49,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -73,7 +73,7 @@
     {
       "sourceId": "capital-flow",
       "observedAt": "2026-12-18T18:04:06.129Z",
-      "ageDays": 0.52,
+      "ageDays": 1.52,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -136,11 +136,11 @@
     {
       "sourceId": "fred-core-macro",
       "domain": "macro",
-      "freshness": "unknown",
-      "status": "unavailable",
-      "seriesCount": 0,
-      "asOf": null,
-      "note": "Only 5/14 FRED series available; minimum 8 required"
+      "freshness": "fresh",
+      "status": "available",
+      "seriesCount": 11,
+      "asOf": "2026-12-18",
+      "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {
       "sourceId": "gdelt-news-leads",
