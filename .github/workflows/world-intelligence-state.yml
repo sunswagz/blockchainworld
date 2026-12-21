@@ -79,6 +79,9 @@ jobs:
       - name: Build Post-Fiat Marketplace intelligence snapshots
         run: node world-intelligence/post-fiat-marketplace/scripts/build-marketplace-intelligence.mjs
 
+      - name: Validate generated Post-Fiat Marketplace snapshots
+        run: node world-intelligence/post-fiat-marketplace/scripts/validate-marketplace.mjs
+
       - name: Ingest normalized events
         run: node world-intelligence/scripts/ingest-events.mjs
 
@@ -125,12 +128,12 @@ jobs:
       - name: Commit snapshot
         if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
         run: |
-          if git diff --quiet -- world-intelligence/state/ && [ -z "$(git ls-files --others --exclude-standard world-intelligence/state/)" ]; then
+          if git diff --quiet -- world-intelligence/state/ world-intelligence/post-fiat-marketplace/state/ && [ -z "$(git ls-files --others --exclude-standard world-intelligence/state/ world-intelligence/post-fiat-marketplace/state/)" ]; then
             echo "World Intelligence state unchanged."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add world-intelligence/state/
+          git add world-intelligence/state/ world-intelligence/post-fiat-marketplace/state/
           git commit -m "data(world-intelligence): refresh intelligence snapshots and briefs"
           git push
