@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-18T18:04:06.129Z",
+  "generatedAt": "2026-12-21T21:38:35.812Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -113,6 +113,34 @@
   ],
   "events": [
     {
+      "ticker": "VST",
+      "name": "Vistra",
+      "cik": "0001692819",
+      "form": "8-K",
+      "filingDate": "2026-12-21",
+      "reportDate": "2026-12-21",
+      "accession": "0001140361-26-048913",
+      "document": "ef20088225_8k.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+      "kind": "material_company_update",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "cik": "0001327567",
+      "form": "4",
+      "filingDate": "2026-12-21",
+      "reportDate": "2026-12-17",
+      "accession": "0001493152-26-057677",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226057677/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
       "ticker": "MU",
       "name": "Micron",
       "cik": "0000723125",
@@ -123,6 +151,20 @@
       "document": "mu-20261203.htm",
       "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm",
       "kind": "financial_report",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA",
+      "cik": "0000319201",
+      "form": "4",
+      "filingDate": "2026-12-18",
+      "reportDate": "2026-12-17",
+      "accession": "0001193125-26-503289",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526503289/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
     },
@@ -3569,48 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "form": "4",
-      "filingDate": "2026-11-10",
-      "reportDate": "2026-11-06",
-      "accession": "0001046179-26-000753",
-      "document": "xslF345X06/wk-form4_1794310280.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000753/xslF345X06%2Fwk-form4_1794310280.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "form": "4",
-      "filingDate": "2026-11-10",
-      "reportDate": "2026-11-06",
-      "accession": "0001046179-26-000746",
-      "document": "xslF345X06/wk-form4_1794309328.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000746/xslF345X06%2Fwk-form4_1794309328.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "form": "4",
-      "filingDate": "2026-11-10",
-      "reportDate": "2026-11-06",
-      "accession": "0001046179-26-000745",
-      "document": "xslF345X06/wk-form4_1794309321.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000745/xslF345X06%2Fwk-form4_1794309321.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3755,7 +3755,7 @@
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "latestFiled": "2026-12-17",
-      "filingCount": 205,
+      "filingCount": 202,
       "metrics": {
         "revenue": null,
         "capex": null,
@@ -3908,7 +3908,7 @@
       "exchange": "NASDAQ",
       "companyName": "KLA CORP",
       "latestFiled": "2026-12-18",
-      "filingCount": 51,
+      "filingCount": 52,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4302,7 +4302,7 @@
       "exchange": "NYSE",
       "companyName": "INTERNATIONAL BUSINESS MACHINES CORP",
       "latestFiled": "2026-12-11",
-      "filingCount": 22,
+      "filingCount": 20,
       "metrics": {
         "revenue": {
           "tag": "Revenues",
@@ -4494,8 +4494,8 @@
       "cik": "0001692819",
       "exchange": "NYSE",
       "companyName": "Vistra Corp.",
-      "latestFiled": "2026-11-27",
-      "filingCount": 18,
+      "latestFiled": "2026-12-21",
+      "filingCount": 19,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4546,7 +4546,7 @@
       "exchange": "NYSE",
       "companyName": "GE Vernova Inc.",
       "latestFiled": "2026-12-15",
-      "filingCount": 9,
+      "filingCount": 7,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4672,7 +4672,7 @@
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
       "latestFiled": "2026-12-17",
-      "filingCount": 90,
+      "filingCount": 88,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4730,8 +4730,8 @@
       "cik": "0001327567",
       "exchange": "NASDAQ",
       "companyName": "Palo Alto Networks Inc",
-      "latestFiled": "2026-12-17",
-      "filingCount": 42,
+      "latestFiled": "2026-12-21",
+      "filingCount": 43,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-18T18:04:06.129Z",
+  "updatedAt": "2026-12-21T21:38:35.812Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 854,
+    "filings": 848,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-18T18:04:06.129Z"
+  "lastAttemptAt": "2026-12-21T21:38:35.812Z"
 }
