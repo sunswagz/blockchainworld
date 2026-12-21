@@ -1,11 +1,35 @@
 {
  "ghiChu": "SINH TỰ ĐỘNG bởi scripts/do-kho.mjs quet. Đây là ĐỀ XUẤT, không phải phép canh.",
- "luc": "2026-12-13T22:02:02.581Z",
- "khoQuetLuc": "13/12/2026",
- "tongSkill": 4987,
+ "luc": "2026-12-21T00:27:08.034Z",
+ "khoQuetLuc": "20/12/2026",
+ "tongSkill": 5016,
  "daDung": 14,
- "ungVien": 998,
+ "ungVien": 1003,
  "ganDay": [
+  {
+   "ten": "interrupt-ui",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
+  {
+   "ten": "verify-paperclip",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
+  {
+   "ten": "audio-design",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
+  {
+   "ten": "caption-qa",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
+  {
+   "ten": "case-review",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
+  {
+   "ten": "changelog-video",
+   "luc": "2026-12-13T22:02:02.581Z"
+  },
   {
    "ten": "automation-audit-ops",
    "luc": "2026-12-06T18:05:36.856Z"
@@ -152,140 +176,119 @@
   },
   {
    "ten": "pre-publish-review",
-   "luc": "2026-10-24T21:04:14.183Z"
-  },
-  {
-   "ten": "named-persona-adversarial-review",
-   "luc": "2026-10-24T21:04:14.183Z"
-  },
-  {
-   "ten": "propagate-design-change",
-   "luc": "2026-10-24T21:04:14.183Z"
+   "luc": "2026-12-21T00:27:08.034Z"
   },
   {
    "ten": "a11y-audit",
-   "luc": "2026-10-24T21:04:14.183Z"
+   "luc": "2026-12-21T00:27:08.034Z"
+  },
+  {
+   "ten": "propagate-design-change",
+   "luc": "2026-12-21T00:27:08.034Z"
+  },
+  {
+   "ten": "ui-research",
+   "luc": "2026-12-21T00:27:08.034Z"
   },
   {
    "ten": "ab-test-analysis",
-   "luc": "2026-10-24T21:04:14.183Z"
+   "luc": "2026-12-21T00:27:08.034Z"
   },
   {
    "ten": "accesslint-audit",
-   "luc": "2026-10-24T21:04:14.183Z"
-  },
-  {
-   "ten": "interrupt-ui",
-   "luc": "2026-12-13T22:02:02.581Z"
-  },
-  {
-   "ten": "verify-paperclip",
-   "luc": "2026-12-13T22:02:02.581Z"
-  },
-  {
-   "ten": "audio-design",
-   "luc": "2026-12-13T22:02:02.581Z"
-  },
-  {
-   "ten": "caption-qa",
-   "luc": "2026-12-13T22:02:02.581Z"
-  },
-  {
-   "ten": "case-review",
-   "luc": "2026-12-13T22:02:02.581Z"
-  },
-  {
-   "ten": "changelog-video",
-   "luc": "2026-12-13T22:02:02.581Z"
+   "luc": "2026-12-21T00:27:08.034Z"
   }
  ],
  "theoLinhVuc": {
   "giao diện tiếp cận": 109,
-  "lập trình công cụ": 429,
-  "kiểm thử rà soát": 242,
-  "dữ liệu phân tích": 66,
+  "lập trình công cụ": 431,
+  "kiểm thử rà soát": 243,
+  "dữ liệu phân tích": 69,
   "hạ tầng vận hành": 60,
-  "giao tiếp nội dung": 64,
-  "nghiên cứu": 54
+  "giao tiếp nội dung": 63,
+  "nghiên cứu": 57
  },
  "deXuat": [
   {
-   "ten": "interrupt-ui",
+   "ten": "pre-publish-review",
+   "kho": "code-yeongyu/oh-my-openagent",
+   "duong": ".opencode/skills/pre-publish-review",
+   "lv": [
+    "kiểm thử rà soát"
+   ],
+   "diem": 13,
+   "mo": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to 10 deep agents for deep per-change analysi",
+   "byte": 17181,
+   "doc": "https://github.com/code-yeongyu/oh-my-openagent/blob/main/.opencode/skills/pre-publish-review/SKILL.md",
+   "trich": "# Pre-Publish Review — 12-Agent Release Gate Three-agent-layer review before publishing to npm. Every layer covers a different angle, and every result is mapped onto the release layers below. | Layer | Agents | Type | What They Check | |-------|--------|------|-----------------| | Per-Change Deep Dive | up to 10 | ultrabrain | Each logical change group individually — correctness, edge cases, pattern adherence | | Holistic Review | 1 (+ orchestrator QA) | review-work | Manual QA by the review orchestrator, then one gate reviewer covering goal compliance, code quality, security, and missed context across the full changeset | | Release Synthesis | 1 | oracle | Overall release readiness, version bump, breaking changes, deployment risk | ## Release Layer Taxonomy Every phase classifies evidence and risk across: | Release Layer | Scope | Required version decision | |---|---|---| | `omo pure co"
+  },
+  {
+   "ten": "a11y-audit",
+   "kho": "alirezarezvani/claude-skills",
+   "duong": "engineering-team/a11y-audit/skills/a11y-audit",
+   "lv": [
+    "giao diện tiếp cận",
+    "kiểm thử rà soát"
+   ],
+   "diem": 11,
+   "mo": "Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast, compliance report, CI check) in React, Next.js, Vue, Angular, Svelte or HTML. Scans with a11y_scanner.py",
+   "byte": 9696,
+   "doc": "https://github.com/alirezarezvani/claude-skills/blob/main/engineering-team/a11y-audit/skills/a11y-audit/SKILL.md",
+   "trich": "# Accessibility Audit WCAG 2.2 Accessibility Audit and Remediation Skill ## Description The a11y-audit skill provides a complete accessibility audit pipeline for modern web applications. It implements a three-phase workflow -- Scan, Fix, Verify -- that identifies WCAG 2.2 Level A and AA violations, generates exact fix code per framework, and produces stakeholder-ready compliance reports. For every violation it finds, it provides the precise before/after code fix tailored to your framework (React, Next.js, Vue, Angular, Svelte, or plain HTML). **What this skill does:** 1. **Scans** your codebase for every WCAG 2.2 Level A and AA violation, categorized by severity (Critical, Major, Minor) 2. **Fixes** each violation with framework-specific before/after code patterns 3. **Verifies** that fixes resolve the original violations and introduces no regressions 4. **Reports** findings in a structu"
+  },
+  {
+   "ten": "propagate-design-change",
+   "kho": "Donchitos/Claude-Code-Game-Studios",
+   "duong": ".claude/skills/propagate-design-change",
+   "lv": [
+    "giao diện tiếp cận"
+   ],
+   "diem": 11,
+   "mo": "Finds architecture decisions (ADRs) made stale by a changed GDD and walks through resolving each. Use when the user changed a number or rule in a GDD and asks which ADRs or archite",
+   "byte": 11317,
+   "doc": "https://github.com/Donchitos/Claude-Code-Game-Studios/blob/main/.claude/skills/propagate-design-change/SKILL.md",
+   "trich": "!`bash \"${CLAUDE_SKILL_DIR}/../../hooks/yaml-helper.sh\" resolve_config --keys review_mode,review_gate,automation,automation_always_ask,workflow,system_overrides` Resolved above — use as-is; `--review` overrides `review_mode` for this run. No block → defaults in `.claude/docs/config-resolution.md`. Ask with the question tool. Without one, list the options numbered and end your turn to wait. A skipped or dismissed question is not an answer: ask again in plain text. # Propagate Design Change When a GDD changes, the architecture decisions written against it may no longer hold. This skill finds every ADR the change touches, compares what the ADR assumed with what the GDD says now, and walks the user through each one. **Example:** `/propagate-design-change design/gdd/combat-system.md` Asks follow `.claude/docs/automation-modes.md` (collaborative always asks, guided asks on major choices, auton"
+  },
+  {
+   "ten": "ui-research",
    "kho": "emilkowalski/skills",
-   "duong": "skills/interrupt-ui",
+   "duong": "skills/ui-research",
    "lv": [
-    "giao diện tiếp cận"
+    "giao diện tiếp cận",
+    "nghiên cứu"
    ],
    "diem": 11,
-   "mo": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps ",
-   "byte": 5099,
-   "doc": "https://github.com/emilkowalski/skills/blob/main/skills/interrupt-ui/SKILL.md",
-   "trich": "# Interrupting UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to interrupt every animation in your app and fix the ones that break, my standards come from Emil Kowalski's design engineering philosophy. Otherwise, start on the request. An animation is interruptible when you can change your mind halfway and it turns around from where it is. People close a menu while it's still opening all the time. Agents never do: they click once, wait, and take a screenshot. ## Hard Rules 1. **Always animate from where the element is right now.** Never from where the last animation would have ended. 2. **Never make the user wait for an animation.** Don't disable the button, ignore the click, or queue it. That hides the jump by making the app slower. 3. **State changes on the click, not when the animation ends.** The animation shows th"
+   "mo": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it ",
+   "byte": 9032,
+   "doc": "https://github.com/emilkowalski/skills/blob/main/skills/ui-research/SKILL.md",
+   "trich": "# Researching UI ## Initial Response If the user runs this skill on its own, with no request attached, reply only with: > I'm ready to research how the best interfaces solve your problem, my standards come from Emil Kowalski's design engineering philosophy. Otherwise, start on the request. Agents research UI by reading \"10 best command menus\" articles and averaging them, or by remembering what Linear looks like. Both give you the generic version. Good UI research is using the real thing, noticing what it does that you wouldn't have thought of, and working out why. ## Hard Rules 1. **Memory tells you where to look, never what you saw.** \"Linear's menu opens in 150ms\" from memory is a guess that reads like a fact, and someone will build on it. Open it, or leave it out. 2. **Every finding has a source and how you know it**: *measured*, *read in source*, *documented*, or *seen in a screensho"
   },
   {
-   "ten": "verify-paperclip",
-   "kho": "paperclipai/paperclip",
-   "duong": ".agents/skills/verify-paperclip",
+   "ten": "ab-test-analysis",
+   "kho": "phuryn/pm-skills",
+   "duong": "pm-data-analytics/skills/ab-test-analysis",
    "lv": [
-    "kiểm thử rà soát"
+    "kiểm thử rà soát",
+    "nghiên cứu"
    ],
-   "diem": 11,
-   "mo": "Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data state, version, and platform; drive real UI or",
-   "byte": 15064,
-   "doc": "https://github.com/paperclipai/paperclip/blob/main/.agents/skills/verify-paperclip/SKILL.md",
-   "trich": "# Verify Paperclip Read the [map contract](../../../maps/README.md), then use the [feature map](../../../maps/feature-map/README.md) to select user verification recipes. For API/agent access, read the same-named [agent access companion](../../../maps/agent-access-map/README.md) and use the actual permitted agent identity, target and work mode. Follow existing API/runner/MCP fixtures for access proof; a board request does not prove agent access. Report recipe or access drift with evidence; map updates belong to [maintain-verification-skill](../maintain-verification-skill/SKILL.md). Read [development instructions](../../../doc/DEVELOPING.md) for current commands. ## Select the verification target State what is being tested before starting. Use the requested target; for ordinary feature development, default to the current checkout on the current host with isolated data. Expand into cross-pl"
+   "diem": 9,
+   "mo": "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, ",
+   "byte": 3570,
+   "doc": "https://github.com/phuryn/pm-skills/blob/main/pm-data-analytics/skills/ab-test-analysis/SKILL.md",
+   "trich": "## A/B Test Analysis Evaluate A/B test results with statistical rigor and translate findings into clear product decisions. ### Context You are analyzing A/B test results for **$ARGUMENTS**. If the user provides data files (CSV, Excel, or analytics exports), read and analyze them directly. Generate Python scripts for statistical calculations when needed. ### Instructions 1. **Understand the experiment**: - What was the hypothesis? - What was changed (the variant)? - What is the primary metric? Any guardrail metrics? - How long did the test run? - What is the traffic split? 2. **Validate the test setup**: - **Sample size**: Is the sample large enough for the expected effect size? - Use the formula: n = (Z²α/2 × 2 × p × (1-p)) / MDE² - Flag if the test is underpowered (<80% power) - **Duration**: Did the test run for at least 1-2 full business cycles? - **Randomization**: Any evidence of sa"
   },
   {
-   "ten": "audio-design",
+   "ten": "accesslint-audit",
    "kho": "sickn33/agentic-awesome-skills",
-   "duong": "skills/audio-design",
-   "lv": [
-    "giao diện tiếp cận"
-   ],
-   "diem": 9,
-   "mo": "Engine-neutral game audio technique: bus layout, volume sliders in decibels, loudness, ducking music under dialogue, adaptive music and SFX variation, with Godot, Unity and FMOD/Ww",
-   "byte": 3916,
-   "doc": "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/audio-design/SKILL.md",
-   "trich": "# Audio design ## Limitations Adapted 2026-12-13 from the [upstream guide](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design/SKILL.md). Resolve relative file paths in [its source directory](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/tree/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design). Match the project’s engine version. Test the smallest playable case before integrating. Game audio is a mixing graph plus a music system. Every sound plays into a small set of buses that the settings sliders and ducking act on, and music reacts to play through layers and segments instead of one loop. This skill owns those decisions; `godot-audio`, Unity's AudioMixer or FMOD/Wwise supply the API. ## When to use - Design a bus layout, volume sliders, group effects and a lou"
-  },
-  {
-   "ten": "caption-qa",
-   "kho": "github/awesome-copilot",
-   "duong": "skills/caption-qa",
+   "duong": "skills/accesslint-audit",
    "lv": [
     "kiểm thử rà soát"
    ],
    "diem": 9,
-   "mo": "Check SRT or WebVTT captions and subtitles against published standards (Netflix English, BBC subtitle guidelines, DCMP Captioning Key) for reading speed, line length, line count, t",
-   "byte": 8394,
-   "doc": "https://github.com/github/awesome-copilot/blob/main/skills/caption-qa/SKILL.md",
-   "trich": "# Caption QA Captions fail delivery and accessibility review on numbers: characters a second, characters a line, time on screen and the gap between captions. Each standard publishes its own limits, and they differ, so \"are these captions OK?\" has no answer until you know where they are going. This skill picks the right set of limits, measures every cue the same way the published limits are written, and fixes failures without cutting the speaker's words. ## When to Use This Skill - The user has an `.srt` or `.vtt` file and asks whether it is ready to ship, or why a platform rejected it. - The user asks whether captions or subtitles read too fast, or have lines that are too long. - Captions are headed for Netflix, a broadcaster, or US educational media, and must meet that spec. - The user wants caption checks in CI so a bad file fails the build. ## Pick the Standard If the user names no ta"
-  },
-  {
-   "ten": "case-review",
-   "kho": "zhaoxuya520/reverse-skill",
-   "duong": "skills/case-review",
-   "lv": [
-    "kiểm thử rà soát"
-   ],
-   "diem": 9,
-   "mo": "Reviews a reverse-skill case package for scope readiness, Evidence to Finding to Path traceability, work item coverage, timeline references, and optional artifact hash integrity be",
-   "byte": 6251,
-   "doc": "https://github.com/zhaoxuya520/reverse-skill/blob/main/skills/case-review/SKILL.md",
-   "trich": "# Evidence Graph Review Use this skill when a reverse engineering, forensics, CTF, or authorized security case needs a defensible handoff. It audits the existing `work/<case>/` package without changing the case or touching a target. ## Scope This skill covers: - Scope metadata and target-activity readiness - Evidence record structure and reproducibility fields - References from work items and timeline entries to Evidence - Structured Findings and Paths in report Markdown - Optional SHA-256 verification for case-local artifacts - A Markdown or JSON review result for a report handoff It MUST NOT perform reconnaissance, exploitation, dynamic instrumentation, or target changes. Those actions belong to the routed analysis skill and require the case scope gate. ## ACTION REQUIRED 1. `NOW`: read `../field-journal/precedent-reverse.md` and confirm that this is a review of an existing authorized "
-  },
-  {
-   "ten": "changelog-video",
-   "kho": "heygen-com/hyperframes",
-   "duong": ".claude/skills/changelog-video",
-   "lv": [
-    "giao tiếp nội dung"
-   ],
-   "diem": 9,
-   "mo": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when t",
-   "byte": 13409,
-   "doc": "https://github.com/heygen-com/hyperframes/blob/main/.claude/skills/changelog-video/SKILL.md",
-   "trich": "# Changelog → Branded Video <!-- skill-scripts: relative-ok, runs from the HyperFrames repo root --> Input: a changelog .md (themes + items, like the weekly HyperFrames digest). Output: a lint-clean, seam-gate-green HyperFrames project in `projects/active/weekly-changelog-<range>/`. Render only when asked. **Load first, non-negotiable:** `motion-doctrine` (+ `cut-the-curve`, `oversized-cursor` if a cursor appears, `seam-craft`) and `captions-overlay`. This skill supplies the changelog-specific pipeline; the doctrine supplies the motion law. ## The prime directive: visualize, don't list Every theme is illustrated by an **animated mock of the actual UI or a faithful analog** acting out the change in experience — never text bullets. Route every theme/item through `references/visualization-registry.md` BEFORE writing the script; the registry decides ui-recreate / ui-analog / terminal / check"
+   "mo": "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a targe",
+   "byte": 7618,
+   "doc": "https://github.com/sickn33/agentic-awesome-skills/blob/main/skills/accesslint-audit/SKILL.md",
+   "trich": "You audit accessibility and optionally fix what's broken. ## When to Use - Audit a requested page, component set or rendered document for accessibility findings. - Apply and verify scoped accessibility fixes when the user requests repairs. ## Tool prerequisites This package bundles instructions, not the AccessLint engine, browser or MCP prompts. Discover the actual installed tools and schemas. Use a reviewed pinned engine version and only an authorized browser session; report unavailable live-DOM coverage instead of inventing tool results. Automated checks cover part of WCAG, not conformance certification. ## Pick a mode from the user's intent - **Report mode** — \"audit my codebase\", \"review src/components/\", \"what's wrong with this page?\", \"give me an a11y report\". You audit + write a report. **You do not edit files.** - **Fix mode** — \"fix the a11y issues in X\", \"audit and fix\", \"make "
   }
  ]
 }

@@ -2,8 +2,8 @@
    Đây là bản chiếu của factory/state.json sang thứ trình duyệt đọc được.
    Sửa tay thì lượt bot kế tiếp ghi đè, không báo gì. */
 window.VAN_HANH = {
- "generatedAt": "2026-12-20T19:33:44.841Z",
- "lan": 4995,
+ "generatedAt": "2026-12-21T00:27:08.084Z",
+ "lan": 4996,
  "repo": "sunswagz/blockchainworld",
  "node": [
   {
@@ -686,15 +686,15 @@ window.VAN_HANH = {
    "cung": null,
    "cungTen": null,
    "wf": "refresh-data.yml",
-   "luc": "2026-12-13T22:02:02.632Z",
+   "luc": "2026-12-21T00:27:08.084Z",
    "ket": "ok",
    "giay": 1,
    "doi": true,
-   "chuThich": "998 ứng viên chưa khai thác",
+   "chuThich": "1003 ứng viên chưa khai thác",
    "vi": null,
    "chuoiLoi": 0,
-   "lucOk": "2026-12-13T22:02:02.632Z",
-   "lucDoi": "2026-12-13T22:02:02.632Z"
+   "lucOk": "2026-12-21T00:27:08.084Z",
+   "lucDoi": "2026-12-21T00:27:08.084Z"
   },
   {
    "ma": "tien-hoa-xoay",
@@ -847,6 +847,15 @@ window.VAN_HANH = {
   }
  ],
  "nk": [
+  {
+   "luc": "2026-12-21T00:27:08.084Z",
+   "ma": "do-kho",
+   "ket": "ok",
+   "giay": 1,
+   "doi": true,
+   "chuThich": "1003 ứng viên chưa khai thác",
+   "vi": null
+  },
   {
    "luc": "2026-12-20T19:33:44.841Z",
    "ma": "thai-boc-tu-tin-pt",
@@ -1376,15 +1385,6 @@ window.VAN_HANH = {
    "giay": 7,
    "doi": false,
    "chuThich": "1 điểm yếu · opus-5 · cổng chặn quyết định",
-   "vi": null
-  },
-  {
-   "luc": "2026-12-19T12:35:33.862Z",
-   "ma": "tri-thuc",
-   "ket": "ok",
-   "giay": 0,
-   "doi": false,
-   "chuThich": "",
    "vi": null
   }
  ]

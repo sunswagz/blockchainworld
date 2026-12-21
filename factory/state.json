@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T19:33:44.841Z",
-  "lan": 4995,
+  "generatedAt": "2026-12-21T00:27:24.827Z",
+  "lan": 4997,
   "node": {
     "kinh-thanh": {
       "luc": "2026-12-20T19:22:28.149Z",
@@ -234,15 +234,15 @@
       "lucDoi": "2026-09-03T23:27:12.565Z"
     },
     "do-kho": {
-      "luc": "2026-12-13T22:02:02.632Z",
+      "luc": "2026-12-21T00:27:08.084Z",
       "ket": "ok",
       "giay": 1,
       "doi": true,
-      "chuThich": "998 ứng viên chưa khai thác",
+      "chuThich": "1003 ứng viên chưa khai thác",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-13T22:02:02.632Z",
-      "lucDoi": "2026-12-13T22:02:02.632Z"
+      "lucOk": "2026-12-21T00:27:08.084Z",
+      "lucDoi": "2026-12-21T00:27:08.084Z"
     },
     "phieu": {
       "luc": "2026-12-20T12:38:44.991Z",
@@ -300,18 +300,36 @@
       "lucDoi": "2026-12-18T09:54:15.031Z"
     },
     "thuoc-moi": {
-      "luc": "2026-12-13T22:02:15.084Z",
+      "luc": "2026-12-21T00:27:24.827Z",
       "ket": "loi",
       "giay": null,
       "doi": false,
       "chuThich": "",
-      "chuoiLoi": 17,
+      "chuoiLoi": 18,
       "vi": "chua-ro",
       "lucOk": null,
       "lucDoi": null
     }
   },
   "nk": [
+    {
+      "luc": "2026-12-21T00:27:24.827Z",
+      "ma": "thuoc-moi",
+      "ket": "loi",
+      "giay": null,
+      "doi": false,
+      "chuThich": "",
+      "vi": "chua-ro"
+    },
+    {
+      "luc": "2026-12-21T00:27:08.084Z",
+      "ma": "do-kho",
+      "ket": "ok",
+      "giay": 1,
+      "doi": true,
+      "chuThich": "1003 ứng viên chưa khai thác",
+      "vi": null
+    },
     {
       "luc": "2026-12-20T19:33:44.841Z",
       "ma": "thai-boc-tu-tin-pt",
@@ -2092,24 +2110,6 @@
       "giay": 2,
       "doi": true,
       "chuThich": "277/287 thước đạt trên 14 cung",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-16T06:08:39.297Z",
-      "ma": "kham-thien-giam-tien-hoa",
-      "ket": "ok",
-      "giay": 11,
-      "doi": false,
-      "chuThich": "phiếu đo 20/20 → 20/20 · opus-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-16T06:08:28.476Z",
-      "ma": "thai-boc-tu-tin-pt",
-      "ket": "ok",
-      "giay": 7,
-      "doi": true,
-      "chuThich": "nhận 0 · loại 0 · phủ 1/30 bài · haiku-4.5",
       "vi": null
     }
   ]
