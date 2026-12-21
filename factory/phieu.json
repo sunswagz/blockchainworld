@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-20T12:38:44.937Z",
+  "generatedAt": "2026-12-21T21:17:53.782Z",
   "ghiChu": "SINH TỰ ĐỘNG bởi scripts/phieu-toan-thanh.mjs. Đừng sửa tay.",
-  "tongDat": 277,
+  "tongDat": 276,
   "tongThuoc": 287,
   "soCung": 14,
   "truotNhieuNhat": [
@@ -43,6 +43,10 @@
     },
     {
       "thuoc": "o-nhap",
+      "soCung": 1
+    },
+    {
+      "thuoc": "o-trong",
       "soCung": 1
     }
   ],
@@ -133,11 +137,18 @@
     },
     {
       "cung": "ho-bo",
-      "dat": 20,
+      "dat": 19,
       "tong": 20,
       "khongDo": 1,
-      "truot": [],
-      "truotVi": []
+      "truot": [
+        "o-trong"
+      ],
+      "truotVi": [
+        {
+          "thuoc": "o-trong",
+          "vi": "2.5 dấu — mỗi phòng (tổng 20 trên 8 phòng)"
+        }
+      ]
     },
     {
       "cung": "hoang-thanh",

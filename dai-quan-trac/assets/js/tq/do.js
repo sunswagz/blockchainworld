@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_TQ_DO = {
- "generatedAt": "2026-12-21T10:53:07.891Z",
+ "generatedAt": "2026-12-21T21:16:37.101Z",
  "tuDo": [
   "brent",
   "nhandante",
@@ -12,7 +12,7 @@ window.DQT_TQ_DO = {
  "do": {
   "brent": {
    "nhan": "Dầu Brent",
-   "so": 87.85,
+   "so": 88.66,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": "Cùng một số với bảng Việt Nam — cú sốc Hormuz đánh cả hai nước, đó là điểm chứ không phải trùng lặp.",
@@ -82,17 +82,17 @@ window.DQT_TQ_DO = {
     86.18,
     89.66,
     90.02,
-    87.85
+    88.66
    ],
-   "doi7": -2.6,
-   "doi30": -10.6,
+   "doi7": -1.7,
+   "doi30": -9.8,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "Trên 90 là vượt vùng dự báo EIA; dưới 75 là về mức trước xung đột."
    },
-   "luc": "2026-12-21T10:53:07.630Z"
+   "luc": "2026-12-21T21:16:36.666Z"
   },
   "nhandante": {
    "nhan": "USD/CNY",
@@ -201,17 +201,16 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (6,76). Vượt 7,30 kéo dài mới là áp lực dòng vốn ra thấy rõ."
    },
-   "luc": "2026-12-21T10:53:07.630Z"
+   "luc": "2026-12-21T21:16:36.666Z"
   },
   "bandan": {
    "nhan": "Chỉ số bán dẫn (SOXX)",
-   "so": 148.74,
+   "so": 147.52,
    "dv": "USD",
    "nguon": "Yahoo Finance · SOXX",
    "ghi": "Chỉ báo THAY THẾ và phải đọc rất cẩn thận: nó đo sức khoẻ NGÀNH bán dẫn toàn cầu, KHÔNG đo năng lực chip của Trung Quốc. Ngành nóng lên không có nghĩa Trung Quốc tiếp cận được tầng tiên tiến.",
    "muc": "r",
    "lich": [
-    186.45,
     190.93,
     188.57,
     188.69,
@@ -274,27 +273,27 @@ window.DQT_TQ_DO = {
     128.4,
     136.84,
     148.78,
-    148.74
+    148.74,
+    147.52
    ],
-   "doi7": 9.7,
-   "doi30": 12.8,
+   "doi7": 14.6,
+   "doi30": 8,
    "nguong": {
     "g": 480,
     "r": 400,
     "nghich": true,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (521 USD) chứ chưa có chuỗi dài để hiệu chỉnh — cùng hạng yếu với đồng hồ văn bản liên bang bên Việt Nam. Đọc để theo nhịp, không để kết luận."
    },
-   "luc": "2026-12-21T10:53:07.702Z"
+   "luc": "2026-12-21T21:16:36.773Z"
   },
   "thitruongtq": {
    "nhan": "Quỹ ETF Trung Quốc (FXI)",
-   "so": 30.6,
+   "so": 30.89,
    "dv": "USD",
    "nguon": "Yahoo Finance · FXI",
    "ghi": "Chỉ báo THAY THẾ — đánh giá của nhà đầu tư nước ngoài về cổ phiếu Trung Quốc, đối xứng với VNM bên Việt Nam.",
    "muc": "y",
    "lich": [
-    34.91,
     35,
     34.36,
     34.24,
@@ -357,17 +356,18 @@ window.DQT_TQ_DO = {
     30.26,
     30.23,
     30.43,
-    30.6
+    30.6,
+    30.89
    ],
-   "doi7": -2.2,
-   "doi30": -12.4,
+   "doi7": 0,
+   "doi30": -11.6,
    "nguong": {
     "g": 38,
     "r": 30,
     "nghich": true,
     "can": "Đặt theo biên độ quan sát. Đỏ khi về sát đáy vùng giao dịch."
    },
-   "luc": "2026-12-21T10:53:07.779Z"
+   "luc": "2026-12-21T21:16:36.959Z"
   },
   "vanban": {
    "nhan": "Văn bản liên bang Mỹ nhắc Trung Quốc",
@@ -476,11 +476,11 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "Nền quan sát ở lượt đo đầu: 128 văn bản/30 ngày — cao hơn Việt Nam khoảng bốn lần. NGƯỠNG YẾU, chưa đủ chuỗi để hiệu chỉnh. Đọc như nhịp độ chú ý, không phải mức nghiêm trọng."
    },
-   "luc": "2026-12-21T10:53:07.832Z"
+   "luc": "2026-12-21T21:16:37.010Z"
   },
   "hangseng": {
    "nhan": "Hang Seng",
-   "so": 22214.8,
+   "so": 22006.64,
    "dv": "điểm",
    "nguon": "Yahoo Finance · ^HSI",
    "ghi": "Chỉ báo THAY THẾ cho đánh giá của thị trường về Trung Quốc–Hong Kong. Nó KHÔNG đo tài khoá hay chuỗi mệnh lệnh — tức không đo thứ mười hai đồng hồ đang đo. Đọc như nhiệt kế niềm tin bên ngoài.",
@@ -548,18 +548,17 @@ window.DQT_TQ_DO = {
     22126.36,
     21956.81,
     21872.67,
-    22006.64,
-    22214.8
+    22006.64
    ],
-   "doi7": -0.9,
-   "doi30": -9.1,
+   "doi7": -1.9,
+   "doi30": -10.1,
    "nguong": {
     "g": 25000,
     "r": 23000,
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 22.672–26.038. Xanh khi ≥25.000, đỏ khi ≤23.000."
    },
-   "luc": "2026-12-21T10:53:07.891Z"
+   "luc": "2026-12-21T21:16:37.101Z"
   }
  }
 };
