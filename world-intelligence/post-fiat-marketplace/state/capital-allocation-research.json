@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "not_authorized",
+  "baseCurrency": "USD",
+  "availableCapital": null,
+  "proposals": [],
+  "policy": {
+    "allocationRecommendationsEnabled": false,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false,
+    "requiresUserDefinedCapitalAndRiskLimits": true
+  }
+}
