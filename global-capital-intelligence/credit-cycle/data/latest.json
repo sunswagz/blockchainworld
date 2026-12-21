@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:57:40.622Z",
+  "updatedAt": "2026-12-21T15:52:57.877Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "partial",
-  "successfulSeries": 22,
+  "successfulSeries": 20,
   "totalSeries": 29,
   "series": {
     "IRLTLT01USM156N": {
@@ -585,8 +585,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "IRLTLT01DEM156N": {
       "name": "OECD Germany 10Y government bond yield (monthly)",
@@ -1167,8 +1167,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "IRLTLT01JPM156N": {
       "name": "OECD Japan 10Y government bond yield (monthly)",
@@ -5035,8 +5035,8 @@
         }
       ],
       "lastUpdated": "2026-10-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "DRTSCIS": {
       "name": "Banks tightening C&I standards, small firms",
@@ -5835,8 +5835,8 @@
         }
       ],
       "lastUpdated": "2026-10-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "DRSDCIS": {
       "name": "Banks reporting stronger C&I loan demand, small firms",
@@ -18011,8 +18011,8 @@
         }
       ],
       "lastUpdated": "2026-12-17",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "DGS5": {
       "name": "US Treasury 5Y",
@@ -29985,8 +29985,8 @@
         }
       ],
       "lastUpdated": "2026-12-17",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "DGS10": {
       "name": "US Treasury 10Y",
@@ -53926,11 +53926,15 @@
         {
           "date": "2026-12-16",
           "value": 5.3
+        },
+        {
+          "date": "2026-12-17",
+          "value": 5.38
         }
       ],
-      "lastUpdated": "2026-12-16",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-17",
+      "status": "ok",
+      "error": null
     },
     "DFII10": {
       "name": "10-Year Treasury Inflation-Indexed Security (Real Yield)",
@@ -78463,8 +78467,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "UNRATE": {
       "name": "Unemployment Rate",
@@ -91019,8 +91023,8 @@
         }
       ],
       "lastUpdated": "2026-12-18",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "T10Y3M": {
       "name": "10Y minus 3M Treasury spread",
@@ -106160,22 +106164,6 @@
       "group": "credit",
       "observations": [
         {
-          "date": "2023-12-18",
-          "value": 1.05
-        },
-        {
-          "date": "2023-12-19",
-          "value": 1.05
-        },
-        {
-          "date": "2023-12-20",
-          "value": 1.06
-        },
-        {
-          "date": "2023-12-21",
-          "value": 1.07
-        },
-        {
           "date": "2023-12-22",
           "value": 1.07
         },
@@ -109298,11 +109286,19 @@
         {
           "date": "2026-12-16",
           "value": 1.03
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.97
         }
       ],
-      "lastUpdated": "2026-12-16",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-18",
+      "status": "ok",
+      "error": null
     },
     "VIXCLS": {
       "name": "CBOE VIX",
@@ -121476,9 +121472,13 @@
         {
           "date": "2026-12-17",
           "value": 20.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 17.39
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "status": "ok",
       "error": null
     },
@@ -142111,8 +142111,8 @@
         }
       ],
       "lastUpdated": "2026-12-17",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "WALCL": {
       "name": "Federal Reserve Total Assets",
@@ -156555,8 +156555,8 @@
         }
       ],
       "lastUpdated": "2026-12-18",
-      "status": "ok",
-      "error": null
+      "status": "stale",
+      "error": "Error: HTTP 403"
     },
     "WRESBAL": {
       "name": "Reserve Balances with Federal Reserve Banks",
