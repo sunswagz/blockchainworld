@@ -1,0 +1,16 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "awaiting_primary_documents",
+  "summary": {
+    "total": 0,
+    "eligibleForHumanReview": 0,
+    "blocked": 0
+  },
+  "reviews": [],
+  "policy": {
+    "humanReviewRequired": true,
+    "executionAllowed": false,
+    "tokenDoesNotEqualTitle": true
+  }
+}
