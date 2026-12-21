@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "awaiting_verified_sources",
+  "summary": {
+    "total": 0,
+    "discovered": 0,
+    "underReview": 0,
+    "eligibleForHumanReview": 0,
+    "rejected": 0
+  },
+  "opportunities": [],
+  "policy": {
+    "scenario": "post_fiat_confidence_impairment",
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false,
+    "humanReviewRequired": true
+  }
+}
