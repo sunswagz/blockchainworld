@@ -61,9 +61,10 @@ test("related focus assets can only reference the existing locked universe", () 
 
 test("World Intelligence dashboard inline JavaScript parses and has Marketplace render targets", () => {
   const html = fs.readFileSync(path.join(root, "world-intelligence/site/index.html"), "utf8");
-  const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-  assert.equal(scripts.length, 1, "dashboard must contain one inline application script");
-  assert.doesNotThrow(() => new vm.Script(scripts[0]), "dashboard inline JavaScript must parse");
+  const scripts = html.split("<script>");
+  assert.equal(scripts.length, 2, "dashboard must contain one inline application script");
+  const script = scripts[1].split("</script>")[0];
+  assert.doesNotThrow(() => new vm.Script(script), "dashboard inline JavaScript must parse");
   for (const id of ["pmStable", "pmTvl", "pmCrypto", "pmDiscovery", "pmRwaList", "pmAgent", "pmAllocator", "assets", "sources", "daily"]) {
     assert.match(html, new RegExp('id="' + id + '"'), "missing dashboard target: " + id);
   }
