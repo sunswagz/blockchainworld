@@ -17,6 +17,9 @@
   "interpretation": {
     "netCapitalFlow": "not_inferred",
     "tvlMeaning": "gross reported protocol value; not net inflow",
-    "executionAllowed": false
+    "executionAllowed": false,
+    "stablecoinSupplyIsNotReservesProof": true,
+    "tvlIsNotNetInflow": true,
+    "spotReferenceIsNotExecutableQuote": true
   }
 }
