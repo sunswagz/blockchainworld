@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
+import vm from "node:vm";
 import { spawnSync } from "node:child_process";
 
 const root = process.cwd();
@@ -55,4 +56,15 @@ test("related focus assets can only reference the existing locked universe", () 
   assert.equal(symbols.size, 23);
   const schema = json(`${base}/schemas/asset-opportunity.schema.json`);
   assert.match(schema.properties.relatedFocusAssets.description, /locked Focus Universe/);
+});
+
+
+test("World Intelligence dashboard inline JavaScript parses and has Marketplace render targets", () => {
+  const html = fs.readFileSync(path.join(root, "world-intelligence/site/index.html"), "utf8");
+  const scripts = [...html.matchAll(/<script>([\\s\\S]*?)<\\/script>/g)].map((m) => m[1]);
+  assert.equal(scripts.length, 1, "dashboard must contain one inline application script");
+  assert.doesNotThrow(() => new vm.Script(scripts[0]), "dashboard inline JavaScript must parse");
+  for (const id of ["pmStable", "pmTvl", "pmCrypto", "pmDiscovery", "pmRwaList", "pmAgent", "pmAllocator", "assets", "sources", "daily"]) {
+    assert.match(html, new RegExp('id="' + id + '"'), "missing dashboard target: " + id);
+  }
 });
