@@ -44,7 +44,10 @@ jobs:
           node-version: 22
 
       - name: Validate data contracts
-        run: node --test world-intelligence/tests/*.test.mjs
+        run: |
+          node --test world-intelligence/tests/*.test.mjs
+          node --test world-intelligence/post-fiat-marketplace/tests/*.test.mjs
+          node world-intelligence/post-fiat-marketplace/scripts/validate-marketplace.mjs
 
       - name: Check JavaScript syntax
         run: |
