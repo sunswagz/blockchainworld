@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "awaiting_collector_run",
+  "stablecoins": {
+    "status": "unknown",
+    "assets": []
+  },
+  "chains": {
+    "status": "unknown",
+    "chains": []
+  },
+  "focusAssets": {
+    "status": "unknown",
+    "assets": []
+  },
+  "interpretation": {
+    "netCapitalFlow": "not_inferred",
+    "tvlMeaning": "gross reported protocol value; not net inflow",
+    "executionAllowed": false,
+    "stablecoinSupplyIsNotReservesProof": true,
+    "tvlIsNotNetInflow": true,
+    "spotReferenceIsNotExecutableQuote": true
+  }
+}

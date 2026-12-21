@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "awaiting_source_leads",
+  "summary": {
+    "newsLeads": 0,
+    "primaryVerifiedLeads": 0
+  },
+  "leads": [],
+  "policy": {
+    "unverifiedLeadsAreNotOpportunities": true,
+    "executionAllowed": false
+  }
+}

@@ -1,0 +1,449 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blockchainworld.local/world-intelligence/post-fiat-marketplace/schemas/asset-opportunity.schema.json",
+  "title": "Post-Fiat Asset Opportunity",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "opportunityId",
+    "domainId",
+    "assetType",
+    "name",
+    "claimType",
+    "status",
+    "verificationLevel",
+    "jurisdiction",
+    "rights",
+    "evidence",
+    "risks",
+    "provenance",
+    "humanReviewRequired",
+    "executionAllowed",
+    "portfolioMutationAllowed"
+  ],
+  "properties": {
+    "opportunityId": {
+      "type": "string",
+      "minLength": 8
+    },
+    "domainId": {
+      "enum": [
+        "monetary_reserves",
+        "energy_commodities",
+        "industrial_ownership",
+        "land_natural_resources",
+        "ai_computing",
+        "financial_markets",
+        "future_economy"
+      ]
+    },
+    "assetType": {
+      "type": "string",
+      "minLength": 2
+    },
+    "name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "description": {
+      "type": "string"
+    },
+    "claimType": {
+      "enum": [
+        "direct_asset",
+        "equity",
+        "debt",
+        "contractual_right",
+        "service_capacity",
+        "tokenized_claim",
+        "protocol_token",
+        "other"
+      ]
+    },
+    "status": {
+      "enum": [
+        "discovered",
+        "under_review",
+        "rejected",
+        "eligible_for_human_review"
+      ]
+    },
+    "verificationLevel": {
+      "enum": [
+        "discovered",
+        "issuer_identified",
+        "documents_checked",
+        "rights_verified",
+        "custody_or_delivery_verified",
+        "settlement_tested",
+        "eligible_for_human_review"
+      ]
+    },
+    "issuer": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "legalName": {
+          "type": "string"
+        },
+        "registrationId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "website": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "jurisdiction": {
+      "type": "object",
+      "required": [
+        "countryOrRegion",
+        "governingLawStatus"
+      ],
+      "properties": {
+        "countryOrRegion": {
+          "type": "string"
+        },
+        "governingLaw": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "governingLawStatus": {
+          "enum": [
+            "identified",
+            "unclear",
+            "not_applicable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "rights": {
+      "type": "object",
+      "required": [
+        "whatHolderOwns",
+        "redemptionOrDelivery",
+        "transferRestrictions",
+        "encumbrances",
+        "enforceabilityStatus"
+      ],
+      "properties": {
+        "whatHolderOwns": {
+          "type": "string"
+        },
+        "redemptionOrDelivery": {
+          "type": "string"
+        },
+        "transferRestrictions": {
+          "type": "string"
+        },
+        "encumbrances": {
+          "type": "string"
+        },
+        "beneficialOwnershipChain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "enforceabilityStatus": {
+          "enum": [
+            "verified_by_qualified_review",
+            "documents_only",
+            "unclear",
+            "not_applicable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "market": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "venue": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "instrumentOrToken": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "chainId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "contractAddress": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "currency": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "price": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "priceAsOf": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "liquidityEvidence": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "custody": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "custodian": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "proofMethod": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "redemptionPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "deliveryPath": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "partial",
+            "unknown",
+            "not_applicable"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidenceId",
+          "sourceType",
+          "sourceName",
+          "url",
+          "retrievedAt",
+          "supports"
+        ],
+        "properties": {
+          "evidenceId": {
+            "type": "string"
+          },
+          "sourceType": {
+            "enum": [
+              "primary",
+              "regulator",
+              "issuer",
+              "auditor",
+              "licensed_provider",
+              "reputable_media",
+              "analyst",
+              "on_chain"
+            ]
+          },
+          "sourceName": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "publishedAt": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          },
+          "retrievedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "supports": {
+            "type": "string"
+          },
+          "limitations": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "risks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "category",
+          "severity",
+          "description"
+        ],
+        "properties": {
+          "category": {
+            "enum": [
+              "counterparty",
+              "custody",
+              "legal",
+              "jurisdiction",
+              "liquidity",
+              "valuation",
+              "oracle",
+              "smart_contract",
+              "bridge",
+              "redemption",
+              "delivery",
+              "concentration",
+              "operational",
+              "political",
+              "other"
+            ]
+          },
+          "severity": {
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "critical",
+              "unknown"
+            ]
+          },
+          "description": {
+            "type": "string"
+          },
+          "mitigation": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "sourceIds",
+        "firstSeenAt",
+        "lastCheckedAt",
+        "dataStatus"
+      ],
+      "properties": {
+        "sourceIds": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "firstSeenAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "lastCheckedAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "dataStatus": {
+          "enum": [
+            "verified",
+            "partial",
+            "unverified",
+            "stale",
+            "blocked"
+          ]
+        },
+        "rawPayloadHash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "relatedFocusAssets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "References to existing locked Focus Universe symbols only; does not add or mutate portfolio assets."
+    },
+    "counterEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "humanReviewRequired": {
+      "const": true
+    },
+    "executionAllowed": {
+      "const": false
+    },
+    "portfolioMutationAllowed": {
+      "const": false
+    }
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://blockchainworld.local/world-intelligence/post-fiat-marketplace/schemas/settlement-rail.schema.json",
+  "title": "Marketplace Settlement Rail",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "railId",
+    "railType",
+    "operator",
+    "jurisdictions",
+    "supportedClaimTypes",
+    "custodyModel",
+    "finalityModel",
+    "redemptionModel",
+    "failureModes",
+    "status",
+    "provenance",
+    "executionAllowed"
+  ],
+  "properties": {
+    "railId": {
+      "type": "string"
+    },
+    "railType": {
+      "enum": [
+        "centralized_exchange",
+        "decentralized_exchange",
+        "blockchain",
+        "payment_network",
+        "custodian",
+        "broker_dealer",
+        "registrar",
+        "physical_market",
+        "other"
+      ]
+    },
+    "operator": {
+      "type": "string"
+    },
+    "jurisdictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "supportedClaimTypes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "custodyModel": {
+      "enum": [
+        "self_custody",
+        "third_party_custody",
+        "hybrid",
+        "not_applicable",
+        "unknown"
+      ]
+    },
+    "finalityModel": {
+      "type": "string"
+    },
+    "redemptionModel": {
+      "type": "string"
+    },
+    "failureModes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "status": {
+      "enum": [
+        "research_only",
+        "under_review",
+        "approved_for_human_review",
+        "blocked"
+      ]
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "url",
+          "retrievedAt"
+        ],
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "retrievedAt": {
+            "type": "string",
+            "format": "date-time"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "executionAllowed": {
+      "const": false
+    }
+  }
+}

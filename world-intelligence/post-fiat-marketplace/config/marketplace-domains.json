@@ -1,0 +1,143 @@
+{
+  "version": "1.0.0",
+  "scenario": "post_fiat_confidence_impairment",
+  "scenarioIsDesignAssumption": true,
+  "scenarioIsPrediction": false,
+  "fixedFocusUniverseMutationAllowed": false,
+  "executionAllowed": false,
+  "portfolioMutationAllowed": false,
+  "domains": [
+    {
+      "id": "monetary_reserves",
+      "name": "Monetary reserves",
+      "description": "Precious metals and scarce digital assets.",
+      "examples": [
+        "gold",
+        "silver",
+        "bitcoin"
+      ],
+      "requiredEvidence": [
+        "asset_identity",
+        "issuer_or_protocol",
+        "custody_or_control",
+        "market_provenance"
+      ]
+    },
+    {
+      "id": "energy_commodities",
+      "name": "Energy and commodities",
+      "description": "Electricity, fuels, metals and industrial inputs.",
+      "examples": [
+        "electricity_capacity",
+        "natural_gas",
+        "industrial_metals",
+        "uranium"
+      ],
+      "requiredEvidence": [
+        "asset_identity",
+        "location_or_delivery_point",
+        "quantity_and_unit",
+        "delivery_or_contract_terms",
+        "counterparty"
+      ]
+    },
+    {
+      "id": "industrial_ownership",
+      "name": "Industrial ownership",
+      "description": "Factories, equipment, production capacity and contractual economic rights.",
+      "examples": [
+        "factory_equity",
+        "equipment_lease",
+        "production_capacity_right"
+      ],
+      "requiredEvidence": [
+        "legal_issuer",
+        "ownership_or_claim_rights",
+        "financial_statements_or_operating_data",
+        "encumbrances",
+        "jurisdiction"
+      ]
+    },
+    {
+      "id": "land_natural_resources",
+      "name": "Land and natural resources",
+      "description": "Agricultural land, water, forestry and mineral rights.",
+      "examples": [
+        "agricultural_land",
+        "water_right",
+        "forestry_right",
+        "mineral_right"
+      ],
+      "requiredEvidence": [
+        "legal_title_or_concession",
+        "parcel_or_resource_identity",
+        "jurisdiction",
+        "encumbrances",
+        "transfer_restrictions"
+      ]
+    },
+    {
+      "id": "ai_computing",
+      "name": "AI and computing",
+      "description": "Compute capacity, data centres, chips, networking and robotics.",
+      "examples": [
+        "gpu_compute_capacity",
+        "data_center_capacity",
+        "semiconductor_capacity",
+        "robotics_fleet"
+      ],
+      "requiredEvidence": [
+        "operator_identity",
+        "capacity_and_unit",
+        "service_level_or_delivery_terms",
+        "power_dependency",
+        "counterparty"
+      ]
+    },
+    {
+      "id": "financial_markets",
+      "name": "Financial markets",
+      "description": "Credit, funds, tokenized securities, lending and derivatives.",
+      "examples": [
+        "tokenized_treasury_claim",
+        "fund_interest",
+        "secured_credit",
+        "derivative_contract"
+      ],
+      "requiredEvidence": [
+        "legal_issuer",
+        "instrument_terms",
+        "custody_or_register",
+        "redemption_or_transfer_rights",
+        "jurisdiction",
+        "counterparty"
+      ]
+    },
+    {
+      "id": "future_economy",
+      "name": "Future economy",
+      "description": "Emerging productive systems and assets not yet represented in today's universe.",
+      "examples": [
+        "autonomous_robot_service",
+        "synthetic_biology_capacity",
+        "new_compute_market"
+      ],
+      "requiredEvidence": [
+        "claim_definition",
+        "operator_identity",
+        "measurable_utility",
+        "delivery_or_usage_terms",
+        "independent_evidence"
+      ]
+    }
+  ],
+  "verificationLevels": [
+    "discovered",
+    "issuer_identified",
+    "documents_checked",
+    "rights_verified",
+    "custody_or_delivery_verified",
+    "settlement_tested",
+    "eligible_for_human_review"
+  ]
+}

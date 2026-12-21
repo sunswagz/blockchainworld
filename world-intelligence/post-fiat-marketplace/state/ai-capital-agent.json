@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": null,
+  "status": "awaiting_evidence",
+  "mode": "deterministic_research_packet",
+  "modelApiCalled": false,
+  "summary": "No evidence-backed candidate is currently eligible for a capital decision.",
+  "reviewQueue": [],
+  "policy": {
+    "humanApprovalRequired": true,
+    "executionAllowed": false,
+    "portfolioMutationAllowed": false
+  }
+}

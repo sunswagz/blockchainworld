@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "policy": {
+    "publicReadOnly": true,
+    "noCredentialsInArtifacts": true,
+    "unverifiedLeadsAreNotOpportunities": true,
+    "executionAllowed": false
+  },
+  "sources": [
+    {
+      "id": "defillama-stablecoins",
+      "domain": "crypto",
+      "provider": "DefiLlama",
+      "endpoint": "https://stablecoins.llama.fi/stablecoins?includePrices=false",
+      "purpose": "Stablecoin supply by issuer and chain",
+      "limitations": [
+        "Supply is not the same as net capital inflow",
+        "Peg, redemption, issuer and jurisdiction risks require separate review"
+      ]
+    },
+    {
+      "id": "defillama-chain-tvl",
+      "domain": "crypto",
+      "provider": "DefiLlama",
+      "endpoint": "https://api.llama.fi/v2/chains",
+      "purpose": "Reported DeFi TVL by chain",
+      "limitations": [
+        "TVL is not net inflow",
+        "May include recursive deposits, price effects and double counting"
+      ]
+    },
+    {
+      "id": "coingecko-focus-crypto",
+      "domain": "crypto",
+      "provider": "CoinGecko",
+      "endpoint": "https://api.coingecko.com/api/v3/simple/price",
+      "purpose": "BTC ETH OKB spot reference observations",
+      "limitations": [
+        "Indicative market data, not executable quote or proof of liquidity"
+      ]
+    },
+    {
+      "id": "gdelt-news-leads",
+      "domain": "global",
+      "provider": "GDELT DOC 2.0",
+      "endpoint": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "purpose": "Discovery leads across macro, AI, energy, semiconductors, finance and crypto",
+      "limitations": [
+        "Unverified news leads only; confirm against primary documents"
+      ]
+    },
+    {
+      "id": "fred-core-macro",
+      "domain": "macro",
+      "provider": "FRED",
+      "endpoint": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "purpose": "Macro and financial conditions context",
+      "limitations": [
+        "US-centric and mixed release frequencies"
+      ]
+    },
+    {
+      "id": "eia-energy",
+      "domain": "energy",
+      "provider": "EIA",
+      "endpoint": "https://api.eia.gov/v2/",
+      "purpose": "US electricity and energy statistics",
+      "limitations": [
+        "Requires API key; does not represent global energy access"
+      ]
+    },
+    {
+      "id": "sec-company-filings",
+      "domain": "industrial_ownership",
+      "provider": "SEC EDGAR",
+      "endpoint": "https://www.sec.gov/",
+      "purpose": "Issuer identity and filing discovery",
+      "limitations": [
+        "Ticker-to-CIK mapping is not legal or beneficial ownership verification"
+      ]
+    }
+  ]
+}
