@@ -1,10 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": null,
+  "generatedAt": "2026-12-21T03:21:35.736Z",
   "status": "awaiting_evidence",
   "mode": "deterministic_research_packet",
   "modelApiCalled": false,
-  "summary": "No evidence-backed candidate is currently eligible for a capital decision.",
+  "sourceSnapshotAt": "2026-12-21T03:21:22.911Z",
+  "summary": "Research queue only. News leads and event records are not verified assets, offers or investment recommendations.",
+  "inputCounts": {
+    "unverifiedNewsLeads": 0,
+    "ingestedEventRecords": 0,
+    "rwaReviews": 0
+  },
   "reviewQueue": [],
   "policy": {
     "humanApprovalRequired": true,

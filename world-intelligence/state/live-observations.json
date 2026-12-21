@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T06:36:10.100Z",
+  "generatedAt": "2026-12-21T03:21:22.911Z",
   "policy": {
     "observationOnly": true,
     "noSyntheticValues": true,
@@ -17,8 +17,8 @@
       "domain": "macro",
       "provider": "Federal Reserve Bank of St. Louis FRED",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
-      "asOf": "2026-12-18",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
+      "asOf": "2026-12-20",
       "expectedSeriesCount": 14,
       "series": [
         {
@@ -43,23 +43,44 @@
           ]
         },
         {
-          "id": "PCEPI",
-          "label": "PCE Price Index",
+          "id": "DFEDTARU",
+          "label": "Fed Funds Target Upper Bound",
+          "unit": "percent",
+          "cadence": "daily",
+          "status": "available",
+          "latest": [
+            {
+              "date": "2026-12-18",
+              "value": 4.25
+            },
+            {
+              "date": "2026-12-19",
+              "value": 4.25
+            },
+            {
+              "date": "2026-12-20",
+              "value": 4.25
+            }
+          ]
+        },
+        {
+          "id": "CPIAUCSL",
+          "label": "CPI All Urban Consumers",
           "unit": "index",
           "cadence": "monthly",
           "status": "available",
           "latest": [
             {
-              "date": "2026-08-01",
-              "value": 131.625
-            },
-            {
               "date": "2026-09-01",
-              "value": 132.283
+              "value": 336.298
             },
             {
               "date": "2026-10-01",
-              "value": 132.703
+              "value": 337.476
+            },
+            {
+              "date": "2026-11-01",
+              "value": 337.196
             }
           ]
         },
@@ -190,27 +211,6 @@
           ]
         },
         {
-          "id": "RRPONTSYD",
-          "label": "Overnight Reverse Repo",
-          "unit": "billions USD",
-          "cadence": "daily",
-          "status": "available",
-          "latest": [
-            {
-              "date": "2026-12-16",
-              "value": 9.871
-            },
-            {
-              "date": "2026-12-17",
-              "value": 19.502
-            },
-            {
-              "date": "2026-12-18",
-              "value": 0.468
-            }
-          ]
-        },
-        {
           "id": "DTWEXBGS",
           "label": "Trade Weighted US Dollar Index",
           "unit": "index",
@@ -232,49 +232,49 @@
           ]
         },
         {
-          "id": "IPG2211A2N",
-          "label": "Industrial Production: Electric and Gas Utilities",
-          "unit": "index",
-          "cadence": "monthly",
+          "id": "DHHNGSP",
+          "label": "Henry Hub Natural Gas Spot Price",
+          "unit": "USD/MMBtu",
+          "cadence": "daily",
           "status": "available",
           "latest": [
             {
-              "date": "2026-09-01",
-              "value": 106.0666
+              "date": "2026-12-11",
+              "value": 2.87
             },
             {
-              "date": "2026-10-01",
-              "value": 93.742
+              "date": "2026-12-14",
+              "value": 3.16
             },
             {
-              "date": "2026-11-01",
-              "value": 95.7412
+              "date": "2026-12-15",
+              "value": 3.29
             }
           ]
         }
       ],
       "failedSeries": [
         {
-          "id": "DFEDTARU",
-          "label": "Fed Funds Target Upper Bound",
-          "unit": "percent",
-          "cadence": "daily",
-          "status": "unavailable",
-          "error": "HTTP 403"
-        },
-        {
-          "id": "CPIAUCSL",
-          "label": "CPI All Urban Consumers",
+          "id": "PCEPI",
+          "label": "PCE Price Index",
           "unit": "index",
           "cadence": "monthly",
           "status": "unavailable",
           "error": "HTTP 403"
         },
         {
-          "id": "DHHNGSP",
-          "label": "Henry Hub Natural Gas Spot Price",
-          "unit": "USD/MMBtu",
+          "id": "RRPONTSYD",
+          "label": "Overnight Reverse Repo",
+          "unit": "billions USD",
           "cadence": "daily",
+          "status": "unavailable",
+          "error": "HTTP 403"
+        },
+        {
+          "id": "IPG2211A2N",
+          "label": "Industrial Production: Electric and Gas Utilities",
+          "unit": "index",
+          "cadence": "monthly",
           "status": "unavailable",
           "error": "HTTP 403"
         }
@@ -285,16 +285,16 @@
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
       "asOf": null,
-      "aggregateCirculatingUsd": 280933826979.2149,
+      "aggregateCirculatingUsd": 281092039939.6083,
       "assetCount": 368,
       "topAssets": [
         {
           "name": "Tether",
           "symbol": "USDT",
           "pegType": "peggedUSD",
-          "circulatingUsd": 170012625217.24722,
+          "circulatingUsd": 170005819539.54477,
           "chains": [
             "Manta",
             "ThunderCore",
@@ -308,23 +308,23 @@
             "Zilliqa",
             "Evmos",
             "Peaq",
+            "Monad",
             "Milkomeda C1",
             "SX Network",
-            "Monad",
             "Aptos",
             "Tezos",
             "PulseChain",
             "Kusama",
             "Immutable zkEVM",
             "Hedera",
-            "Loopring",
             "Algorand",
+            "Loopring",
             "Polygon",
             "MANTRA",
             "DefiChain",
             "Unichain",
-            "Wanchain",
             "Metis",
+            "Wanchain",
             "Kava",
             "Ink",
             "Kaia",
@@ -340,11 +340,11 @@
             "Waves",
             "Soneium",
             "Vana",
-            "Rari",
             "Somnia",
+            "Rari",
             "Mode",
-            "Kardia",
             "KCC",
+            "Kardia",
             "Vaulta",
             "EDU Chain",
             "Berachain",
@@ -373,8 +373,8 @@
             "Stacks",
             "Redbelly",
             "Viction",
-            "GOAT",
             "ZKsync Lite",
+            "GOAT",
             "Zircuit",
             "Sui",
             "Arbitrum Nova",
@@ -385,8 +385,8 @@
             "TON",
             "ZKsync Era",
             "Aurora",
-            "Sei",
             "Gravity by Galxe",
+            "Sei",
             "Injective",
             "LightLink",
             "Canto",
@@ -412,18 +412,18 @@
             "OKTChain",
             "Hemi",
             "Mantle",
-            "Near",
             "Terra Classic",
+            "Near",
             "Flare",
             "Plume Mainnet",
             "Anubis",
             "Boba",
             "NEO",
             "Syscoin",
-            "ICP",
             "Solana",
-            "Swellchain",
+            "ICP",
             "0G",
+            "Swellchain",
             "Tempo",
             "Everscale",
             "Polkadot"
@@ -433,10 +433,10 @@
           "name": "USD Coin",
           "symbol": "USDC",
           "pegType": "peggedUSD",
-          "circulatingUsd": 69277809294.38768,
+          "circulatingUsd": 69299289109.1868,
           "chains": [
-            "ADI",
             "Manta",
+            "ADI",
             "Ault",
             "RISE",
             "ThunderCore",
@@ -450,52 +450,52 @@
             "Tron",
             "IOPn",
             "XRPL",
-            "WEMIX3.0",
             "CORE",
+            "WEMIX3.0",
             "Elysium",
             "ApeChain",
             "Botanix",
             "Peaq",
             "Evmos",
             "SX Network",
-            "Milkomeda C1",
             "Monad",
+            "Milkomeda C1",
             "Aptos",
             "PulseChain",
             "Edu_chain",
             "Immutable zkEVM",
             "Hedera",
-            "Loopring",
             "Algorand",
+            "Loopring",
             "Polygon",
-            "DefiChain",
             "MANTRA",
+            "DefiChain",
             "Unichain",
             "Camp Network",
             "Zkfair",
-            "Moca",
             "Karura",
-            "Wanchain",
+            "Moca",
             "Metis",
+            "Wanchain",
             "Kava",
             "Ink",
             "Kaia",
             "Reinetwork",
             "Morph",
-            "Osmosis",
             "IoTeX",
+            "Osmosis",
             "Ethereum",
+            "Linea",
             "XDC",
             "Cardano",
-            "Linea",
             "Waves",
             "EthereumClassic",
             "Lisk",
             "Soneium",
             "Vana",
             "Cronos",
-            "Rari",
             "Somnia",
+            "Rari",
             "Mode",
             "Kardia",
             "KCC",
@@ -504,8 +504,8 @@
             "Crab",
             "Base",
             "Noble",
-            "Theta",
             "GateLayer",
+            "Theta",
             "Ronin",
             "Shape",
             "MultiversX",
@@ -513,21 +513,21 @@
             "OP Mainnet",
             "IOTA EVM",
             "Glue",
-            "DFK",
             "Kadena",
             "edgeX L1",
-            "Harmony",
+            "DFK",
             "MemeCore",
+            "Harmony",
             "Somnia Tokyo",
             "World Chain",
             "BSC",
+            "Flow",
             "Dogechain",
             "Codex",
-            "Flow",
             "Astar",
             "Oasis Emerald",
-            "Citrea",
             "Data Network",
+            "Citrea",
             "Avalanche",
             "Telos",
             "Arbitrum",
@@ -536,8 +536,8 @@
             "Viction",
             "GOAT",
             "ZKsync Lite",
-            "Sui",
             "Zircuit",
+            "Sui",
             "Arbitrum Nova",
             "Plasma",
             "Rootstock",
@@ -550,19 +550,19 @@
             "Arc",
             "ZKsync Era",
             "Aurora",
-            "Sei",
             "Bittensor EVM",
+            "Sei",
             "Gravity by Galxe",
-            "Injective",
             "Stellar",
+            "Injective",
             "LightLink",
             "Bitlayer",
             "Canto",
             "Scroll",
             "Moonriver",
             "Mixin",
-            "Fogo",
             "Meter",
+            "Fogo",
             "Stable",
             "X Layer",
             "Etherlink",
@@ -577,36 +577,36 @@
             "Doma",
             "Fantom",
             "Hyperliquid L1",
-            "Polygon zkEVM",
             "Pharos",
+            "Polygon zkEVM",
             "OKTChain",
             "Hemi",
             "Mantle",
-            "Near",
             "Terra Classic",
+            "Near",
             "Flare",
             "Elastos",
             "Plume Mainnet",
             "Boba",
             "Anubis",
             "Nero",
-            "Sonic",
             "Syscoin",
+            "Sonic",
             "ICP",
             "Solana",
             "0G",
             "Perennial",
             "Tempo",
             "Xai",
-            "Everscale",
-            "Polkadot"
+            "Polkadot",
+            "Everscale"
           ]
         },
         {
           "name": "Ethena USDe",
           "symbol": "USDe",
           "pegType": "peggedUSD",
-          "circulatingUsd": 4763036069.939889,
+          "circulatingUsd": 4829260942.986749,
           "chains": [
             "OP Mainnet",
             "Metis",
@@ -648,7 +648,7 @@
           "name": "Sky Dollar",
           "symbol": "USDS",
           "pegType": "peggedUSD",
-          "circulatingUsd": 4478993134.147279,
+          "circulatingUsd": 4524302296.561646,
           "chains": [
             "OP Mainnet",
             "Anubis",
@@ -657,20 +657,20 @@
             "Avalanche",
             "Solana",
             "Arbitrum",
-            "Base",
-            "Unichain"
+            "Unichain",
+            "Base"
           ]
         },
         {
           "name": "Dai",
           "symbol": "DAI",
           "pegType": "peggedUSD",
-          "circulatingUsd": 3589264395.645751,
+          "circulatingUsd": 3590026994.74939,
           "chains": [
             "OP Mainnet",
             "Glue",
-            "ThunderCore",
             "Harmony",
+            "ThunderCore",
             "BSC",
             "Astar",
             "Oasis Emerald",
@@ -681,9 +681,9 @@
             "Aztec",
             "ZKsync Lite",
             "Evmos",
-            "SX Network",
             "Arbitrum Nova",
             "Milkomeda C1",
+            "SX Network",
             "Rootstock",
             "PulseChain",
             "Moonbeam",
@@ -693,8 +693,8 @@
             "Polygon",
             "Unichain",
             "Metis",
-            "Kava",
             "Scroll",
+            "Kava",
             "Moonriver",
             "Mixin",
             "Kaia",
@@ -709,11 +709,11 @@
             "Fantom",
             "Hemi",
             "Near",
-            "Terra Classic",
             "KCC",
+            "Terra Classic",
             "EDU Chain",
-            "Boba",
             "Anubis",
+            "Boba",
             "Syscoin",
             "Solana",
             "Everscale"
@@ -723,24 +723,24 @@
           "name": "Ripple USD",
           "symbol": "RLUSD",
           "pegType": "peggedUSD",
-          "circulatingUsd": 3066871998.357384,
+          "circulatingUsd": 3066795267.090693,
           "chains": [
             "OP Mainnet",
             "Ethereum",
             "Ink",
             "XRPL",
-            "Base",
-            "Unichain"
+            "Unichain",
+            "Base"
           ]
         },
         {
           "name": "Global Dollar",
           "symbol": "USDG",
           "pegType": "peggedUSD",
-          "circulatingUsd": 2584663933.8643603,
+          "circulatingUsd": 2573340793.3691225,
           "chains": [
-            "Hyperliquid L1",
             "X Layer",
+            "Hyperliquid L1",
             "Ethereum",
             "Mantle",
             "Robinhood Chain",
@@ -754,21 +754,21 @@
           "name": "PayPal USD",
           "symbol": "PYUSD",
           "pegType": "peggedUSD",
-          "circulatingUsd": 2515797432.1357265,
+          "circulatingUsd": 2515482990.404651,
           "chains": [
             "OP Mainnet",
             "KiteAI",
             "Ink",
             "Glue",
             "Stable",
-            "Flow",
-            "Codex",
             "X Layer",
+            "Codex",
+            "Flow",
             "Ethereum",
             "Cardano",
             "Avalanche",
-            "Tron",
             "IOPn",
+            "Tron",
             "Arbitrum",
             "Berachain",
             "Abstract",
@@ -784,10 +784,10 @@
           "name": "World Liberty Financial USD",
           "symbol": "USD1",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1979613762.2479193,
+          "circulatingUsd": 1977107979.8983257,
           "chains": [
-            "Plume Mainnet",
             "BSC",
+            "Plume Mainnet",
             "Ethereum",
             "Mantle",
             "Monad",
@@ -801,7 +801,7 @@
           "name": "United Stables",
           "symbol": "U",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1776409375.7043853,
+          "circulatingUsd": 1780719799.3356411,
           "chains": [
             "BSC",
             "Ethereum",
@@ -813,7 +813,7 @@
           "name": "Open USD",
           "symbol": "OUSD",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1524953407.3073237,
+          "circulatingUsd": 1522154879.9180481,
           "chains": [
             "Ethereum",
             "Solana",
@@ -825,7 +825,7 @@
           "name": "USDD",
           "symbol": "USDD",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1477423357.531153,
+          "circulatingUsd": 1484639415.0286944,
           "chains": [
             "BSC",
             "Bittorrent",
@@ -837,7 +837,7 @@
           "name": "Falcon USD",
           "symbol": "USDf",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1457345118.6473925,
+          "circulatingUsd": 1457413249.3616369,
           "chains": [
             "BSC",
             "Ethereum",
@@ -850,7 +850,7 @@
           "name": "USDGO",
           "symbol": "USDGO",
           "pegType": "peggedUSD",
-          "circulatingUsd": 1232388162.844717,
+          "circulatingUsd": 1232357472.4758465,
           "chains": [
             "Ethereum",
             "Morph",
@@ -861,7 +861,7 @@
           "name": "SoFiUSD",
           "symbol": "SOFID",
           "pegType": "peggedUSD",
-          "circulatingUsd": 711393369.924034,
+          "circulatingUsd": 714740636.2077945,
           "chains": [
             "Ethereum",
             "Monad",
@@ -877,109 +877,109 @@
       "domain": "crypto",
       "provider": "DefiLlama public API",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
-      "chainCount": 274,
-      "totalReportedTvlUsd": 60468326257.38901,
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
+      "chainCount": 270,
+      "totalReportedTvlUsd": 59432846642.55775,
       "topChains": [
         {
           "name": "Ethereum",
-          "tvlUsd": 32867257645.854294,
+          "tvlUsd": 32622197751.75401,
           "tokenSymbol": "ETH"
         },
         {
           "name": "Solana",
-          "tvlUsd": 4074485917.1521416,
+          "tvlUsd": 4045545535.753498,
           "tokenSymbol": "SOL"
         },
         {
           "name": "Tron",
-          "tvlUsd": 3979801908.3036566,
+          "tvlUsd": 3962674240.9724207,
           "tokenSymbol": "TRX"
         },
         {
           "name": "Base",
-          "tvlUsd": 3947472711.2062397,
+          "tvlUsd": 3928266385.132352,
           "tokenSymbol": null
         },
         {
           "name": "BSC",
-          "tvlUsd": 3562223544.8796616,
+          "tvlUsd": 3484938196.7689238,
           "tokenSymbol": "BNB"
         },
         {
           "name": "Hyperliquid L1",
-          "tvlUsd": 2236105243.6658,
+          "tvlUsd": 2247788578.2397003,
           "tokenSymbol": "HYPE"
         },
         {
           "name": "Arbitrum",
-          "tvlUsd": 1095323914.9937336,
+          "tvlUsd": 1089028643.6394825,
           "tokenSymbol": "ARB"
         },
         {
           "name": "Robinhood Chain",
-          "tvlUsd": 999657215.8367592,
-          "tokenSymbol": null
-        },
-        {
-          "name": "Ink",
-          "tvlUsd": 690707743.5761241,
+          "tvlUsd": 996218364.6005484,
           "tokenSymbol": null
         },
         {
           "name": "Monad",
-          "tvlUsd": 636605792.8673636,
+          "tvlUsd": 634881695.7473569,
           "tokenSymbol": "MON"
         },
         {
           "name": "Polygon",
-          "tvlUsd": 594152027.8809638,
+          "tvlUsd": 588969287.7181796,
           "tokenSymbol": "POL"
         },
         {
           "name": "Arc",
-          "tvlUsd": 571769553.6885109,
+          "tvlUsd": 569379072.0582939,
           "tokenSymbol": null
         },
         {
           "name": "Bitcoin",
-          "tvlUsd": 534474340.0837354,
+          "tvlUsd": 531066302.96271867,
           "tokenSymbol": "BTC"
         },
         {
           "name": "Anubis",
-          "tvlUsd": 448655258.01691055,
+          "tvlUsd": 450254083.0767343,
           "tokenSymbol": null
         },
         {
           "name": "Avalanche",
-          "tvlUsd": 414202022.09830135,
+          "tvlUsd": 411525774.90733206,
           "tokenSymbol": "AVAX"
         },
         {
           "name": "OP Mainnet",
-          "tvlUsd": 377286036.822787,
+          "tvlUsd": 381240350.7231867,
           "tokenSymbol": "OP"
         },
         {
           "name": "Stable",
-          "tvlUsd": 375499182.20019644,
+          "tvlUsd": 375497679.1011643,
           "tokenSymbol": "STABLE"
         },
         {
           "name": "Sui",
-          "tvlUsd": 355976999.408234,
+          "tvlUsd": 350125347.9958795,
           "tokenSymbol": "SUI"
         },
         {
+          "name": "Plasma",
+          "tvlUsd": 343622595.421169,
+          "tokenSymbol": "XPL"
+        },
+        {
           "name": "X Layer",
-          "tvlUsd": 340305658.7683482,
+          "tvlUsd": 290512453.0665786,
           "tokenSymbol": "OKB"
         },
         {
-          "name": "Plasma",
-          "tvlUsd": 340223116.5578642,
-          "tokenSymbol": "XPL"
+          "name": "Stellar",
+          "tvlUsd": 180272972.55911273,
+          "tokenSymbol": "XLM"
         }
       ]
     },
@@ -988,28 +988,28 @@
       "domain": "crypto",
       "provider": "CoinGecko public API",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
       "assets": [
         {
           "symbol": "BTC",
-          "usd": 46645,
-          "usd_market_cap": 938705023365.8176,
-          "usd_24h_vol": 16033008382.106543,
-          "usd_24h_change": -0.5826682446570977
+          "usd": 45741,
+          "usd_market_cap": 920437471088.8041,
+          "usd_24h_vol": 18237376391.63575,
+          "usd_24h_change": -1.1855743918316575
         },
         {
           "symbol": "ETH",
-          "usd": 1553.07,
-          "usd_market_cap": 189979885870.39615,
-          "usd_24h_vol": 6175953040.852196,
-          "usd_24h_change": -0.648503491283061
+          "usd": 1508.47,
+          "usd_market_cap": 184521551607.8882,
+          "usd_24h_vol": 6986071848.215374,
+          "usd_24h_change": -1.9829802924727948
         },
         {
           "symbol": "OKB",
-          "usd": 81.4,
-          "usd_market_cap": 1709408432.1663425,
-          "usd_24h_vol": 11253260.525507377,
-          "usd_24h_change": -1.072640669978157
+          "usd": 79.58,
+          "usd_market_cap": 1671468449.5616,
+          "usd_24h_vol": 11148093.492357839,
+          "usd_24h_change": -1.2995878344084746
         }
       ]
     },
@@ -1018,33 +1018,33 @@
       "domain": "global",
       "provider": "GDELT DOC 2.0 public news index",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
       "queryCount": 6,
       "successfulQueries": 0,
       "failedQueries": [
         {
           "domain": "macro",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "domain": "technology",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "domain": "energy",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "domain": "semiconductor",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "domain": "financial",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         },
         {
           "domain": "crypto",
-          "error": "fetch failed"
+          "error": "Unexpected token 'Q', \"Queries co\"... is not valid JSON"
         }
       ],
       "leadCount": 0,
@@ -1056,7 +1056,7 @@
       "domain": "energy",
       "provider": "US Energy Information Administration API",
       "status": "unavailable",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
       "error": "EIA_API_KEY not configured"
     },
     {
@@ -1064,7 +1064,7 @@
       "domain": "technology",
       "provider": "SEC EDGAR",
       "status": "available",
-      "retrievedAt": "2026-12-20T06:36:10.100Z",
+      "retrievedAt": "2026-12-21T03:21:22.911Z",
       "matchedCompanies": 20,
       "companies": [
         {

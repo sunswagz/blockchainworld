@@ -1,7 +1,8 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": null,
-  "status": "awaiting_source_leads",
+  "generatedAt": "2026-12-21T03:21:35.736Z",
+  "status": "leads_available_unverified",
+  "sourceSnapshotAt": "2026-12-21T03:21:22.911Z",
   "summary": {
     "newsLeads": 0,
     "primaryVerifiedLeads": 0
