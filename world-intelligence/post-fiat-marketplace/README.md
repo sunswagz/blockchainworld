@@ -57,3 +57,21 @@ node --test world-intelligence/post-fiat-marketplace/tests/*.test.mjs
 ```
 
 This foundation intentionally creates contracts and a fail-closed validator before adding live market connectors or transaction capabilities.
+
+## Live intelligence pipeline — current implementation
+
+The existing World Intelligence workflow now runs `scripts/build-marketplace-intelligence.mjs` after the public read-only collector. It writes:
+
+- `state/crypto-intelligence.json`: DefiLlama stablecoin supply and chain TVL, plus CoinGecko BTC/ETH/OKB reference observations. It explicitly does not infer net flows from TVL or supply.
+- `state/global-discovery.json`: GDELT leads categorized into marketplace domains. A news lead is not an asset opportunity and is not promoted without primary-source verification.
+- `state/rwa-review-queue.json`: a separate legal/ownership verification queue. It starts empty; no token is presented as title to an underlying asset.
+- `state/ai-capital-agent.json`: a deterministic, zero-extra-API-cost research packet from current evidence/leads. This is an AI-ready review queue, not yet an autonomous model agent.
+- `state/capital-allocation-research.json`: fail-closed allocator state. No allocation is produced until capital, risk limits and eligible evidence are explicitly configured.
+
+The Marketplace panel in `site/index.html` reads these snapshots. The workflow validates the generated artifacts and commits both WIL state and marketplace state on scheduled/main runs.
+
+## Implemented versus not yet live
+
+Implemented: taxonomy, source registry, public crypto observations, unverified global discovery leads, RWA evidence contract, deterministic research packet, read-only dashboard panel, and allocator safety contract.
+
+Not implemented: a verified global listing feed, legal opinions for specific assets, broker/custodian onboarding, physical delivery integrations, token purchase/redemption, cross-border ownership transfer, or autonomous allocation/trading. These require provider integrations, jurisdiction-specific review and explicit authorization.
