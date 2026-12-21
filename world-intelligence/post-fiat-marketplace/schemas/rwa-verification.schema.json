@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Real World Asset Verification Review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "reviewId",
+    "assetName",
+    "jurisdiction",
+    "claimType",
+    "issuerEvidence",
+    "titleOrRegisterEvidence",
+    "custodyEvidence",
+    "redemptionOrDeliveryEvidence",
+    "encumbranceReview",
+    "independentVerification",
+    "legalReviewStatus",
+    "reviewStatus",
+    "unresolvedQuestions",
+    "humanReviewRequired",
+    "executionAllowed"
+  ],
+  "properties": {
+    "reviewId": {
+      "type": "string",
+      "minLength": 8
+    },
+    "assetName": {
+      "type": "string",
+      "minLength": 2
+    },
+    "jurisdiction": {
+      "type": "string",
+      "minLength": 2
+    },
+    "claimType": {
+      "enum": [
+        "direct_title",
+        "beneficial_interest",
+        "security",
+        "debt_claim",
+        "commodity_receipt",
+        "service_capacity",
+        "tokenized_claim",
+        "other"
+      ]
+    },
+    "issuerEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "titleOrRegisterEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "custodyEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "redemptionOrDeliveryEvidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "encumbranceReview": {
+      "enum": [
+        "complete_no_encumbrance_found",
+        "complete_encumbrances_disclosed",
+        "incomplete",
+        "unknown"
+      ]
+    },
+    "independentVerification": {
+      "enum": [
+        "verified",
+        "partial",
+        "not_started",
+        "failed"
+      ]
+    },
+    "legalReviewStatus": {
+      "enum": [
+        "qualified_counsel_reviewed",
+        "documents_only",
+        "not_reviewed",
+        "adverse"
+      ]
+    },
+    "reviewStatus": {
+      "enum": [
+        "lead_only",
+        "evidence_collection",
+        "blocked",
+        "eligible_for_human_review",
+        "rejected"
+      ]
+    },
+    "unresolvedQuestions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "humanReviewRequired": {
+      "const": true
+    },
+    "executionAllowed": {
+      "const": false
+    }
+  }
+}
