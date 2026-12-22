@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T03:21:35.949Z",
+  "generatedAt": "2026-12-22T07:38:23.470Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -61,46 +61,46 @@
       "referenceIndicatorCount": 3
     },
     "creditCycle": {
-      "updatedAt": "2026-12-17T22:18:14.643Z",
+      "updatedAt": "2026-12-22T00:51:43.234Z",
       "status": "ok",
       "successfulSeries": 29,
       "totalSeries": 29
     },
     "etfFlows": {
       "provider": "ETFIQ",
-      "asOf": "2026-12-16",
-      "updatedAt": "2026-12-18T18:12:59.249Z",
+      "asOf": "2026-12-18",
+      "updatedAt": "2026-12-21T21:44:17.888Z",
       "status": "ok",
       "matchedFunds": 19,
       "missingTickers": [
+        "SOXL",
+        "SOXS",
         "CLOU",
         "WCLD",
-        "HACK",
         "AIQ",
         "BOTZ",
         "WTAI",
-        "CHAT",
+        "XLU",
         "VPU",
-        "PAVE",
-        "URA",
         "URNM",
         "SETM",
-        "QQQ",
-        "QQQM",
+        "XLK",
+        "SPY",
         "VOO",
+        "FBTC",
         "FETH"
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-18T18:48:26.202Z",
+      "generatedAt": "2026-12-21T22:01:01.766Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-18T18:04:06.129Z",
+        "sec": "2026-12-21T21:38:35.812Z",
         "13f": "2026-06-30",
-        "etf": "2026-12-16"
+        "etf": "2026-12-18"
       },
       "signalCount": 0,
-      "watchItemCount": 6
+      "watchItemCount": 8
     }
   },
   "domains": {
@@ -115,7 +115,7 @@
       ],
       "observations": {
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
-        "updatedAt": "2026-12-17T22:18:14.643Z",
+        "updatedAt": "2026-12-22T00:51:43.234Z",
         "successfulSeries": 29,
         "totalSeries": 29
       }
@@ -156,25 +156,25 @@
       ],
       "etfContext": {
         "provider": "ETFIQ",
-        "asOf": "2026-12-16",
-        "updatedAt": "2026-12-18T18:12:59.249Z",
+        "asOf": "2026-12-18",
+        "updatedAt": "2026-12-21T21:44:17.888Z",
         "matchedFunds": 19,
         "missingTickers": [
+          "SOXL",
+          "SOXS",
           "CLOU",
           "WCLD",
-          "HACK",
           "AIQ",
           "BOTZ",
           "WTAI",
-          "CHAT",
+          "XLU",
           "VPU",
-          "PAVE",
-          "URA",
           "URNM",
           "SETM",
-          "QQQ",
-          "QQQM",
+          "XLK",
+          "SPY",
           "VOO",
+          "FBTC",
           "FETH"
         ]
       }
@@ -189,14 +189,14 @@
         "credit spreads and bank lending conditions",
         "funding/liquidity cross-asset coverage"
       ],
-      "etfAsOf": "2026-12-16",
+      "etfAsOf": "2026-12-18",
       "sec13fAsOf": "2026-06-30",
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-18T18:48:26.202Z",
+        "generatedAt": "2026-12-21T22:01:01.766Z",
         "signalCount": 0,
-        "watchItemCount": 6
+        "watchItemCount": 8
       }
     },
     "crypto": {
