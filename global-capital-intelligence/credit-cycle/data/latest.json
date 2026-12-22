@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:52:57.877Z",
+  "updatedAt": "2026-12-22T00:51:43.234Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
-  "status": "partial",
-  "successfulSeries": 20,
+  "status": "ok",
+  "successfulSeries": 29,
   "totalSeries": 29,
   "series": {
     "IRLTLT01USM156N": {
@@ -585,8 +585,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "IRLTLT01DEM156N": {
       "name": "OECD Germany 10Y government bond yield (monthly)",
@@ -2331,8 +2331,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "TOTLL": {
       "name": "Loans and Leases in Bank Credit, All Commercial Banks",
@@ -18008,11 +18008,15 @@
         {
           "date": "2026-12-17",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.81
         }
       ],
-      "lastUpdated": "2026-12-17",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-18",
+      "status": "ok",
+      "error": null
     },
     "DGS5": {
       "name": "US Treasury 5Y",
@@ -29982,11 +29986,15 @@
         {
           "date": "2026-12-17",
           "value": 4.82
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.82
         }
       ],
-      "lastUpdated": "2026-12-17",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-18",
+      "status": "ok",
+      "error": null
     },
     "DGS10": {
       "name": "US Treasury 10Y",
@@ -41956,9 +41964,13 @@
         {
           "date": "2026-12-17",
           "value": 4.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "status": "ok",
       "error": null
     },
@@ -53930,9 +53942,13 @@
         {
           "date": "2026-12-17",
           "value": 5.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.37
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "status": "ok",
       "error": null
     },
@@ -65904,9 +65920,13 @@
         {
           "date": "2026-12-17",
           "value": 2.86
+        },
+        {
+          "date": "2026-12-18",
+          "value": 2.84
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "status": "ok",
       "error": null
     },
@@ -77882,9 +77902,13 @@
         {
           "date": "2026-12-18",
           "value": 2.14
+        },
+        {
+          "date": "2026-12-21",
+          "value": 2.15
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -78467,8 +78491,8 @@
         }
       ],
       "lastUpdated": "2026-11-01",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "status": "ok",
+      "error": null
     },
     "UNRATE": {
       "name": "Unemployment Rate",
@@ -91020,11 +91044,15 @@
         {
           "date": "2026-12-18",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.16
         }
       ],
-      "lastUpdated": "2026-12-18",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-21",
+      "status": "ok",
+      "error": null
     },
     "T10Y3M": {
       "name": "10Y minus 3M Treasury spread",
@@ -102998,9 +103026,13 @@
         {
           "date": "2026-12-18",
           "value": 0.56
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.57
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -103009,22 +103041,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-18",
-          "value": 3.51
-        },
-        {
-          "date": "2023-12-19",
-          "value": 3.46
-        },
-        {
-          "date": "2023-12-20",
-          "value": 3.43
-        },
-        {
-          "date": "2023-12-21",
-          "value": 3.41
-        },
         {
           "date": "2023-12-22",
           "value": 3.39
@@ -106152,11 +106168,19 @@
         {
           "date": "2026-12-16",
           "value": 3.89
+        },
+        {
+          "date": "2026-12-17",
+          "value": 3.71
+        },
+        {
+          "date": "2026-12-18",
+          "value": 3.65
         }
       ],
-      "lastUpdated": "2026-12-16",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-18",
+      "status": "ok",
+      "error": null
     },
     "BAMLC0A0CM": {
       "name": "ICE BofA US Corporate OAS",
@@ -133398,9 +133422,29 @@
         {
           "date": "2026-12-11",
           "value": 125.1602
+        },
+        {
+          "date": "2026-12-14",
+          "value": 125.5745
+        },
+        {
+          "date": "2026-12-15",
+          "value": 125.573
+        },
+        {
+          "date": "2026-12-16",
+          "value": 126.1337
+        },
+        {
+          "date": "2026-12-17",
+          "value": 125.7824
+        },
+        {
+          "date": "2026-12-18",
+          "value": 125.8799
         }
       ],
-      "lastUpdated": "2026-12-11",
+      "lastUpdated": "2026-12-18",
       "status": "ok",
       "error": null
     },
@@ -142108,11 +142152,15 @@
         {
           "date": "2026-12-17",
           "value": 4.17
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.18
         }
       ],
-      "lastUpdated": "2026-12-17",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-18",
+      "status": "ok",
+      "error": null
     },
     "WALCL": {
       "name": "Federal Reserve Total Assets",
@@ -156552,11 +156600,15 @@
         {
           "date": "2026-12-18",
           "value": 0.468
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.296
         }
       ],
-      "lastUpdated": "2026-12-18",
-      "status": "stale",
-      "error": "Error: HTTP 403"
+      "lastUpdated": "2026-12-21",
+      "status": "ok",
+      "error": null
     },
     "WRESBAL": {
       "name": "Reserve Balances with Federal Reserve Banks",
