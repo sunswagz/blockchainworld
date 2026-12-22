@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T14:25:25.030Z",
+  "updatedAt": "2026-12-22T23:22:35.587Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -18012,9 +18012,13 @@
         {
           "date": "2026-12-18",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.86
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -29990,9 +29994,13 @@
         {
           "date": "2026-12-18",
           "value": 4.82
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.86
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -41968,9 +41976,13 @@
         {
           "date": "2026-12-18",
           "value": 4.98
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.02
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -53946,9 +53958,13 @@
         {
           "date": "2026-12-18",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.41
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -65924,9 +65940,13 @@
         {
           "date": "2026-12-18",
           "value": 2.84
+        },
+        {
+          "date": "2026-12-21",
+          "value": 2.87
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -77906,9 +77926,13 @@
         {
           "date": "2026-12-21",
           "value": 2.15
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2.16
         }
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-22",
       "status": "ok",
       "error": null
     },
@@ -91048,9 +91072,13 @@
         {
           "date": "2026-12-21",
           "value": 0.16
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.17
         }
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-22",
       "status": "ok",
       "error": null
     },
@@ -103030,9 +103058,13 @@
         {
           "date": "2026-12-21",
           "value": 0.57
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.57
         }
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-22",
       "status": "ok",
       "error": null
     },
@@ -103041,10 +103073,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-22",
-          "value": 3.39
-        },
         {
           "date": "2023-12-26",
           "value": 3.37
@@ -106176,9 +106204,13 @@
         {
           "date": "2026-12-18",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.57
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -106187,10 +106219,6 @@
       "unit": "percentage_points",
       "group": "credit",
       "observations": [
-        {
-          "date": "2023-12-22",
-          "value": 1.07
-        },
         {
           "date": "2023-12-26",
           "value": 1.06
@@ -109318,9 +109346,13 @@
         {
           "date": "2026-12-18",
           "value": 0.97
+        },
+        {
+          "date": "2026-12-21",
+          "value": 0.96
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -121500,9 +121532,13 @@
         {
           "date": "2026-12-18",
           "value": 17.39
+        },
+        {
+          "date": "2026-12-21",
+          "value": 17
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
@@ -156608,9 +156644,13 @@
         {
           "date": "2026-12-21",
           "value": 0.296
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.262
         }
       ],
-      "lastUpdated": "2026-12-21",
+      "lastUpdated": "2026-12-22",
       "status": "ok",
       "error": null
     },
