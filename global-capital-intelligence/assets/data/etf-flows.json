@@ -6,34 +6,29 @@
   "attribution": "ETFIQ, Daily ETF flows, latest edition, data as of 2026-12-18, https://etfiq.com/flows/",
   "license": "ETFIQ-computed flow data is free to use with attribution; issuer-owned source data remains under its owner’s terms.",
   "asOf": "2026-12-18",
-  "updatedAt": "2026-12-21T21:44:17.888Z",
+  "updatedAt": "2026-12-22T19:57:30.629Z",
   "status": "ok",
   "total": {
-    "funds": 2893,
-    "fundsIn": 447,
-    "fundsOut": 367,
+    "funds": 3802,
+    "fundsIn": 623,
+    "fundsOut": 469,
     "heldFunds": 16,
-    "fundsNotRead": 2192,
-    "flowUsd": 23044942674,
-    "coverageNetAssetsUsd": 7269390956390
+    "fundsNotRead": 1276,
+    "flowUsd": 29718441468,
+    "coverageNetAssetsUsd": 9542717417087
   },
   "selectedCoverage": {
-    "matchedFunds": 19,
+    "matchedFunds": 24,
     "trackedTickers": 35,
     "missingTickers": [
-      "SOXL",
-      "SOXS",
       "CLOU",
       "WCLD",
       "AIQ",
       "BOTZ",
       "WTAI",
-      "XLU",
       "VPU",
       "URNM",
       "SETM",
-      "XLK",
-      "SPY",
       "VOO",
       "FBTC",
       "FETH"
@@ -55,6 +50,21 @@
       "held": false,
       "status": "ok",
       "page": "https://etfiq.com/funds/hack"
+    },
+    {
+      "ticker": "SOXS",
+      "name": "Direxion Daily Semiconductor Bear 3X ETF",
+      "issuer": "Direxion",
+      "themeLabel": "Semiconductor · inverse",
+      "flowUsd": 56595000,
+      "roundTripUsd": 0,
+      "startNetAssetsUsd": 1347551916,
+      "flowPctOfStartNetAssets": 4.2,
+      "navDate": "2026-12-17",
+      "basis": "daily",
+      "held": false,
+      "status": "ok",
+      "page": "https://etfiq.com/funds/soxs"
     },
     {
       "ticker": "CIBR",
@@ -117,6 +127,21 @@
       "page": "https://etfiq.com/funds/ivv"
     },
     {
+      "ticker": "SOXL",
+      "name": "Direxion Daily Semiconductor Bull 3X ETF",
+      "issuer": "Direxion",
+      "themeLabel": "Semiconductor · leveraged",
+      "flowUsd": 166075000,
+      "roundTripUsd": 0,
+      "startNetAssetsUsd": 17378727730,
+      "flowPctOfStartNetAssets": 0.96,
+      "navDate": "2026-12-17",
+      "basis": "daily",
+      "held": false,
+      "status": "ok",
+      "page": "https://etfiq.com/funds/soxl"
+    },
+    {
       "ticker": "REMX",
       "name": "VanEck Rare Earth and Strategic Metals ETF",
       "issuer": "VanEck",
@@ -130,6 +155,36 @@
       "held": false,
       "status": "ok",
       "page": "https://etfiq.com/funds/remx"
+    },
+    {
+      "ticker": "XLU",
+      "name": "State Street Utilities Select Sector SPDR ETF",
+      "issuer": "State Street",
+      "themeLabel": "Power & utilities",
+      "flowUsd": -168688826,
+      "roundTripUsd": 0,
+      "startNetAssetsUsd": 22631990000,
+      "flowPctOfStartNetAssets": -0.75,
+      "navDate": "2026-12-17",
+      "basis": "daily",
+      "held": false,
+      "status": "ok",
+      "page": "https://etfiq.com/funds/xlu"
+    },
+    {
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF Trust",
+      "issuer": "State Street",
+      "themeLabel": "Broad US equity benchmark",
+      "flowUsd": 5031236014,
+      "roundTripUsd": 0,
+      "startNetAssetsUsd": 741447580000,
+      "flowPctOfStartNetAssets": 0.68,
+      "navDate": "2026-12-17",
+      "basis": "daily",
+      "held": false,
+      "status": "ok",
+      "page": "https://etfiq.com/funds/spy"
     },
     {
       "ticker": "IGV",
@@ -250,6 +305,21 @@
       "held": false,
       "status": "ok",
       "page": "https://etfiq.com/funds/ibit"
+    },
+    {
+      "ticker": "XLK",
+      "name": "State Street Technology Select Sector SPDR ETF",
+      "issuer": "State Street",
+      "themeLabel": "Technology sector",
+      "flowUsd": 115790689,
+      "roundTripUsd": 0,
+      "startNetAssetsUsd": 113046750000,
+      "flowPctOfStartNetAssets": 0.1,
+      "navDate": "2026-12-17",
+      "basis": "daily",
+      "held": false,
+      "status": "ok",
+      "page": "https://etfiq.com/funds/xlk"
     },
     {
       "ticker": "CHAT",
