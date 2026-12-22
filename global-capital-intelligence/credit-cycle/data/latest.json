@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T00:51:43.234Z",
+  "updatedAt": "2026-12-22T14:25:25.030Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -142156,9 +142156,13 @@
         {
           "date": "2026-12-18",
           "value": 4.18
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.17
         }
       ],
-      "lastUpdated": "2026-12-18",
+      "lastUpdated": "2026-12-21",
       "status": "ok",
       "error": null
     },
