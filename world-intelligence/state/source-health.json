@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:38:23.525Z",
+  "generatedAt": "2026-12-23T07:23:20.256Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
@@ -15,41 +15,36 @@
   "checks": [
     {
       "sourceId": "global-credit-os",
-      "observedAt": "2026-12-22T00:51:43.234Z",
-      "ageDays": 0.28,
+      "observedAt": "2026-12-22T23:22:35.587Z",
+      "ageDays": 0.33,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
       "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
       "successfulSeries": 29,
       "totalSeries": 29,
-      "latestObservationDate": "2026-12-21",
+      "latestObservationDate": "2026-12-22",
       "status": "available"
     },
     {
       "sourceId": "etfiq-daily-flows",
-      "observedAt": "2026-12-21T21:44:17.888Z",
-      "ageDays": 0.41,
+      "observedAt": "2026-12-22T19:57:30.629Z",
+      "ageDays": 0.48,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "provider": "ETFIQ",
       "asOf": "2026-12-18",
-      "matchedFunds": 19,
+      "matchedFunds": 24,
       "missingTickers": [
-        "SOXL",
-        "SOXS",
         "CLOU",
         "WCLD",
         "AIQ",
         "BOTZ",
         "WTAI",
-        "XLU",
         "VPU",
         "URNM",
         "SETM",
-        "XLK",
-        "SPY",
         "VOO",
         "FBTC",
         "FETH"
@@ -58,13 +53,13 @@
     },
     {
       "sourceId": "capital-alerts",
-      "observedAt": "2026-12-21T22:01:01.766Z",
-      "ageDays": 0.4,
+      "observedAt": "2026-12-22T20:22:35.440Z",
+      "ageDays": 0.46,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "dataAsOf": {
-        "sec": "2026-12-21T21:38:35.812Z",
+        "sec": "2026-12-22T19:54:21.511Z",
         "13f": "2026-06-30",
         "etf": "2026-12-18"
       },
@@ -72,8 +67,8 @@
     },
     {
       "sourceId": "capital-flow",
-      "observedAt": "2026-12-21T21:38:35.812Z",
-      "ageDays": 0.42,
+      "observedAt": "2026-12-22T19:54:21.511Z",
+      "ageDays": 0.48,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -139,7 +134,7 @@
       "freshness": "fresh",
       "status": "available",
       "seriesCount": 14,
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {

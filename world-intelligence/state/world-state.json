@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T07:38:23.470Z",
+  "generatedAt": "2026-12-23T07:23:20.205Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -61,7 +61,7 @@
       "referenceIndicatorCount": 3
     },
     "creditCycle": {
-      "updatedAt": "2026-12-22T00:51:43.234Z",
+      "updatedAt": "2026-12-22T23:22:35.587Z",
       "status": "ok",
       "successfulSeries": 29,
       "totalSeries": 29
@@ -69,33 +69,28 @@
     "etfFlows": {
       "provider": "ETFIQ",
       "asOf": "2026-12-18",
-      "updatedAt": "2026-12-21T21:44:17.888Z",
+      "updatedAt": "2026-12-22T19:57:30.629Z",
       "status": "ok",
-      "matchedFunds": 19,
+      "matchedFunds": 24,
       "missingTickers": [
-        "SOXL",
-        "SOXS",
         "CLOU",
         "WCLD",
         "AIQ",
         "BOTZ",
         "WTAI",
-        "XLU",
         "VPU",
         "URNM",
         "SETM",
-        "XLK",
-        "SPY",
         "VOO",
         "FBTC",
         "FETH"
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-21T22:01:01.766Z",
+      "generatedAt": "2026-12-22T20:22:35.440Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-21T21:38:35.812Z",
+        "sec": "2026-12-22T19:54:21.511Z",
         "13f": "2026-06-30",
         "etf": "2026-12-18"
       },
@@ -115,7 +110,7 @@
       ],
       "observations": {
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
-        "updatedAt": "2026-12-22T00:51:43.234Z",
+        "updatedAt": "2026-12-22T23:22:35.587Z",
         "successfulSeries": 29,
         "totalSeries": 29
       }
@@ -157,22 +152,17 @@
       "etfContext": {
         "provider": "ETFIQ",
         "asOf": "2026-12-18",
-        "updatedAt": "2026-12-21T21:44:17.888Z",
-        "matchedFunds": 19,
+        "updatedAt": "2026-12-22T19:57:30.629Z",
+        "matchedFunds": 24,
         "missingTickers": [
-          "SOXL",
-          "SOXS",
           "CLOU",
           "WCLD",
           "AIQ",
           "BOTZ",
           "WTAI",
-          "XLU",
           "VPU",
           "URNM",
           "SETM",
-          "XLK",
-          "SPY",
           "VOO",
           "FBTC",
           "FETH"
@@ -194,7 +184,7 @@
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-21T22:01:01.766Z",
+        "generatedAt": "2026-12-22T20:22:35.440Z",
         "signalCount": 0,
         "watchItemCount": 8
       }
@@ -236,7 +226,7 @@
   },
   "dataQualityWarnings": [
     "SEC collector access gate remains blocked/pending; do not treat lane metadata as fresh SEC evidence.",
-    "ETFIQ daily-flow coverage is partial; 16 selected tickers are missing.",
+    "ETFIQ daily-flow coverage is partial; 11 selected tickers are missing.",
     "Energy domain has focus assets but no integrated generation/grid/power dataset yet.",
     "Semiconductor domain still lacks integrated capacity, HBM, packaging and equipment-order datasets.",
     "Crypto market observations are limited to the configured Binance Spot scope; no comprehensive on-chain flow layer is claimed."
