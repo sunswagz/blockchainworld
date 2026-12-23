@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:16:34.913Z",
+  "generatedAt": "2026-12-23T01:35:57.136Z",
   "ghiChu": "SINH TỰ ĐỘNG bởi scripts/nhap-skill.mjs — sổ xuất xứ của .claude/skills/.",
   "luat": {
     "nhom": [
@@ -19,12 +19,12 @@
       "kho": "nextlevelbuilder/ui-ux-pro-max-skill",
       "duong": ".claude/skills/ui-ux-pro-max",
       "nhom": "giao-dien",
-      "sao": 166441,
+      "sao": 167367,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": "trí tuệ giao diện tổng hợp — web, di động, soát lẫn dựng",
       "sha": "da9076af213b8cf9",
-      "luc": "2026-12-21T21:16:33.357Z"
+      "luc": "2026-12-23T01:35:54.211Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/cli/assets/skills/design-system",
@@ -32,12 +32,12 @@
       "kho": "nextlevelbuilder/ui-ux-pro-max-skill",
       "duong": "cli/assets/skills/design-system",
       "nhom": "giao-dien",
-      "sao": 166441,
+      "sao": 167367,
       "giayPhep": "MIT",
       "nhanh": "main",
       "uuTien": "mã thông số ba tầng: nguyên thuỷ → ngữ nghĩa → component",
       "sha": "8aa5ff93320559a6",
-      "luc": "2026-12-21T21:16:33.441Z"
+      "luc": "2026-12-23T01:35:54.330Z"
     },
     {
       "id": "nextlevelbuilder/ui-ux-pro-max-skill/cli/assets/skills/ui-styling",
@@ -45,12 +45,12 @@
       "kho": "nextlevelbuilder/ui-ux-pro-max-skill",
       "duong": "cli/assets/skills/ui-styling",
       "nhom": "giao-dien",
-      "sao": 166441,
+      "sao": 167367,
       "giayPhep": "MIT",
       "nhanh": "main",
       "uuTien": "dựng giao diện tiếp cận được — đọc lấy nguyên lý, không lấy Tailwind",
       "sha": "625e302c60ee8f2e",
-      "luc": "2026-12-21T21:16:33.523Z"
+      "luc": "2026-12-23T01:35:54.448Z"
     },
     {
       "id": "sickn33/agentic-awesome-skills/skills/anti-ui-slop",
@@ -58,12 +58,12 @@
       "kho": "sickn33/agentic-awesome-skills",
       "duong": "skills/anti-ui-slop",
       "nhom": "giao-dien",
-      "sao": 53411,
+      "sao": 54207,
       "giayPhep": "MIT",
       "nhanh": "main",
       "uuTien": "chống khuôn nhàm do AI sinh — đúng bệnh của trang do model sửa hằng ngày",
       "sha": "8ff04df7f8bcce91",
-      "luc": "2026-12-21T21:16:33.538Z"
+      "luc": "2026-12-23T01:35:54.577Z"
     },
     {
       "id": "anthropics/skills/skills/frontend-design",
@@ -71,12 +71,12 @@
       "kho": "anthropics/skills",
       "duong": "skills/frontend-design",
       "nhom": "giao-dien",
-      "sao": 210539,
+      "sao": 210947,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": "thiết kế thị giác có chủ đích, chính chủ — skill dùng được nhất trên kệ",
       "sha": "d91970639e9f5c37",
-      "luc": "2026-12-21T21:16:33.618Z"
+      "luc": "2026-12-23T01:35:54.683Z"
     },
     {
       "id": "anthropics/skills/skills/theme-factory",
@@ -84,12 +84,12 @@
       "kho": "anthropics/skills",
       "duong": "skills/theme-factory",
       "nhom": "giao-dien",
-      "sao": 210539,
+      "sao": 210947,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": "dựng bộ chủ đề mạch lạc thay vì sửa màu lẻ từng chỗ",
       "sha": "c35893e221e28895",
-      "luc": "2026-12-21T21:16:33.688Z"
+      "luc": "2026-12-23T01:35:54.789Z"
     },
     {
       "id": "anthropics/skills/skills/brand-guidelines",
@@ -97,12 +97,12 @@
       "kho": "anthropics/skills",
       "duong": "skills/brand-guidelines",
       "nhom": "giao-dien",
-      "sao": 210539,
+      "sao": 210947,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": "giữ nhận diện nhất quán giữa mười hai cung",
       "sha": "1120b3769e2985ce",
-      "luc": "2026-12-21T21:16:33.764Z"
+      "luc": "2026-12-23T01:35:54.894Z"
     },
     {
       "id": "nexu-io/open-design/skills/frontend-design",
@@ -110,12 +110,12 @@
       "kho": "nexu-io/open-design",
       "duong": "skills/frontend-design",
       "nhom": "giao-dien",
-      "sao": 113022,
+      "sao": 113136,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": "bản của một kho khác — hai giọng về cùng một việc, đọc chéo được",
       "sha": "6963d8b4ae3d285b",
-      "luc": "2026-12-21T21:16:33.828Z"
+      "luc": "2026-12-23T01:35:55.017Z"
     },
     {
       "id": "nexu-io/open-design/skills/color-expert",
@@ -123,12 +123,12 @@
       "kho": "nexu-io/open-design",
       "duong": "skills/color-expert",
       "nhom": "giao-dien",
-      "sao": 113022,
+      "sao": 113136,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": "OKLCH/OKLAB và TƯƠNG PHẢN — đúng thước hay trượt nhất trong bảy thước",
       "sha": "b49392ab158a0278",
-      "luc": "2026-12-21T21:16:33.904Z"
+      "luc": "2026-12-23T01:35:55.145Z"
     },
     {
       "id": "garrytan/gstack/design-review",
@@ -136,12 +136,12 @@
       "kho": "garrytan/gstack",
       "duong": "design-review",
       "nhom": "giao-dien",
-      "sao": 145265,
+      "sao": 145441,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": "soát bằng mắt nhà thiết kế: lệch nhất quán, sai khoảng cách, thứ bậc hỏng",
       "sha": "dca04e81702aab7c",
-      "luc": "2026-12-21T21:16:33.977Z"
+      "luc": "2026-12-23T01:35:55.304Z"
     },
     {
       "id": "garrytan/gstack/design-html",
@@ -149,12 +149,12 @@
       "kho": "garrytan/gstack",
       "duong": "design-html",
       "nhom": "giao-dien",
-      "sao": 145265,
+      "sao": 145441,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": "chốt thiết kế thành HTML/CSS chất lượng sản phẩm",
       "sha": "f23ffa2ac6587ffd",
-      "luc": "2026-12-21T21:16:34.039Z"
+      "luc": "2026-12-23T01:35:55.506Z"
     },
     {
       "id": "JimLiu/baoyu-skills/skills/baoyu-diagram",
@@ -167,7 +167,7 @@
       "nhanh": "main",
       "uuTien": "sơ đồ SVG nền TỐI — Tạo Biện Xứ có hẳn một trang Sơ đồ nhà máy",
       "sha": "cad323126d00c70d",
-      "luc": "2026-12-21T21:16:34.116Z"
+      "luc": "2026-12-23T01:35:55.621Z"
     },
     {
       "id": "anthropics/skills/skills/academy-guide",
@@ -175,12 +175,12 @@
       "kho": "anthropics/skills",
       "duong": "skills/academy-guide",
       "nhom": "lap-trinh",
-      "sao": 210539,
+      "sao": 210947,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": null,
       "sha": "f27992510c051355",
-      "luc": "2026-12-21T21:16:34.158Z"
+      "luc": "2026-12-23T01:35:55.693Z"
     },
     {
       "id": "anthropics/skills/skills/algorithmic-art",
@@ -188,12 +188,12 @@
       "kho": "anthropics/skills",
       "duong": "skills/algorithmic-art",
       "nhom": "giao-dien",
-      "sao": 210539,
+      "sao": 210947,
       "giayPhep": "Complete terms in LICENSE.txt",
       "nhanh": "main",
       "uuTien": null,
       "sha": "3bc4092c09804853",
-      "luc": "2026-12-21T21:16:34.224Z"
+      "luc": "2026-12-23T01:35:55.799Z"
     },
     {
       "id": "anthropics/claude-plugins-official/plugins/plugin-dev/skills/agent-development",
@@ -201,12 +201,12 @@
       "kho": "anthropics/claude-plugins-official",
       "duong": "plugins/plugin-dev/skills/agent-development",
       "nhom": "lap-trinh",
-      "sao": 50364,
+      "sao": 50441,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "6a2826571320828c",
-      "luc": "2026-12-21T21:16:34.294Z"
+      "luc": "2026-12-23T01:35:56.104Z"
     },
     {
       "id": "anthropics/claude-plugins-official/plugins/claude-security/skills/attack-surface-analysis",
@@ -214,12 +214,12 @@
       "kho": "anthropics/claude-plugins-official",
       "duong": "plugins/claude-security/skills/attack-surface-analysis",
       "nhom": "kiem-thu",
-      "sao": 50364,
+      "sao": 50441,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "bda08bdfedd6383c",
-      "luc": "2026-12-21T21:16:34.372Z"
+      "luc": "2026-12-23T01:35:56.234Z"
     },
     {
       "id": "morluto/rea/.agents/skills/rea-analysis-optimization",
@@ -227,12 +227,12 @@
       "kho": "morluto/rea",
       "duong": ".agents/skills/rea-analysis-optimization",
       "nhom": "kiem-thu",
-      "sao": 506693,
+      "sao": 507921,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "554817f8535aba08",
-      "luc": "2026-12-21T21:16:34.463Z"
+      "luc": "2026-12-23T01:35:56.353Z"
     },
     {
       "id": "morluto/rea/.agents/skills/rea-artifact-format",
@@ -240,12 +240,12 @@
       "kho": "morluto/rea",
       "duong": ".agents/skills/rea-artifact-format",
       "nhom": "giao-dien",
-      "sao": 506693,
+      "sao": 507921,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "aa913c5f4ad6ca0c",
-      "luc": "2026-12-21T21:16:34.567Z"
+      "luc": "2026-12-23T01:35:56.480Z"
     },
     {
       "id": "mattpocock/skills/skills/engineering/ask-matt",
@@ -253,12 +253,12 @@
       "kho": "mattpocock/skills",
       "duong": "skills/engineering/ask-matt",
       "nhom": "lap-trinh",
-      "sao": 354563,
+      "sao": 355471,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "e2256c5fe1e7a0e6",
-      "luc": "2026-12-21T21:16:34.632Z"
+      "luc": "2026-12-23T01:35:56.589Z"
     },
     {
       "id": "mattpocock/skills/skills/engineering/code-review",
@@ -266,12 +266,12 @@
       "kho": "mattpocock/skills",
       "duong": "skills/engineering/code-review",
       "nhom": "lap-trinh",
-      "sao": 354563,
+      "sao": 355471,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "a3f74e069e9f8fc8",
-      "luc": "2026-12-21T21:16:34.697Z"
+      "luc": "2026-12-23T01:35:56.700Z"
     },
     {
       "id": "obra/superpowers/skills/diagnosing-superpowers",
@@ -279,12 +279,12 @@
       "kho": "obra/superpowers",
       "duong": "skills/diagnosing-superpowers",
       "nhom": "tai-lieu",
-      "sao": 341785,
+      "sao": 342389,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "ab305a571efeeaf0",
-      "luc": "2026-12-21T21:16:34.762Z"
+      "luc": "2026-12-23T01:35:56.817Z"
     },
     {
       "id": "obra/superpowers/skills/receiving-code-review",
@@ -292,12 +292,12 @@
       "kho": "obra/superpowers",
       "duong": "skills/receiving-code-review",
       "nhom": "lap-trinh",
-      "sao": 341785,
+      "sao": 342389,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "091df1629510af1b",
-      "luc": "2026-12-21T21:16:34.777Z"
+      "luc": "2026-12-23T01:35:56.918Z"
     },
     {
       "id": "affaan-m/ECC/skills/accessibility",
@@ -305,12 +305,12 @@
       "kho": "affaan-m/ECC",
       "duong": "skills/accessibility",
       "nhom": "kiem-thu",
-      "sao": 326236,
+      "sao": 326896,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "09910fdadf0d7e6c",
-      "luc": "2026-12-21T21:16:34.846Z"
+      "luc": "2026-12-23T01:35:57.032Z"
     },
     {
       "id": "affaan-m/ECC/skills/agent-architecture-audit",
@@ -318,12 +318,12 @@
       "kho": "affaan-m/ECC",
       "duong": "skills/agent-architecture-audit",
       "nhom": "kiem-thu",
-      "sao": 326236,
+      "sao": 326896,
       "giayPhep": null,
       "nhanh": "main",
       "uuTien": null,
       "sha": "64f57e232c353387",
-      "luc": "2026-12-21T21:16:34.913Z"
+      "luc": "2026-12-23T01:35:57.136Z"
     }
   ]
 }
