@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-23T19:33:53.855Z",
+  "generatedAt": "2026-12-23T19:38:46.097Z",
   "telegramStatus": "connected_no_new_alerts",
   "signals": [],
   "watchItems": [
@@ -49,7 +49,7 @@
       "ticker": "VST",
       "name": "Vistra",
       "headline": "74 of 116 comparable managers increased reported shares",
-      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: GRID net redemptions, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
@@ -62,36 +62,45 @@
       "theme": "Cybersecurity",
       "ticker": "HACK",
       "name": "Amplify Cybersecurity ETF",
-      "headline": "Net creations $262,996,000",
+      "headline": "Net redemptions $223,440,000",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
+      "source": "ETFIQ"
+    },
+    {
+      "theme": "Broad US equity benchmark",
+      "ticker": "SPY",
+      "name": "SPDR S&P 500 ETF Trust",
+      "headline": "Net creations $29,364,904,509",
+      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
+      "asOf": "2026-12-21",
+      "source": "ETFIQ"
+    },
+    {
+      "theme": "Power grid",
+      "ticker": "GRID",
+      "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
+      "headline": "Net redemptions $278,565,000",
+      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
+      "asOf": "2026-12-21",
       "source": "ETFIQ"
     },
     {
       "theme": "Cybersecurity",
       "ticker": "CIBR",
       "name": "First Trust NASDAQ Cybersecurity ETF",
-      "headline": "Net creations $691,920,000",
+      "headline": "Net redemptions $447,370,000",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-18",
-      "source": "ETFIQ"
-    },
-    {
-      "theme": "Infrastructure",
-      "ticker": "PAVE",
-      "name": "Global X U.S. Infrastructure Development ETF",
-      "headline": "Net redemptions $165,197,978",
-      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "source": "ETFIQ"
     },
     {
       "theme": "Broad US equity benchmark",
       "ticker": "IVV",
       "name": "iShares Core S&P 500 ETF",
-      "headline": "Net creations $8,736,639,325",
+      "headline": "Net creations $11,235,086,278",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "source": "ETFIQ"
     }
   ],
@@ -106,7 +115,7 @@
   "dataAsOf": {
     "sec": "2026-12-23T19:33:29.325Z",
     "13f": "2026-06-30",
-    "etf": "2026-12-18"
+    "etf": "2026-12-21"
   },
   "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions."
 }
