@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-24T19:35:50.832Z",
+  "generatedAt": "2026-12-24T19:55:56.524Z",
   "telegramStatus": "connected_no_new_alerts",
   "signals": [],
   "watchItems": [
