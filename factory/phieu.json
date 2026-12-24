@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:37:14.152Z",
+  "generatedAt": "2026-12-24T01:42:14.938Z",
   "ghiChu": "SINH TỰ ĐỘNG bởi scripts/phieu-toan-thanh.mjs. Đừng sửa tay.",
   "tongDat": 276,
   "tongThuoc": 287,
@@ -146,7 +146,7 @@
       "truotVi": [
         {
           "thuoc": "o-trong",
-          "vi": "2.6 dấu — mỗi phòng (tổng 21 trên 8 phòng)"
+          "vi": "2.5 dấu — mỗi phòng (tổng 20 trên 8 phòng)"
         }
       ]
     },
