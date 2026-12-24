@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "provider": "Capital OS evidence evaluator",
   "status": "watch_only",
-  "generatedAt": "2026-12-24T19:29:55.892Z",
+  "generatedAt": "2026-12-24T19:35:50.832Z",
   "telegramStatus": "connected_no_new_alerts",
   "signals": [],
   "watchItems": [
@@ -10,7 +10,7 @@
       "ticker": "AMAT",
       "name": "Applied Materials",
       "headline": "38 of 53 comparable managers reduced reported shares; 1 unchanged",
-      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: SOXX net redemptions, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
@@ -23,7 +23,7 @@
       "ticker": "IBM",
       "name": "IBM",
       "headline": "6 of 8 comparable managers increased reported shares",
-      "confirmation": "13F quarterly position trend only. No qualifying ETF context. No intent inferred.",
+      "confirmation": "13F quarterly position trend only. Thematic ETF context: IGV net redemptions, not company-specific confirmation. No intent inferred.",
       "asOf": "2026-06-30",
       "priorPeriod": "2026-03-31",
       "source": "SEC Form 13F",
@@ -59,48 +59,30 @@
       "splitAdjusted": false
     },
     {
-      "theme": "Cybersecurity",
-      "ticker": "HACK",
-      "name": "Amplify Cybersecurity ETF",
-      "headline": "Net redemptions $223,440,000",
+      "theme": "Semiconductor",
+      "ticker": "SOXX",
+      "name": "iShares Semiconductor ETF",
+      "headline": "Net redemptions $1,880,556,163",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-21",
-      "source": "ETFIQ"
-    },
-    {
-      "theme": "Broad US equity benchmark",
-      "ticker": "SPY",
-      "name": "SPDR S&P 500 ETF Trust",
-      "headline": "Net creations $29,364,904,509",
-      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "ETFIQ"
     },
     {
       "theme": "Power grid",
       "ticker": "GRID",
       "name": "First Trust NASDAQ Clean Edge Smart Grid Infrastructure Index Fund",
-      "headline": "Net redemptions $278,565,000",
+      "headline": "Net redemptions $255,904,000",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "ETFIQ"
     },
     {
-      "theme": "Cybersecurity",
-      "ticker": "CIBR",
-      "name": "First Trust NASDAQ Cybersecurity ETF",
-      "headline": "Net redemptions $447,370,000",
+      "theme": "Software",
+      "ticker": "IGV",
+      "name": "iShares Expanded Tech-Software Sector ETF",
+      "headline": "Net redemptions $266,939,664",
       "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-21",
-      "source": "ETFIQ"
-    },
-    {
-      "theme": "Broad US equity benchmark",
-      "ticker": "IVV",
-      "name": "iShares Core S&P 500 ETF",
-      "headline": "Net creations $11,235,086,278",
-      "confirmation": "ETFIQ daily fund-level flow only; not direct stock flow and does not identify the ultimate investor",
-      "asOf": "2026-12-21",
+      "asOf": "2026-12-22",
       "source": "ETFIQ"
     }
   ],
@@ -115,7 +97,7 @@
   "dataAsOf": {
     "sec": "2026-12-24T19:29:33.471Z",
     "13f": "2026-06-30",
-    "etf": "2026-12-21"
+    "etf": "2026-12-22"
   },
   "disclaimer": "Không có cảnh báo Telegram chỉ dựa trên đồng thuận 13F và dòng tiền ETF theo chủ đề. 13F là ảnh chụp quý có độ trễ; dữ liệu ETF là net creations/redemptions cấp quỹ. Hai nguồn không chứng minh giao dịch cùng thời điểm, không xác định nhà đầu tư cuối cùng và không chứng minh ý đồ. Tín hiệu Telegram chỉ được phép khi có bằng chứng độc lập, cụ thể ở cấp doanh nghiệp/tài sản và đã kiểm tra corporate actions."
 }
