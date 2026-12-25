@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-24T19:29:33.471Z",
+  "generatedAt": "2026-12-25T19:16:39.842Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -3841,7 +3841,7 @@
       "exchange": "NASDAQ",
       "companyName": "MICRON TECHNOLOGY INC",
       "latestFiled": "2026-12-23",
-      "filingCount": 34,
+      "filingCount": 33,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-24T19:29:33.471Z",
+  "updatedAt": "2026-12-25T19:16:39.842Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 874,
+    "filings": 873,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-24T19:29:33.471Z"
+  "lastAttemptAt": "2026-12-25T19:16:39.842Z"
 }
