@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_DO = {
- "generatedAt": "2026-12-25T01:32:18.496Z",
+ "generatedAt": "2026-12-25T10:51:27.498Z",
  "tuDo": [
   "nangluong",
   "laisuat",
@@ -16,11 +16,11 @@ window.DQT_DO = {
  "do": {
   "nangluong": {
    "nhan": "Dầu Brent",
-   "so": 88.22,
+   "so": 90.8,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": null,
-   "muc": "y",
+   "muc": "r",
    "lich": [
     104.32,
     105.28,
@@ -85,17 +85,17 @@ window.DQT_DO = {
     90.61,
     93.9,
     90.65,
-    88.22
+    90.8
    ],
-   "doi7": 6.1,
-   "doi30": -4.9,
+   "doi7": 9.2,
+   "doi30": -2.1,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "EIA dự báo Brent trung bình ~85 USD/thùng quý III/2026. Trên 90 là vượt vùng dự báo; dưới 75 là về lại mức trước xung đột."
    },
-   "luc": "2026-12-25T01:32:17.711Z"
+   "luc": "2026-12-25T10:51:26.498Z"
   },
   "laisuat": {
    "nhan": "Lợi suất TPCP Mỹ 10 năm",
@@ -179,7 +179,7 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Trên 4,75% là vùng siết mạnh dòng vốn khỏi thị trường mới nổi."
    },
-   "luc": "2026-12-25T01:32:17.760Z"
+   "luc": "2026-12-25T10:51:26.567Z"
   },
   "tygia": {
    "nhan": "USD/VND",
@@ -288,15 +288,15 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Vượt 26.500 là mức chưa từng thấy kéo dài, đủ để gây áp lực nhập khẩu và nợ ngoại tệ."
    },
-   "luc": "2026-12-25T01:32:18.078Z"
+   "luc": "2026-12-25T10:51:26.944Z"
   },
   "tq": {
    "nhan": "Giá đồng",
-   "so": 5.51,
+   "so": 5.45,
    "dv": "USD/lb",
    "nguon": "Yahoo Finance · HG=F",
    "ghi": "Chỉ báo THAY THẾ cho chi phí đầu vào công nghiệp, KHÔNG phải PPI Trung Quốc.",
-   "muc": "y",
+   "muc": "g",
    "lich": [
     6.7,
     6.57,
@@ -361,21 +361,21 @@ window.DQT_DO = {
     5.42,
     5.39,
     5.41,
-    5.51
+    5.45
    ],
-   "doi7": 5.2,
-   "doi30": -12.1,
+   "doi7": 4,
+   "doi30": -13.1,
    "nguong": {
     "g": 5.5,
     "r": 6.5,
     "nghich": false,
     "can": "Giá đồng 1 năm: thấp nhất 4,41 · trung vị 5,77 · cao nhất 6,70. Đỏ đặt sát đỉnh năm."
    },
-   "luc": "2026-12-25T01:32:18.145Z"
+   "luc": "2026-12-25T10:51:27.007Z"
   },
   "doanhnghiep": {
    "nhan": "Quỹ ETF Việt Nam (VNM)",
-   "so": 15.39,
+   "so": 15.16,
    "dv": "USD",
    "nguon": "Yahoo Finance · VNM",
    "ghi": "Chỉ báo THAY THẾ — đánh giá của nhà đầu tư nước ngoài, chịu cả tác động dòng vốn toàn cầu.",
@@ -443,17 +443,18 @@ window.DQT_DO = {
     15.92,
     15.31,
     15.39,
-    15.39
+    15.39,
+    15.16
    ],
-   "doi7": -3.4,
-   "doi30": -10.1,
+   "doi7": -4.8,
+   "doi30": -11.8,
    "nguong": {
     "g": 18.5,
     "r": 17,
     "nghich": true,
     "can": "ETF Việt Nam 1 năm: thấp nhất 16,34 · trung vị 18,17 · cao nhất 19,80. Đỏ đặt sát đáy năm."
    },
-   "luc": "2026-12-25T01:32:18.205Z"
+   "luc": "2026-12-25T10:51:27.086Z"
   },
   "xuatxu": {
    "nhan": "Văn bản liên bang Mỹ nhắc VN",
@@ -562,7 +563,7 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Nền quan sát được khoảng 37–43 văn bản/30 ngày. NGƯỠNG YẾU NHẤT BẢNG — đọc như nhịp độ, không phải mức độ."
    },
-   "luc": "2026-12-25T01:32:18.288Z"
+   "luc": "2026-12-25T10:51:27.207Z"
   },
   "caphe": {
    "nhan": "Cà phê Arabica",
@@ -645,11 +646,11 @@ window.DQT_DO = {
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 244–364. Xanh khi ≥280, đỏ khi ≤250."
    },
-   "luc": "2026-12-25T01:32:18.343Z"
+   "luc": "2026-12-25T10:51:27.288Z"
   },
   "gao": {
    "nhan": "Gạo",
-   "so": 20.06,
+   "so": 19.58,
    "dv": "USD/cwt",
    "nguon": "Yahoo Finance · ZR=F",
    "ghi": "Hợp đồng gạo thô Mỹ, KHÔNG phải giá gạo xuất khẩu Việt Nam — hai thị trường khác nhau, chỉ đi cùng chiều ở mức thô. Giá cao là tốt cho nước xuất khẩu.",
@@ -718,17 +719,17 @@ window.DQT_DO = {
     19.22,
     19.3,
     19.37,
-    20.06
+    19.58
    ],
-   "doi7": 9.3,
-   "doi30": 11.8,
+   "doi7": 6.6,
+   "doi30": 9.1,
    "nguong": {
     "g": 13,
     "r": 12,
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 11,8–14,6. Xanh khi ≥13, đỏ khi ≤12."
    },
-   "luc": "2026-12-25T01:32:18.393Z"
+   "luc": "2026-12-25T10:51:27.363Z"
   },
   "usd": {
    "nhan": "Chỉ số USD",
@@ -811,7 +812,7 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Biên độ 3 tháng quan sát được: 98,9–101,6. Đỏ đặt ở 103, tức trên hẳn vùng đang giao dịch."
    },
-   "luc": "2026-12-25T01:32:18.443Z"
+   "luc": "2026-12-25T10:51:27.432Z"
   },
   "vang": {
    "nhan": "Vàng",
@@ -894,7 +895,7 @@ window.DQT_DO = {
     "nghich": false,
     "can": "Biên độ 3 tháng quan sát được: 3.986–4.561. Vàng lập đỉnh liên tục nên ngưỡng này sẽ phải chỉnh lại; hiện neo vào biên trên quan sát được."
    },
-   "luc": "2026-12-25T01:32:18.496Z"
+   "luc": "2026-12-25T10:51:27.498Z"
   }
  }
 };
