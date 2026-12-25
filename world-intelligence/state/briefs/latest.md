@@ -1,6 +1,6 @@
 # World Brief
 
-- **Tạo lúc:** 2026-12-24T07:30:24.723Z
+- **Tạo lúc:** 2026-12-25T07:45:01.498Z
 - **Trạng thái:** no_material_change_detected_from_ingested_events
 - **Chính sách:** tối đa 5 event/ngày; không phải dự báo giá; không thực thi giao dịch.
 
