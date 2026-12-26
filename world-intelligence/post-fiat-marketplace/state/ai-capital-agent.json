@@ -1,10 +1,10 @@
 {
   "schemaVersion": "1.0.0",
-  "generatedAt": "2026-12-25T07:45:01.138Z",
+  "generatedAt": "2026-12-26T07:23:29.697Z",
   "status": "awaiting_evidence",
   "mode": "deterministic_research_packet",
   "modelApiCalled": false,
-  "sourceSnapshotAt": "2026-12-25T07:44:50.531Z",
+  "sourceSnapshotAt": "2026-12-26T07:23:18.037Z",
   "summary": "Research queue only. News leads and event records are not verified assets, offers or investment recommendations.",
   "inputCounts": {
     "unverifiedNewsLeads": 0,
