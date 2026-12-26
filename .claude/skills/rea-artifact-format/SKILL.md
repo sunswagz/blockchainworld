@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : morluto/rea (510.331 sao)
+     Kho    : morluto/rea (511.546 sao)
      Đường  : .agents/skills/rea-artifact-format
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/morluto/rea/main/.agents/skills/rea-artifact-format/SKILL.md
-     sha256 : aa913c5f4ad6ca0c · nhập 2026-12-25T10:51:25.635Z
+     sha256 : c2a7cb430852cf8c · nhập 2026-12-26T17:50:05.452Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 
@@ -25,8 +25,8 @@ Collect real samples with known inputs, such as files compiled from available
 sources or images with published specifications. Compare fields across
 samples and against those inputs. Name a field only when that comparison or a
 specification establishes it; report the rest raw with offsets. Say which
-facts are observed, which are inferred and which are unknown, in the code
-comments, the guide and the pull request.
+facts are observed, which are inferred and which are unknown, in the guide
+and the pull request.
 
 Check every claimed field boundary against all samples, not one: a slot that
 ends at its text's NUL in every example can still be shorter than assumed.
