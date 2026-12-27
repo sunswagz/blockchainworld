@@ -1,6 +1,6 @@
 /* TỰ SINH — scripts/build-quantrac.mjs. Đừng sửa tay. */
 window.DQT_TQ_DO = {
- "generatedAt": "2026-12-27T13:41:20.543Z",
+ "generatedAt": "2026-12-27T19:58:44.790Z",
  "tuDo": [
   "brent",
   "nhandante",
@@ -12,11 +12,11 @@ window.DQT_TQ_DO = {
  "do": {
   "brent": {
    "nhan": "Dầu Brent",
-   "so": 90.8,
+   "so": 87.94,
    "dv": "USD/thùng",
    "nguon": "Yahoo Finance · BZ=F",
    "ghi": "Cùng một số với bảng Việt Nam — cú sốc Hormuz đánh cả hai nước, đó là điểm chứ không phải trùng lặp.",
-   "muc": "r",
+   "muc": "y",
    "lich": [
     105.28,
     102.59,
@@ -80,17 +80,17 @@ window.DQT_TQ_DO = {
     90.61,
     93.9,
     90.65,
-    90.8
+    87.94
    ],
-   "doi7": 9.2,
-   "doi30": -2.1,
+   "doi7": 5.7,
+   "doi30": -5.2,
    "nguong": {
     "g": 75,
     "r": 90,
     "nghich": false,
     "can": "Trên 90 là vượt vùng dự báo EIA; dưới 75 là về mức trước xung đột."
    },
-   "luc": "2026-12-27T13:41:20.213Z"
+   "luc": "2026-12-27T19:58:44.573Z"
   },
   "nhandante": {
    "nhan": "USD/CNY",
@@ -199,7 +199,7 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (6,76). Vượt 7,30 kéo dài mới là áp lực dòng vốn ra thấy rõ."
    },
-   "luc": "2026-12-27T13:41:20.213Z"
+   "luc": "2026-12-27T19:58:44.573Z"
   },
   "bandan": {
    "nhan": "Chỉ số bán dẫn (SOXX)",
@@ -282,7 +282,7 @@ window.DQT_TQ_DO = {
     "nghich": true,
     "can": "NGƯỠNG TẠM, neo vào lượt đo đầu tiên (521 USD) chứ chưa có chuỗi dài để hiệu chỉnh — cùng hạng yếu với đồng hồ văn bản liên bang bên Việt Nam. Đọc để theo nhịp, không để kết luận."
    },
-   "luc": "2026-12-27T13:41:20.302Z"
+   "luc": "2026-12-27T19:58:44.632Z"
   },
   "thitruongtq": {
    "nhan": "Quỹ ETF Trung Quốc (FXI)",
@@ -365,7 +365,7 @@ window.DQT_TQ_DO = {
     "nghich": true,
     "can": "Đặt theo biên độ quan sát. Đỏ khi về sát đáy vùng giao dịch."
    },
-   "luc": "2026-12-27T13:41:20.389Z"
+   "luc": "2026-12-27T19:58:44.697Z"
   },
   "vanban": {
    "nhan": "Văn bản liên bang Mỹ nhắc Trung Quốc",
@@ -474,7 +474,7 @@ window.DQT_TQ_DO = {
     "nghich": false,
     "can": "Nền quan sát ở lượt đo đầu: 128 văn bản/30 ngày — cao hơn Việt Nam khoảng bốn lần. NGƯỠNG YẾU, chưa đủ chuỗi để hiệu chỉnh. Đọc như nhịp độ chú ý, không phải mức nghiêm trọng."
    },
-   "luc": "2026-12-27T13:41:20.466Z"
+   "luc": "2026-12-27T19:58:44.739Z"
   },
   "hangseng": {
    "nhan": "Hang Seng",
@@ -557,7 +557,7 @@ window.DQT_TQ_DO = {
     "nghich": true,
     "can": "Biên độ 3 tháng quan sát được: 22.672–26.038. Xanh khi ≥25.000, đỏ khi ≤23.000."
    },
-   "luc": "2026-12-27T13:41:20.543Z"
+   "luc": "2026-12-27T19:58:44.790Z"
   }
  }
 };

@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : anthropics/skills (212.465 sao)
+     Kho    : anthropics/skills (212.774 sao)
      Đường  : skills/algorithmic-art
      Giấy phép: Complete terms in LICENSE.txt
      Nguồn  : https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md
-     sha256 : 3bc4092c09804853 · nhập 2026-12-26T17:50:05.192Z
+     sha256 : 3bc4092c09804853 · nhập 2026-12-27T19:58:42.749Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 

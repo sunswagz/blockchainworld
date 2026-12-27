@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════
    TỰ SINH — ĐỪNG SỬA TAY.
-   Sinh bởi scripts/build-live.mjs lúc 2026-12-27T13:29:28.879Z
+   Sinh bởi scripts/build-live.mjs lúc 2026-12-27T19:51:02.350Z
    Sửa tay sẽ bị ghi đè ở lần cập nhật tự động kế tiếp.
 
    File này đè số đo lên bản chụp trong strength.js.
@@ -11,7 +11,7 @@
 
 /* KT_LIVE_BEGIN */
 var LIVE = {
-  "generatedAt": "2026-12-27T13:29:28.879Z",
+  "generatedAt": "2026-12-27T19:51:02.350Z",
   "date": "27/12/2026",
   "sources": {
     "tvl": "api.llama.fi/v2/chains",
@@ -25,48 +25,48 @@ var LIVE = {
   },
   "chains": {
     "eth": {
-      "tvl": 33936419853,
-      "stab": 129978896739,
+      "tvl": 34071839583,
+      "stab": 130031850359,
       "proto": 1932
     },
     "bnb": {
-      "tvl": 3592120381,
-      "stab": 12809720901,
+      "tvl": 3597269240,
+      "stab": 12810869640,
       "proto": 1190
     },
     "sol": {
-      "tvl": 4105295274,
-      "stab": 12152955086,
+      "tvl": 4127577585,
+      "stab": 12215339108,
       "proto": 512
     },
     "avax": {
-      "tvl": 425407863,
-      "stab": 920559105,
+      "tvl": 425452091,
+      "stab": 913138465,
       "proto": 578
     },
     "sui": {
-      "tvl": 391477955,
-      "stab": 576398957,
+      "tvl": 392575287,
+      "stab": 574640357,
       "proto": 144
     },
     "near": {
-      "tvl": 106538005,
-      "stab": 130531238,
+      "tvl": 106858495,
+      "stab": 130531902,
       "proto": 48
     },
     "ton": {
-      "tvl": 30069528,
-      "stab": 537318211,
+      "tvl": 30151545,
+      "stab": 537335142,
       "proto": 99
     },
     "atom": {
-      "tvl": 395857331,
-      "stab": 474246288,
+      "tvl": 396268049,
+      "stab": 474218482,
       "proto": 616
     },
     "dot": {
-      "tvl": 33010119,
-      "stab": 77600293,
+      "tvl": 33157689,
+      "stab": 77589631,
       "proto": 222
     }
   },
