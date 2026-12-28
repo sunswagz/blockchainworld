@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T20:01:17.095Z",
-  "lan": 5287,
+  "generatedAt": "2026-12-28T01:16:42.650Z",
+  "lan": 5289,
   "node": {
     "kinh-thanh": {
       "luc": "2026-12-27T19:51:02.418Z",
@@ -234,15 +234,15 @@
       "lucDoi": "2026-09-03T23:27:12.565Z"
     },
     "do-kho": {
-      "luc": "2026-12-21T00:27:08.084Z",
+      "luc": "2026-12-28T01:16:24.925Z",
       "ket": "ok",
-      "giay": 1,
+      "giay": 0,
       "doi": true,
-      "chuThich": "1003 ứng viên chưa khai thác",
+      "chuThich": "1006 ứng viên chưa khai thác",
       "chuoiLoi": 0,
       "vi": null,
-      "lucOk": "2026-12-21T00:27:08.084Z",
-      "lucDoi": "2026-12-21T00:27:08.084Z"
+      "lucOk": "2026-12-28T01:16:24.925Z",
+      "lucDoi": "2026-12-28T01:16:24.925Z"
     },
     "phieu": {
       "luc": "2026-12-27T20:00:46.483Z",
@@ -300,18 +300,36 @@
       "lucDoi": "2026-12-25T10:53:22.767Z"
     },
     "thuoc-moi": {
-      "luc": "2026-12-21T00:27:24.827Z",
+      "luc": "2026-12-28T01:16:42.650Z",
       "ket": "loi",
       "giay": null,
       "doi": false,
       "chuThich": "",
-      "chuoiLoi": 18,
+      "chuoiLoi": 19,
       "vi": "chua-ro",
       "lucOk": null,
       "lucDoi": null
     }
   },
   "nk": [
+    {
+      "luc": "2026-12-28T01:16:42.650Z",
+      "ma": "thuoc-moi",
+      "ket": "loi",
+      "giay": null,
+      "doi": false,
+      "chuThich": "",
+      "vi": "chua-ro"
+    },
+    {
+      "luc": "2026-12-28T01:16:24.925Z",
+      "ma": "do-kho",
+      "ket": "ok",
+      "giay": 0,
+      "doi": true,
+      "chuThich": "1006 ứng viên chưa khai thác",
+      "vi": null
+    },
     {
       "luc": "2026-12-27T20:01:17.095Z",
       "ma": "tien-hoa-xoay",
@@ -2093,24 +2111,6 @@
       "doi": false,
       "chuThich": "dựng ?s · haiku-4-5 · không WebSearch",
       "vi": null
-    },
-    {
-      "luc": "2026-12-23T10:25:51.593Z",
-      "ma": "dai-quan-trac",
-      "ket": "loi",
-      "giay": 14,
-      "doi": false,
-      "chuThich": "quét 14s · dựng ?s · haiku-4-5",
-      "vi": null
-    },
-    {
-      "luc": "2026-12-23T10:25:37.524Z",
-      "ma": "dong-dau",
-      "ket": "loi",
-      "giay": null,
-      "doi": false,
-      "chuThich": "",
-      "vi": "khoa-sai"
     }
   ]
 }

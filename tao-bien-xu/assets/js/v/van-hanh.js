@@ -2,8 +2,8 @@
    Đây là bản chiếu của factory/state.json sang thứ trình duyệt đọc được.
    Sửa tay thì lượt bot kế tiếp ghi đè, không báo gì. */
 window.VAN_HANH = {
- "generatedAt": "2026-12-27T20:01:17.095Z",
- "lan": 5287,
+ "generatedAt": "2026-12-28T01:16:24.925Z",
+ "lan": 5288,
  "repo": "sunswagz/blockchainworld",
  "node": [
   {
@@ -686,15 +686,15 @@ window.VAN_HANH = {
    "cung": null,
    "cungTen": null,
    "wf": "refresh-data.yml",
-   "luc": "2026-12-21T00:27:08.084Z",
+   "luc": "2026-12-28T01:16:24.925Z",
    "ket": "ok",
-   "giay": 1,
+   "giay": 0,
    "doi": true,
-   "chuThich": "1003 ứng viên chưa khai thác",
+   "chuThich": "1006 ứng viên chưa khai thác",
    "vi": null,
    "chuoiLoi": 0,
-   "lucOk": "2026-12-21T00:27:08.084Z",
-   "lucDoi": "2026-12-21T00:27:08.084Z"
+   "lucOk": "2026-12-28T01:16:24.925Z",
+   "lucDoi": "2026-12-28T01:16:24.925Z"
   },
   {
    "ma": "tien-hoa-xoay",
@@ -847,6 +847,15 @@ window.VAN_HANH = {
   }
  ],
  "nk": [
+  {
+   "luc": "2026-12-28T01:16:24.925Z",
+   "ma": "do-kho",
+   "ket": "ok",
+   "giay": 0,
+   "doi": true,
+   "chuThich": "1006 ứng viên chưa khai thác",
+   "vi": null
+  },
   {
    "luc": "2026-12-27T20:01:17.095Z",
    "ma": "tien-hoa-xoay",
@@ -1376,15 +1385,6 @@ window.VAN_HANH = {
    "giay": 28,
    "doi": false,
    "chuThich": "dựng ?s · haiku-4-5 · không WebSearch",
-   "vi": null
-  },
-  {
-   "luc": "2026-12-26T17:50:22.982Z",
-   "ma": "dai-quan-trac",
-   "ket": "loi",
-   "giay": 15,
-   "doi": false,
-   "chuThich": "quét 15s · dựng ?s · haiku-4-5",
    "vi": null
   }
  ]
