@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-25T19:16:39.842Z",
+  "generatedAt": "2026-12-28T23:19:27.499Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,48 @@
     }
   ],
   "events": [
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "cik": "0001045810",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-23",
+      "accession": "0001219888-26-000004",
+      "document": "xslF345X06/wk-form4_1798494426.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06%2Fwk-form4_1798494426.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "cik": "0001045810",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-22",
+      "accession": "0001197649-26-000017",
+      "document": "xslF345X06/wk-form4_1798494380.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06%2Fwk-form4_1798494380.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "TSM",
+      "name": "TSMC",
+      "cik": "0001046179",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-23",
+      "accession": "0001046179-26-000886",
+      "document": "xslF345X06/wk-form4_1798455682.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/xslF345X06%2Fwk-form4_1798455682.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "TSM",
       "name": "TSMC",
@@ -3569,48 +3611,6 @@
       "kind": "material_company_update",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "LRCX",
-      "name": "Lam Research",
-      "cik": "0000707549",
-      "form": "4",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-10",
-      "accession": "0001405693-26-000015",
-      "document": "xslF345X06/wk-form4_1794499178.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/707549/000140569326000015/xslF345X06%2Fwk-form4_1794499178.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "MSFT",
-      "name": "Microsoft",
-      "cik": "0000789019",
-      "form": "4",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-10",
-      "accession": "0000789019-26-000234",
-      "document": "xslF345X06/form4.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/789019/000078901926000234/xslF345X06%2Fform4.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "AMZN",
-      "name": "Amazon",
-      "cik": "0001018724",
-      "form": "4",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-11",
-      "accession": "0001018724-26-000042",
-      "document": "xslF345X06/wk-form4_1794526071.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000042/xslF345X06%2Fwk-form4_1794526071.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3620,8 +3620,8 @@
       "cik": "0001045810",
       "exchange": "NASDAQ",
       "companyName": "NVIDIA CORP",
-      "latestFiled": "2026-12-16",
-      "filingCount": 40,
+      "latestFiled": "2026-12-28",
+      "filingCount": 42,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -3754,7 +3754,7 @@
       "cik": "0001046179",
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "latestFiled": "2026-12-23",
+      "latestFiled": "2026-12-28",
       "filingCount": 204,
       "metrics": {
         "revenue": null,
@@ -3841,7 +3841,7 @@
       "exchange": "NASDAQ",
       "companyName": "MICRON TECHNOLOGY INC",
       "latestFiled": "2026-12-23",
-      "filingCount": 33,
+      "filingCount": 31,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -3908,7 +3908,7 @@
       "exchange": "NASDAQ",
       "companyName": "KLA CORP",
       "latestFiled": "2026-12-18",
-      "filingCount": 52,
+      "filingCount": 51,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4042,7 +4042,7 @@
       "exchange": "NASDAQ",
       "companyName": "LAM RESEARCH CORP",
       "latestFiled": "2026-11-23",
-      "filingCount": 26,
+      "filingCount": 25,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4109,7 +4109,7 @@
       "exchange": "NASDAQ",
       "companyName": "MICROSOFT CORP",
       "latestFiled": "2026-12-15",
-      "filingCount": 84,
+      "filingCount": 82,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4176,7 +4176,7 @@
       "exchange": "NASDAQ",
       "companyName": "AMAZON COM INC",
       "latestFiled": "2026-12-04",
-      "filingCount": 39,
+      "filingCount": 38,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4235,7 +4235,7 @@
       "exchange": "NASDAQ",
       "companyName": "Apple Inc.",
       "latestFiled": "2026-12-23",
-      "filingCount": 41,
+      "filingCount": 40,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4369,7 +4369,7 @@
       "exchange": "NYSE",
       "companyName": "IonQ, Inc.",
       "latestFiled": "2026-12-22",
-      "filingCount": 23,
+      "filingCount": 22,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4672,7 +4672,7 @@
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
       "latestFiled": "2026-12-23",
-      "filingCount": 99,
+      "filingCount": 97,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-25T19:16:39.842Z",
+  "updatedAt": "2026-12-28T23:19:27.499Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 873,
+    "filings": 864,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-25T19:16:39.842Z"
+  "lastAttemptAt": "2026-12-28T23:19:27.499Z"
 }
