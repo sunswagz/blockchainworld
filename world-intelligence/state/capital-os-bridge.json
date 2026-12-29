@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T08:20:52.609Z",
+  "generatedAt": "2026-12-29T08:27:44.953Z",
   "policy": {
     "researchOnly": true,
     "executionAllowed": false,
@@ -48,21 +48,21 @@
     "sourceChecks": [
       {
         "sourceId": "global-credit-os",
-        "observedAt": "2026-12-25T06:34:24.432Z",
-        "ageDays": 3.07,
+        "observedAt": "2026-12-28T22:47:11.057Z",
+        "ageDays": 0.4,
         "maxAgeDays": 10,
         "freshness": "fresh",
         "domain": "macro",
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
         "successfulSeries": 29,
         "totalSeries": 29,
-        "latestObservationDate": "2026-12-24",
+        "latestObservationDate": "2026-12-28",
         "status": "available"
       },
       {
         "sourceId": "etfiq-daily-flows",
         "observedAt": "2026-12-25T19:22:48.719Z",
-        "ageDays": 2.54,
+        "ageDays": 3.55,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
@@ -85,13 +85,13 @@
       },
       {
         "sourceId": "capital-alerts",
-        "observedAt": "2026-12-25T19:44:50.998Z",
-        "ageDays": 2.53,
+        "observedAt": "2026-12-28T23:45:59.432Z",
+        "ageDays": 0.36,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
         "dataAsOf": {
-          "sec": "2026-12-25T19:16:39.842Z",
+          "sec": "2026-12-28T23:19:27.499Z",
           "13f": "2026-06-30",
           "etf": "2026-12-23"
         },
@@ -99,8 +99,8 @@
       },
       {
         "sourceId": "capital-flow",
-        "observedAt": "2026-12-25T19:16:39.842Z",
-        "ageDays": 2.54,
+        "observedAt": "2026-12-28T23:19:27.499Z",
+        "ageDays": 0.38,
         "maxAgeDays": 5,
         "freshness": "fresh",
         "domain": "financial",
@@ -166,7 +166,7 @@
         "freshness": "fresh",
         "status": "available",
         "seriesCount": 14,
-        "asOf": "2026-12-27",
+        "asOf": "2026-12-28",
         "note": "Public FRED observations; latest observation dates may lag retrieval date."
       },
       {
