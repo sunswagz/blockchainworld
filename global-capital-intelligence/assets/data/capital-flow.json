@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-28T23:19:27.499Z",
+  "generatedAt": "2026-12-29T20:44:54.889Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -150,6 +150,48 @@
       "accession": "0001046179-26-000886",
       "document": "xslF345X06/wk-form4_1798455682.xml",
       "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/xslF345X06%2Fwk-form4_1798455682.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "cik": "0001535527",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-24",
+      "accession": "0001778610-26-000033",
+      "document": "xslF345X06/form4-12282026_081206.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177861026000033/xslF345X06%2Fform4-12282026_081206.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "cik": "0001535527",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-23",
+      "accession": "0001778564-26-000241",
+      "document": "xslF345X06/form4-12282026_081204.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000241/xslF345X06%2Fform4-12282026_081204.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "cik": "0001535527",
+      "form": "4",
+      "filingDate": "2026-12-28",
+      "reportDate": "2026-12-23",
+      "accession": "0001921602-26-000016",
+      "document": "xslF345X06/form4-12282026_081201.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000192160226000016/xslF345X06%2Fform4-12282026_081201.xml",
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
@@ -3569,48 +3611,6 @@
       "kind": "material_company_update",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "form": "6-K",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-12",
-      "accession": "0001046179-26-000800",
-      "document": "a20261112statementregardin.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000800/a20261112statementregardin.htm",
-      "kind": "financial_report",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "KLAC",
-      "name": "KLA",
-      "cik": "0000319201",
-      "form": "4",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-10",
-      "accession": "0001193125-26-458307",
-      "document": "xslF345X06/ownership.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/319201/000119312526458307/xslF345X06%2Fownership.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "AMAT",
-      "name": "Applied Materials",
-      "cik": "0000006951",
-      "form": "8-K",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-12",
-      "accession": "0001628280-26-073360",
-      "document": "amat-20261112.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/6951/000162828026073360/amat-20261112.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3755,7 +3755,7 @@
       "exchange": "NYSE",
       "companyName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "latestFiled": "2026-12-28",
-      "filingCount": 204,
+      "filingCount": 203,
       "metrics": {
         "revenue": null,
         "capex": null,
@@ -4176,7 +4176,7 @@
       "exchange": "NASDAQ",
       "companyName": "AMAZON COM INC",
       "latestFiled": "2026-12-04",
-      "filingCount": 38,
+      "filingCount": 37,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4235,7 +4235,7 @@
       "exchange": "NASDAQ",
       "companyName": "Apple Inc.",
       "latestFiled": "2026-12-23",
-      "filingCount": 40,
+      "filingCount": 39,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4369,7 +4369,7 @@
       "exchange": "NYSE",
       "companyName": "IonQ, Inc.",
       "latestFiled": "2026-12-22",
-      "filingCount": 22,
+      "filingCount": 21,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4671,8 +4671,8 @@
       "cik": "0001535527",
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
-      "latestFiled": "2026-12-23",
-      "filingCount": 97,
+      "latestFiled": "2026-12-28",
+      "filingCount": 100,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-28T23:19:27.499Z",
+  "updatedAt": "2026-12-29T20:44:54.889Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 864,
+    "filings": 863,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-28T23:19:27.499Z"
+  "lastAttemptAt": "2026-12-29T20:44:54.889Z"
 }
