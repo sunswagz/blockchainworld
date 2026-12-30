@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════
    TỰ SINH — ĐỪNG SỬA TAY.
-   Sinh bởi scripts/build-live.mjs lúc 2026-12-29T23:44:33.666Z
+   Sinh bởi scripts/build-live.mjs lúc 2026-12-30T06:41:56.781Z
    Sửa tay sẽ bị ghi đè ở lần cập nhật tự động kế tiếp.
 
    File này đè số đo lên bản chụp trong strength.js.
@@ -11,8 +11,8 @@
 
 /* KT_LIVE_BEGIN */
 var LIVE = {
-  "generatedAt": "2026-12-29T23:44:33.666Z",
-  "date": "29/12/2026",
+  "generatedAt": "2026-12-30T06:41:56.781Z",
+  "date": "30/12/2026",
   "sources": {
     "tvl": "api.llama.fi/v2/chains",
     "stab": "stablecoins.llama.fi/stablecoinchains",
@@ -25,48 +25,48 @@ var LIVE = {
   },
   "chains": {
     "eth": {
-      "tvl": 32956746813,
-      "stab": 130067955520,
-      "proto": 1937
+      "tvl": 33231063646,
+      "stab": 130180972522,
+      "proto": 1940
     },
     "bnb": {
-      "tvl": 3528367063,
-      "stab": 12804925023,
-      "proto": 1190
+      "tvl": 3548917629,
+      "stab": 12804689662,
+      "proto": 1192
     },
     "sol": {
-      "tvl": 4098777343,
-      "stab": 12480237297,
-      "proto": 514
+      "tvl": 4087336108,
+      "stab": 12261342246,
+      "proto": 516
     },
     "avax": {
-      "tvl": 410770474,
-      "stab": 961464797,
+      "tvl": 414601297,
+      "stab": 963571071,
       "proto": 578
     },
     "sui": {
-      "tvl": 382801374,
-      "stab": 582515880,
+      "tvl": 385819931,
+      "stab": 582742436,
       "proto": 144
     },
     "near": {
-      "tvl": 106218981,
-      "stab": 130496894,
+      "tvl": 107697741,
+      "stab": 130498223,
       "proto": 48
     },
     "ton": {
-      "tvl": 29413808,
-      "stab": 547181459,
+      "tvl": 29170743,
+      "stab": 522225360,
       "proto": 99
     },
     "atom": {
-      "tvl": 388682829,
-      "stab": 448520293,
+      "tvl": 388231787,
+      "stab": 446851565,
       "proto": 616
     },
     "dot": {
-      "tvl": 32461151,
-      "stab": 77649485,
+      "tvl": 32710895,
+      "stab": 77642139,
       "proto": 222
     }
   },
