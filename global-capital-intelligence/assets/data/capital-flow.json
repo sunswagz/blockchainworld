@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-29T20:44:54.889Z",
+  "generatedAt": "2026-12-30T20:11:38.429Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,34 @@
     }
   ],
   "events": [
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "cik": "0001327567",
+      "form": "4",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-23",
+      "accession": "0001493152-26-058601",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226058601/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "PANW",
+      "name": "Palo Alto Networks",
+      "cik": "0001327567",
+      "form": "4",
+      "filingDate": "2026-12-29",
+      "reportDate": "2026-12-23",
+      "accession": "0001493152-26-058600",
+      "document": "xslF345X06/ownership.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327567/000149315226058600/xslF345X06%2Fownership.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
@@ -3583,34 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "cik": "0001535527",
-      "form": "4",
-      "filingDate": "2026-11-13",
-      "reportDate": "2026-11-10",
-      "accession": "0001778564-26-000208",
-      "document": "xslF345X06/form4-11132026_081101.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000208/xslF345X06%2Fform4-11132026_081101.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "NVDA",
-      "name": "NVIDIA",
-      "cik": "0001045810",
-      "form": "8-K",
-      "filingDate": "2026-11-12",
-      "reportDate": "2026-11-11",
-      "accession": "0001045810-26-000082",
-      "document": "nvda-20261111.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -4730,8 +4730,8 @@
       "cik": "0001327567",
       "exchange": "NASDAQ",
       "companyName": "Palo Alto Networks Inc",
-      "latestFiled": "2026-12-21",
-      "filingCount": 43,
+      "latestFiled": "2026-12-29",
+      "filingCount": 45,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-29T20:44:54.889Z",
+  "updatedAt": "2026-12-30T20:11:38.429Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 863,
+    "filings": 865,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-29T20:44:54.889Z"
+  "lastAttemptAt": "2026-12-30T20:11:38.429Z"
 }
