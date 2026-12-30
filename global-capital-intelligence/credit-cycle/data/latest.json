@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T06:54:28.426Z",
+  "updatedAt": "2026-12-30T19:45:50.296Z",
   "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
   "status": "ok",
   "successfulSeries": 29,
@@ -106340,9 +106340,13 @@
         {
           "date": "2026-12-28",
           "value": 3.52
+        },
+        {
+          "date": "2026-12-29",
+          "value": 3.51
         }
       ],
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "status": "ok",
       "error": null
     },
@@ -109482,9 +109486,13 @@
         {
           "date": "2026-12-28",
           "value": 0.96
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.96
         }
       ],
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "status": "ok",
       "error": null
     },
@@ -121684,9 +121692,13 @@
         {
           "date": "2026-12-28",
           "value": 15.43
+        },
+        {
+          "date": "2026-12-29",
+          "value": 15.55
         }
       ],
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "status": "ok",
       "error": null
     },
@@ -142376,9 +142388,13 @@
         {
           "date": "2026-12-28",
           "value": 4.22
+        },
+        {
+          "date": "2026-12-29",
+          "value": 4.21
         }
       ],
-      "lastUpdated": "2026-12-28",
+      "lastUpdated": "2026-12-29",
       "status": "ok",
       "error": null
     },
@@ -156848,9 +156864,13 @@
         {
           "date": "2026-12-29",
           "value": 0.725
+        },
+        {
+          "date": "2026-12-30",
+          "value": 0.6
         }
       ],
-      "lastUpdated": "2026-12-29",
+      "lastUpdated": "2026-12-30",
       "status": "ok",
       "error": null
     },
