@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-30T20:11:38.429Z",
+  "generatedAt": "2026-12-31T20:29:55.286Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,34 @@
     }
   ],
   "events": [
+    {
+      "ticker": "AAPL",
+      "name": "Apple",
+      "cik": "0000320193",
+      "form": "4",
+      "filingDate": "2026-12-30",
+      "reportDate": "2026-12-29",
+      "accession": "0001140361-26-049908",
+      "document": "xslF345X06/form4.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/xslF345X06%2Fform4.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "CRWD",
+      "name": "CrowdStrike",
+      "cik": "0001535527",
+      "form": "4",
+      "filingDate": "2026-12-30",
+      "reportDate": "2026-12-28",
+      "accession": "0001778564-26-000243",
+      "document": "xslF345X06/form4-12302026_071202.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000243/xslF345X06%2Fform4-12302026_071202.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "PANW",
       "name": "Palo Alto Networks",
@@ -3583,34 +3611,6 @@
       "kind": "material_company_update",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "PLTR",
-      "name": "Palantir",
-      "cik": "0001321655",
-      "form": "4",
-      "filingDate": "2026-11-13",
-      "reportDate": "2026-11-10",
-      "accession": "0001824159-26-000017",
-      "document": "xslF345X06/wk-form4_1794618004.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1321655/000182415926000017/xslF345X06%2Fwk-form4_1794618004.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "CRWD",
-      "name": "CrowdStrike",
-      "cik": "0001535527",
-      "form": "4",
-      "filingDate": "2026-11-13",
-      "reportDate": "2026-11-10",
-      "accession": "0001778564-26-000209",
-      "document": "xslF345X06/form4-11132026_081104.xml",
-      "url": "https://www.sec.gov/Archives/edgar/data/1535527/000177856426000209/xslF345X06%2Fform4-11132026_081104.xml",
-      "kind": "insider_filing",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -4234,8 +4234,8 @@
       "cik": "0000320193",
       "exchange": "NASDAQ",
       "companyName": "Apple Inc.",
-      "latestFiled": "2026-12-23",
-      "filingCount": 39,
+      "latestFiled": "2026-12-30",
+      "filingCount": 40,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4671,8 +4671,8 @@
       "cik": "0001535527",
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
-      "latestFiled": "2026-12-28",
-      "filingCount": 100,
+      "latestFiled": "2026-12-30",
+      "filingCount": 101,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-30T20:11:38.429Z",
+  "updatedAt": "2026-12-31T20:29:55.286Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 865,
+    "filings": 867,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-30T20:11:38.429Z"
+  "lastAttemptAt": "2026-12-31T20:29:55.286Z"
 }
