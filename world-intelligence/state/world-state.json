@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T08:01:50.837Z",
+  "generatedAt": "2026-12-31T08:01:42.204Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -61,7 +61,7 @@
       "referenceIndicatorCount": 3
     },
     "creditCycle": {
-      "updatedAt": "2026-12-30T06:54:28.426Z",
+      "updatedAt": "2026-12-31T06:56:37.243Z",
       "status": "ok",
       "successfulSeries": 29,
       "totalSeries": 29
@@ -86,10 +86,10 @@
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-29T21:09:34.177Z",
+      "generatedAt": "2026-12-30T20:42:54.258Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-29T20:44:54.889Z",
+        "sec": "2026-12-30T20:11:38.429Z",
         "13f": "2026-06-30",
         "etf": "2026-12-23"
       },
@@ -109,7 +109,7 @@
       ],
       "observations": {
         "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
-        "updatedAt": "2026-12-30T06:54:28.426Z",
+        "updatedAt": "2026-12-31T06:56:37.243Z",
         "successfulSeries": 29,
         "totalSeries": 29
       }
@@ -182,7 +182,7 @@
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-29T21:09:34.177Z",
+        "generatedAt": "2026-12-30T20:42:54.258Z",
         "signalCount": 0,
         "watchItemCount": 6
       }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T08:01:50.890Z",
+  "generatedAt": "2026-12-31T08:01:42.260Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
     "total": 13,
-    "fresh": 10,
-    "stale": 0,
+    "fresh": 9,
+    "stale": 1,
     "blocked": 2,
     "missing": 1,
     "unknown": 0,
@@ -15,7 +15,7 @@
   "checks": [
     {
       "sourceId": "global-credit-os",
-      "observedAt": "2026-12-30T06:54:28.426Z",
+      "observedAt": "2026-12-31T06:56:37.243Z",
       "ageDays": 0.05,
       "maxAgeDays": 10,
       "freshness": "fresh",
@@ -23,15 +23,15 @@
       "provider": "FRED graph CSV (OECD series via FRED); series-level observation dates retained",
       "successfulSeries": 29,
       "totalSeries": 29,
-      "latestObservationDate": "2026-12-29",
+      "latestObservationDate": "2026-12-30",
       "status": "available"
     },
     {
       "sourceId": "etfiq-daily-flows",
       "observedAt": "2026-12-25T19:22:48.719Z",
-      "ageDays": 4.53,
+      "ageDays": 5.53,
       "maxAgeDays": 5,
-      "freshness": "fresh",
+      "freshness": "stale",
       "domain": "financial",
       "provider": "ETFIQ",
       "asOf": "2026-12-23",
@@ -52,13 +52,13 @@
     },
     {
       "sourceId": "capital-alerts",
-      "observedAt": "2026-12-29T21:09:34.177Z",
-      "ageDays": 0.45,
+      "observedAt": "2026-12-30T20:42:54.258Z",
+      "ageDays": 0.47,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "dataAsOf": {
-        "sec": "2026-12-29T20:44:54.889Z",
+        "sec": "2026-12-30T20:11:38.429Z",
         "13f": "2026-06-30",
         "etf": "2026-12-23"
       },
@@ -66,8 +66,8 @@
     },
     {
       "sourceId": "capital-flow",
-      "observedAt": "2026-12-29T20:44:54.889Z",
-      "ageDays": 0.47,
+      "observedAt": "2026-12-30T20:11:38.429Z",
+      "ageDays": 0.49,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -133,7 +133,7 @@
       "freshness": "fresh",
       "status": "available",
       "seriesCount": 14,
-      "asOf": "2026-12-29",
+      "asOf": "2026-12-30",
       "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {
