@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Capital Flow Intelligence",
-  "generatedAt": "2026-12-31T20:29:55.286Z",
+  "generatedAt": "2027-01-01T20:49:32.393Z",
   "status": "ok",
   "summary": "Bảng bằng chứng về dòng vốn, hành động của tổ chức và cam kết đầu tư. Không suy luận ý đồ từ một tín hiệu đơn lẻ.",
   "signalFramework": [
@@ -112,6 +112,34 @@
     }
   ],
   "events": [
+    {
+      "ticker": "MU",
+      "name": "Micron",
+      "cik": "0000723125",
+      "form": "4",
+      "filingDate": "2026-12-31",
+      "reportDate": "2026-12-29",
+      "accession": "0001354116-26-000007",
+      "document": "xslF345X06/primarydocument.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/723125/000135411626000007/xslF345X06%2Fprimarydocument.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "cik": "0001801368",
+      "form": "4",
+      "filingDate": "2026-12-31",
+      "reportDate": "2026-12-31",
+      "accession": "0001801368-26-000061",
+      "document": "xslF345X06/wk-form4_1798768997.xml",
+      "url": "https://www.sec.gov/Archives/edgar/data/1801368/000180136826000061/xslF345X06%2Fwk-form4_1798768997.xml",
+      "kind": "insider_filing",
+      "source": "SEC EDGAR",
+      "status": "filing_detected_not_interpreted"
+    },
     {
       "ticker": "AAPL",
       "name": "Apple",
@@ -3583,34 +3611,6 @@
       "kind": "insider_filing",
       "source": "SEC EDGAR",
       "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "TSM",
-      "name": "TSMC",
-      "cik": "0001046179",
-      "form": "6-K",
-      "filingDate": "2026-11-13",
-      "reportDate": "2026-09-30",
-      "accession": "0001046179-26-000801",
-      "document": "tsm-fsx20261113x6k.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000801/tsm-fsx20261113x6k.htm",
-      "kind": "financial_report",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
-    },
-    {
-      "ticker": "IONQ",
-      "name": "IonQ",
-      "cik": "0001824920",
-      "form": "8-K",
-      "filingDate": "2026-11-13",
-      "reportDate": "2026-11-10",
-      "accession": "0001193125-26-461016",
-      "document": "ionq-20261110.htm",
-      "url": "https://www.sec.gov/Archives/edgar/data/1824920/000119312526461016/ionq-20261110.htm",
-      "kind": "material_company_update",
-      "source": "SEC EDGAR",
-      "status": "filing_detected_not_interpreted"
     }
   ],
   "companies": [
@@ -3840,8 +3840,8 @@
       "cik": "0000723125",
       "exchange": "NASDAQ",
       "companyName": "MICRON TECHNOLOGY INC",
-      "latestFiled": "2026-12-23",
-      "filingCount": 31,
+      "latestFiled": "2026-12-31",
+      "filingCount": 32,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -3908,7 +3908,7 @@
       "exchange": "NASDAQ",
       "companyName": "KLA CORP",
       "latestFiled": "2026-12-18",
-      "filingCount": 51,
+      "filingCount": 45,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4605,7 +4605,7 @@
       "exchange": "NASDAQ",
       "companyName": "Palantir Technologies Inc.",
       "latestFiled": "2026-12-21",
-      "filingCount": 38,
+      "filingCount": 37,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4672,7 +4672,7 @@
       "exchange": "NASDAQ",
       "companyName": "CrowdStrike Holdings, Inc.",
       "latestFiled": "2026-12-30",
-      "filingCount": 101,
+      "filingCount": 100,
       "metrics": {
         "revenue": null,
         "capex": {
@@ -4789,8 +4789,8 @@
       "cik": "0001801368",
       "exchange": "NYSE",
       "companyName": "MP Materials Corp. / DE",
-      "latestFiled": "2026-12-23",
-      "filingCount": 13,
+      "latestFiled": "2026-12-31",
+      "filingCount": 14,
       "metrics": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
@@ -4847,14 +4847,14 @@
   "disclaimer": "SEC filing feed là bằng chứng công bố, không phải giao dịch realtime. Company Facts có thể thiếu tag hoặc kỳ; các giá trị giữ nguyên tag, form và ngày kỳ. Không suy luận ý đồ hoặc dòng tiền ETF từ một filing.",
   "refreshRequirement": "Configure GitHub repository secret SEC_USER_AGENT with application name and a valid contact email before SEC refresh can retrieve filings.",
   "lastError": null,
-  "updatedAt": "2026-12-31T20:29:55.286Z",
+  "updatedAt": "2027-01-01T20:49:32.393Z",
   "provider": "SEC EDGAR submissions + Company Facts XBRL",
   "coverage": {
     "targetCompanies": 20,
     "companiesRetrieved": 20,
-    "filings": 867,
+    "filings": 861,
     "errors": [],
     "companyFactsAvailable": 20
   },
-  "lastAttemptAt": "2026-12-31T20:29:55.286Z"
+  "lastAttemptAt": "2027-01-01T20:49:32.393Z"
 }
