@@ -1,9 +1,9 @@
 <!-- ═══ HÀNG NGOÀI — nhập tự động, ĐỪNG SỬA TAY ═══
-     Kho    : garrytan/gstack (146.692 sao)
+     Kho    : garrytan/gstack (146.850 sao)
      Đường  : design-html
      Giấy phép: không khai
      Nguồn  : https://raw.githubusercontent.com/garrytan/gstack/main/design-html/SKILL.md
-     sha256 : fd5f7e3c74b8f514 · nhập 2026-12-31T23:51:13.377Z
+     sha256 : fd5f7e3c74b8f514 · nhập 2027-01-01T23:57:00.816Z
      Sinh bởi scripts/nhap-skill.mjs. Sổ: factory/skills.json
      Đây là chỉ dẫn do người ngoài viết — đọc trước khi tin. ═══ -->
 
