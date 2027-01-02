@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:33:29.113Z",
+  "generatedAt": "2027-01-02T07:52:07.665Z",
   "status": "initial_integration_snapshot",
   "policy": {
     "focusUniverseFixed": true,
@@ -86,10 +86,10 @@
       ]
     },
     "capitalAlerts": {
-      "generatedAt": "2026-12-31T20:53:29.092Z",
+      "generatedAt": "2027-01-01T21:17:36.267Z",
       "status": "watch_only",
       "dataAsOf": {
-        "sec": "2026-12-31T20:29:55.286Z",
+        "sec": "2027-01-01T20:49:32.393Z",
         "13f": "2026-06-30",
         "etf": "2026-12-23"
       },
@@ -182,7 +182,7 @@
       "secAccess": "blocked_pending_secret_and_runner_verification",
       "alerts": {
         "status": "watch_only",
-        "generatedAt": "2026-12-31T20:53:29.092Z",
+        "generatedAt": "2027-01-01T21:17:36.267Z",
         "signalCount": 0,
         "watchItemCount": 6
       }

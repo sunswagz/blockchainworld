@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T08:33:29.163Z",
+  "generatedAt": "2027-01-02T07:52:07.735Z",
   "status": "coverage_limited",
   "policyNote": "Operational monitoring thresholds for stored snapshots; these are monitoring guardrails, not provider publication SLAs.",
   "summary": {
@@ -16,7 +16,7 @@
     {
       "sourceId": "global-credit-os",
       "observedAt": "2027-01-01T07:19:46.937Z",
-      "ageDays": 0.05,
+      "ageDays": 1.02,
       "maxAgeDays": 10,
       "freshness": "fresh",
       "domain": "macro",
@@ -29,7 +29,7 @@
     {
       "sourceId": "etfiq-daily-flows",
       "observedAt": "2026-12-25T19:22:48.719Z",
-      "ageDays": 6.55,
+      "ageDays": 7.52,
       "maxAgeDays": 5,
       "freshness": "stale",
       "domain": "financial",
@@ -52,13 +52,13 @@
     },
     {
       "sourceId": "capital-alerts",
-      "observedAt": "2026-12-31T20:53:29.092Z",
-      "ageDays": 0.49,
+      "observedAt": "2027-01-01T21:17:36.267Z",
+      "ageDays": 0.44,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
       "dataAsOf": {
-        "sec": "2026-12-31T20:29:55.286Z",
+        "sec": "2027-01-01T20:49:32.393Z",
         "13f": "2026-06-30",
         "etf": "2026-12-23"
       },
@@ -66,8 +66,8 @@
     },
     {
       "sourceId": "capital-flow",
-      "observedAt": "2026-12-31T20:29:55.286Z",
-      "ageDays": 0.5,
+      "observedAt": "2027-01-01T20:49:32.393Z",
+      "ageDays": 0.46,
       "maxAgeDays": 5,
       "freshness": "fresh",
       "domain": "financial",
@@ -133,7 +133,7 @@
       "freshness": "fresh",
       "status": "available",
       "seriesCount": 14,
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "note": "Public FRED observations; latest observation dates may lag retrieval date."
     },
     {
